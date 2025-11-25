@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import api from '../api';
 
-function EvaluationsList({ selectedReport, onSelectDocument }) {
+function EvaluationsList({ selectedReport, selectedSession, onSelectDocument }) {
   const [sessions, setSessions] = useState([]);
   const [expandedSessions, setExpandedSessions] = useState({});
   const [loading, setLoading] = useState(true);
@@ -136,7 +136,7 @@ function EvaluationsList({ selectedReport, onSelectDocument }) {
               {isExpanded && (
                 <div className="documents-list">
                   {session.documents.map(docName => {
-                    const isSelected = selectedReport === docName;
+                    const isSelected = selectedReport === docName && selectedSession === session.session_id;
                     return (
                       <div
                         key={docName}

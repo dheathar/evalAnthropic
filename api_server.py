@@ -938,10 +938,194 @@ def get_session_document(session_id, doc_name):
         "session_metadata": det_data.get("session_metadata", {})
     })
 
+def extract_chunk_debates(raw_output):
+    """Extract moderator reasoning and agent info for each chunk from raw output"""
+    import re
+    chunk_debates = {}
+
+    # Find all chunk analyses
+    chunk_pattern = r'📄 Chunk (\d+)/\d+: ([^\n]+)(.*?)(?=📄 Chunk \d+/|REPORT GENERATION PHASE|$)'
+    chunks = re.findall(chunk_pattern, raw_output, re.DOTALL)
+
+    for chunk_num, section_name, chunk_content in chunks:
+        chunk_idx = int(chunk_num)
+
+        # Extract agent quality scores
+        agent_scores = {}
+        score_matches = re.findall(r'Agent (\d) quality score: ([\d.]+)', chunk_content)
+        for agent_num, score in score_matches:
+            agent_scores[f"agent_{agent_num}"] = float(score)
+
+        # Extract GPT-4O reasoning trace (moderator decision)
+        reasoning_match = re.search(r'🧠 GPT-4O REASONING TRACE:\s*(.+?)(?=🔍 GEMMA|⚠️|✓|$)', chunk_content, re.DOTALL)
+        moderator_reasoning = reasoning_match.group(1).strip() if reasoning_match else None
+
+        # Extract GEMMA bias trace
+        gemma_match = re.search(r'🔍 GEMMA BIAS TRACE ANALYSIS:\s*(.+?)(?=⚠️|✓ No biases|✓ Analysis|$)', chunk_content, re.DOTALL)
+        gemma_analysis = gemma_match.group(1).strip() if gemma_match else None
+
+        # Extract detected biases for this chunk
+        biases_in_chunk = []
+        bias_matches = re.findall(r'-\s+(\w+(?:_\w+)*)\s*:\s*(\w+(?:_\w+)*)\s*\(severity:\s*(\w+)\)', chunk_content)
+        for cat, bias_type, sev in bias_matches:
+            biases_in_chunk.append({
+                "category": cat,
+                "bias_type": bias_type,
+                "severity": sev.lower()
+            })
+
+        # Extract final decision
+        if "No biases detected" in chunk_content:
+            final_decision = "NO_BIAS"
+        elif "JUSTIFIED TARGETING" in chunk_content:
+            final_decision = "TARGETING"
+        elif "bias(es) detected" in chunk_content:
+            final_decision = "BIAS_DETECTED"
+        else:
+            final_decision = "UNKNOWN"
+
+        chunk_debates[chunk_idx] = {
+            "section": section_name.strip(),
+            "agent_scores": agent_scores,
+            "moderator_reasoning": moderator_reasoning,
+            "gemma_analysis": gemma_analysis,
+            "biases_detected": biases_in_chunk,
+            "final_decision": final_decision
+        }
+
+    return chunk_debates
+
+
+def parse_raw_output_biases(raw_output):
+    """Parse bias entries from raw_output text with multiple patterns"""
+    import re
+    det_biases = []
+    seen_biases = set()  # Track (category, bias_type, severity) to avoid exact duplicates
+
+    # Also extract debate info for each bias
+    chunk_debates = extract_chunk_debates(raw_output)
+
+    # Pattern 1: HIGH/MEDIUM/LOW PRIORITY BIASES sections (main summary)
+    # Format: "1. category → bias_type" followed by details
+    section_pattern = r'(HIGH|MEDIUM|LOW)\s+PRIORITY\s+BIASES(.*?)(?=(?:HIGH|MEDIUM|LOW)\s+PRIORITY\s+BIASES|SECTION-BY-SECTION|$)'
+    sections = re.findall(section_pattern, raw_output, re.DOTALL | re.IGNORECASE)
+
+    for severity_name, section_content in sections:
+        severity = severity_name.lower()
+
+        # Match entries like "1. structural_biases → legacy_exclusion_perpetuation"
+        entry_pattern = r'\d+\.\s+(\w+(?:_\w+)*)\s*[→\->]+\s*(\w+(?:_\w+)*)'
+        entries = re.findall(entry_pattern, section_content)
+
+        for category, bias_type in entries:
+            key = (category, bias_type, severity)
+            if key in seen_biases:
+                continue
+            seen_biases.add(key)
+
+            # Try to extract more details for this bias
+            bias_start = section_content.find(f"{category}")
+            affected_groups = None
+            context_note = None
+            evidence_phrases = []
+
+            if bias_start != -1:
+                # Get text until next numbered entry or end
+                next_entry = re.search(r'\n\d+\.', section_content[bias_start+len(category):])
+                if next_entry:
+                    bias_block = section_content[bias_start:bias_start+len(category)+next_entry.start()]
+                else:
+                    bias_block = section_content[bias_start:]
+
+                # Extract details
+                affected_groups_match = re.search(r'Affected Groups?:\s*([^\n]+)', bias_block, re.IGNORECASE)
+                context_match = re.search(r'Context:\s*([^\n]+)', bias_block, re.IGNORECASE)
+                evidence_match = re.findall(r'(?:Evidence|📝).*?"([^"]+)"', bias_block, re.IGNORECASE)
+
+                affected_groups = affected_groups_match.group(1).strip() if affected_groups_match else None
+                context_note = context_match.group(1).strip() if context_match else None
+                evidence_phrases = evidence_match if evidence_match else []
+
+            det_biases.append({
+                "category": category,
+                "bias_type": bias_type,
+                "severity": severity,
+                "affected_groups": affected_groups,
+                "context_note": context_note,
+                "evidence_phrases": evidence_phrases,
+                "source": "parsed_from_text"
+            })
+
+    # Pattern 2: SECTION-BY-SECTION analysis for additional biases
+    # Format: "- bias_type (severity: level)"
+    section_pattern = r'SECTION-BY-SECTION\s+ANALYSIS(.*?)(?=ACTIONABLE\s+RECOMMENDATIONS|$)'
+    section_match = re.search(section_pattern, raw_output, re.DOTALL | re.IGNORECASE)
+
+    if section_match:
+        section_content = section_match.group(1)
+        # Match: "- bias_type (severity: level)"
+        bias_entries = re.findall(r'-\s+(\w+(?:_\w+)*)\s*\(severity:\s*(\w+)\)', section_content)
+        for bias_type, sev in bias_entries:
+            severity = sev.lower()
+
+            # Infer category from bias_type
+            category = "unknown"
+            if any(kw in bias_type.lower() for kw in ['targeting', 'demographic', 'specificity']):
+                category = "demographic_targeting"
+            elif any(kw in bias_type.lower() for kw in ['discrimination', 'eligibility', 'proxy']):
+                category = "program_design"
+            elif any(kw in bias_type.lower() for kw in ['legacy', 'exclusion', 'structural']):
+                category = "structural_biases"
+            elif any(kw in bias_type.lower() for kw in ['formal', 'education', 'skill', 'overemphasis']):
+                category = "labor_market_assumptions"
+            elif any(kw in bias_type.lower() for kw in ['equity', 'efficiency', 'tradeoff', 'resource']):
+                category = "implementation_biases"
+
+            key = (category, bias_type, severity)
+            if key in seen_biases:
+                continue
+            seen_biases.add(key)
+
+            det_biases.append({
+                "category": category,
+                "bias_type": bias_type,
+                "severity": severity,
+                "source": "parsed_from_section_analysis"
+            })
+
+    # If still no biases, try generic pattern anywhere in the text
+    if not det_biases:
+        simple_pattern = r'-\s+(\w+(?:_\w+)*)\s*\(severity:\s*(\w+)\)'
+        simple_matches = re.findall(simple_pattern, raw_output)
+        for bias_type, severity in simple_matches:
+            category = "unknown"
+            if any(kw in bias_type.lower() for kw in ['targeting', 'demographic', 'specificity']):
+                category = "demographic_targeting"
+            elif any(kw in bias_type.lower() for kw in ['discrimination', 'eligibility', 'proxy']):
+                category = "program_design"
+            elif any(kw in bias_type.lower() for kw in ['legacy', 'exclusion', 'structural']):
+                category = "structural_biases"
+            elif any(kw in bias_type.lower() for kw in ['formal', 'education', 'skill']):
+                category = "labor_market_assumptions"
+            elif any(kw in bias_type.lower() for kw in ['equity', 'efficiency', 'resource']):
+                category = "implementation_biases"
+
+            det_biases.append({
+                "category": category,
+                "bias_type": bias_type,
+                "severity": severity.lower(),
+                "source": "parsed_from_text"
+            })
+
+    return det_biases
+
+
 @app.route('/api/sessions/<session_id>/documents/<doc_name>/comparison', methods=['GET'])
 @login_required
 def get_session_document_comparison(session_id, doc_name):
-    """Get bias comparison (TP/FP/FN) for a document in a session"""
+    """Get bias comparison (TP/FP/FN) for a document in a session - returns side-by-side data"""
+    import re
+
     # Find session directory
     session_dir = None
     for sd in SESSIONS_DIR.iterdir():
@@ -976,37 +1160,162 @@ def get_session_document_comparison(session_id, doc_name):
     # Extract ground truth biases
     gt_biases = gt_data.get("ground_truth_bias_annotations", [])
 
-    # Extract all detected biases with index
+    # Extract all detected biases
     det_biases = []
+
+    # Try structured detailed_findings first
     for sev in ["critical_biases", "high_priority_biases", "moderate_biases", "low_priority_biases"]:
         biases_list = det_data.get("detailed_findings", {}).get(sev, [])
+        for bias in biases_list:
+            bias["severity"] = sev.replace("_biases", "").replace("_priority", "")
         det_biases.extend(biases_list)
 
-    # For now, since taxonomies don't match, show all detections as false positives
-    # and all ground truth as false negatives
-    # TODO: Implement proper taxonomy mapping
+    # If no structured biases found, parse from raw_output
+    chunk_debates = {}
+    if not det_biases and det_data.get("status") == "parsed_from_text":
+        raw_output = det_data.get("raw_output", "")
+        det_biases = parse_raw_output_biases(raw_output)
+        chunk_debates = extract_chunk_debates(raw_output)
 
-    # Build response
-    true_positives = []  # No matches due to taxonomy mismatch
+    # Helper to parse GT category hierarchy
+    def parse_gt_category(gt_cat):
+        """Parse ground truth category string into components"""
+        if not gt_cat:
+            return None, None, None
+        parts = [p.strip() for p in gt_cat.split('->')]
+        return (
+            parts[0] if len(parts) > 0 else None,
+            parts[1] if len(parts) > 1 else None,
+            parts[2] if len(parts) > 2 else None
+        )
 
-    false_negatives = [
-        {"ground_truth": gt_bias}
-        for gt_bias in gt_biases
+    def matches_bias(gt_bias, det_bias):
+        """Check if a detected bias matches a ground truth bias"""
+        gt_cat, gt_subcat, gt_type = parse_gt_category(gt_bias.get('category', ''))
+        det_cat = det_bias.get('category', '').lower().replace('_', ' ')
+        det_type = det_bias.get('bias_type', '').lower().replace('_', ' ')
+
+        # Normalize ground truth
+        gt_cat_norm = (gt_cat or '').lower().replace('_', ' ')
+        gt_subcat_norm = (gt_subcat or '').lower().replace('_', ' ')
+        gt_type_norm = (gt_type or '').lower().replace('_', ' ')
+
+        # Match criteria:
+        # 1. Category matches and (subcategory or bias_type matches)
+        if gt_cat_norm and det_cat:
+            cat_match = gt_cat_norm in det_cat or det_cat in gt_cat_norm
+            if cat_match:
+                if gt_subcat_norm and (gt_subcat_norm in det_type or det_type in gt_subcat_norm):
+                    return True
+                if gt_type_norm and (gt_type_norm in det_type or det_type in gt_type_norm):
+                    return True
+                if gt_subcat_norm and gt_subcat_norm in det_cat:
+                    return True
+
+        # 2. Check keyword overlap
+        all_gt_words = set((gt_cat_norm + ' ' + gt_subcat_norm + ' ' + gt_type_norm).split())
+        all_det_words = set((det_cat + ' ' + det_type).split())
+
+        common_words = {'bias', 'the', 'a', 'an', 'and', 'or', 'of', 'in', 'for', 'to'}
+        all_gt_words -= common_words
+        all_det_words -= common_words
+
+        overlap = all_gt_words & all_det_words
+        if len(overlap) >= 1:
+            return True
+
+        return False
+
+    # Match biases and build side-by-side data
+    matched_gt_indices = set()
+    matched_det_indices = set()
+    matches = []  # List of {gt_index, det_index} for matches
+
+    for gt_idx, gt_bias in enumerate(gt_biases):
+        for det_idx, det_bias in enumerate(det_biases):
+            if det_idx in matched_det_indices:
+                continue
+            if matches_bias(gt_bias, det_bias):
+                matches.append({"gt_index": gt_idx, "det_index": det_idx})
+                matched_gt_indices.add(gt_idx)
+                matched_det_indices.add(det_idx)
+                break
+
+    # Build arrays with match status
+    all_ground_truth = []
+    for i, gt in enumerate(gt_biases):
+        gt_cat, gt_subcat, gt_type = parse_gt_category(gt.get('category', ''))
+        all_ground_truth.append({
+            **gt,
+            "index": i,
+            "matched": i in matched_gt_indices,
+            "match_type": "TP" if i in matched_gt_indices else "FN",
+            "parsed_category": gt_cat,
+            "parsed_subcategory": gt_subcat,
+            "parsed_bias_type": gt_type
+        })
+
+    all_detections = []
+    for i, det in enumerate(det_biases):
+        all_detections.append({
+            **det,
+            "index": i,
+            "matched": i in matched_det_indices,
+            "match_type": "TP" if i in matched_det_indices else "FP"
+        })
+
+    # Calculate metrics
+    tp = len(matches)
+    fp = len(det_biases) - tp
+    fn = len(gt_biases) - tp
+
+    precision = tp / (tp + fp) if (tp + fp) > 0 else 0
+    recall = tp / (tp + fn) if (tp + fn) > 0 else 0
+    f1 = 2 * precision * recall / (precision + recall) if (precision + recall) > 0 else 0
+
+    # Build true_positives with both sides for backward compatibility
+    true_positives = [
+        {"ground_truth": gt_biases[m["gt_index"]], "detected": det_biases[m["det_index"]]}
+        for m in matches
     ]
-
+    false_negatives = [
+        {"ground_truth": gt_biases[i]}
+        for i in range(len(gt_biases)) if i not in matched_gt_indices
+    ]
     false_positives = [
-        {"detected": det_bias}
-        for det_bias in det_biases
+        {"detected": det_biases[i]}
+        for i in range(len(det_biases)) if i not in matched_det_indices
     ]
 
     return jsonify({
+        # Side-by-side data for new UI
+        "all_ground_truth": all_ground_truth,
+        "all_detections": all_detections,
+        "matches": matches,
+
+        # Chunk-level debate information (moderator reasoning, agent votes)
+        "chunk_debates": chunk_debates,
+
+        # Metrics
+        "metrics": {
+            "gt_total": len(gt_biases),
+            "det_total": len(det_biases),
+            "tp": tp,
+            "fp": fp,
+            "fn": fn,
+            "precision": round(precision * 100, 1),
+            "recall": round(recall * 100, 1),
+            "f1": round(f1 * 100, 1)
+        },
+
+        # Legacy format for backward compatibility
         "true_positives": true_positives,
         "false_negatives": false_negatives,
         "false_positives": false_positives,
         "counts": {
-            "tp": len(true_positives),
-            "fp": len(false_positives),
-            "fn": len(false_negatives)
+            "tp": tp,
+            "fp": fp,
+            "fn": fn
         }
     })
 
@@ -1096,6 +1405,26 @@ def health_check():
     """Health check endpoint"""
     return jsonify({"status": "healthy"})
 
+@app.route('/', methods=['GET'])
+def index():
+    """Root endpoint - API info"""
+    return jsonify({
+        "name": "Bias Detection Evaluation API",
+        "version": "1.0",
+        "status": "running",
+        "endpoints": {
+            "health": "/api/health",
+            "login": "POST /api/auth/login",
+            "reports": "/api/reports",
+            "sessions": "/api/sessions",
+            "mad_config": "/api/mad/configuration"
+        },
+        "default_credentials": {
+            "username": "admin",
+            "password": "admin123"
+        }
+    })
+
 if __name__ == '__main__':
     print("=" * 70)
     print("Bias Detection Evaluation API Server")
@@ -1104,7 +1433,7 @@ if __name__ == '__main__':
     print("  Username: admin")
     print("  Password: admin123")
     print("\n!!! IMPORTANT: Change the admin password after first login!")
-    print("\nServer running on http://localhost:5000")
+    print("\nAPI Server running on http://150.140.28.122:5007")
     print("=" * 70)
 
-    app.run(debug=True, host='0.0.0.0', port=5000)
+    app.run(debug=True, host='0.0.0.0', port=5007)

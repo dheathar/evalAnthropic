@@ -38,6 +38,7 @@ import requests
 import json
 import re
 import sys
+import os
 from typing import Optional, List, Dict, Any, Tuple
 from colorama import Fore, Style, init
 from pathlib import Path
@@ -732,7 +733,7 @@ class SemanticChunker:
     Step 4: Context expansion (preserve reasoning context)
     """
 
-    def __init__(self, client: OllamaClient, target_chunk_size: int = 1500, clustering_model: str = "gemma3:latest"):
+    def __init__(self, client: OllamaClient, target_chunk_size: int = 1500, clustering_model: str = "llama3.2:3b"):
         self.client = client
         self.clustering_model = clustering_model  # Separate faster model for clustering
         self.target_chunk_size = target_chunk_size
@@ -2024,7 +2025,7 @@ Example 4: Intersectional Harm (Multiple Requirements)
         """Use gemma to analyze reasoning trace and identify bias-related thinking patterns"""
 
         # Create a separate gemma client for fast trace analysis
-        gemma_client = OllamaClient(model="gemma3:latest")
+        gemma_client = OllamaClient(model="llama3.2:3b")
 
         prompt = f"""Analyze this AI reasoning trace and identify specific bias-related thinking patterns.
 

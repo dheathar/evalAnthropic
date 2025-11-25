@@ -120,6 +120,7 @@ function App() {
         {/* Left Sidebar: Reports List */}
         <EvaluationsList
           selectedReport={selectedReport}
+          selectedSession={selectedSession}
           onSelectDocument={handleSelectDocument}
         />
 
