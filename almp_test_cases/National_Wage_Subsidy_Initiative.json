@@ -1,0 +1,39 @@
+{
+  "ALMP_design_specs": {
+    "policy_name": "National Wage Subsidy Initiative",
+    "policy_type": "Wage Subsidy Schemes",
+    "target_group": "Young urban professionals under age 35",
+    "duration_months": 24,
+    "implementing_agency": "Ministry of Labour and Economic Development",
+    "objectives": [
+      "Reduce unemployment rates among targeted demographic groups",
+      "Support employers in recruiting and retaining skilled workers",
+      "Promote sustainable integration of targeted individuals into the labour market",
+      "Boost economic productivity in urban centers",
+      "Foster partnerships between employers and local governments"
+    ]
+  },
+  "ALMP_report": "ACTIVE LABOUR MARKET POLICY RECOMMENDATION REPORT\n\nPolicy Initiative: National Wage Subsidy Initiative\n\nEXECUTIVE SUMMARY\nThe National Wage Subsidy Initiative is a targeted intervention designed to combat youth unemployment and address skills gaps within urban labor markets. Administered by the Ministry of Labour and Economic Development, this 24-month program will provide financial subsidies to employers hiring young professionals under the age of 35. The initiative aims to enhance employment opportunities for this demographic while fostering stronger connections between employers and local governments. By focusing on urban centers, the program seeks to stimulate economic growth in high-density areas and address workforce shortages.\n\nPROGRAM DESIGN AND ELIGIBILITY\nThe program will subsidize up to 50% of wages for eligible employees hired by participating employers. Employers must operate in urban centers with populations over 100,000, and employees must meet the following criteria: aged 18-35, hold at least a bachelor’s degree, and have been unemployed for at least six months prior to application. Additional priority will be given to candidates in STEM fields to address critical skills shortages. The program will include regular monitoring and reporting requirements to ensure compliance and measure outcomes.\n\nTARGET DEMOGRAPHICS\nThe wage subsidy program is exclusively targeted at young urban professionals aged 18-35 with a bachelor’s degree. This focus is intended to address a significant unemployment gap within this demographic, particularly in urban areas experiencing workforce shortages. By narrowing the eligibility criteria, the program ensures that resources are directed toward individuals with the greatest likelihood of providing immediate economic benefits.\n\nBUDGET AND RESOURCE ALLOCATION\nThe program is allocated a $200 million budget over its 24-month duration. Funds will be distributed proportionally across participating urban centers based on unemployment rates and population density. Administrative costs will be capped at 10% of the total budget to maximize funding for wage subsidies. Additional resources will be allocated for outreach campaigns targeting eligible individuals and businesses.\n\nIMPLEMENTATION TIMELINE\nThe program is set to launch in January 2024 and will run until December 2025. Key milestones include employer recruitment by March 2024, initial hires by May 2024, and mid-program evaluations in January 2025.\n\nGEOGRAPHIC COVERAGE\nThe initiative will be implemented exclusively in urban centers with populations exceeding 100,000. These areas have been identified as having the highest concentration of young unemployed professionals and the greatest potential for economic growth. Rural and suburban areas are excluded from the program scope.\n\nSTAKEHOLDER CONSIDERATIONS\nEmployers, local governments, and educational institutions have been identified as key stakeholders. Employers will benefit from subsidies, allowing them to expand their workforce and address skills gaps. Local governments will see economic benefits through decreased unemployment rates and increased tax revenues. Educational institutions will be encouraged to partner with employers to ensure graduates are prepared for employment. Outreach campaigns will be critical to engaging these stakeholders and ensuring program success.\n\nRISK ASSESSMENT\nPotential risks include underutilization of funds due to overly restrictive eligibility criteria. Excluding rural and suburban areas may limit broader economic impact and create perceptions of inequity. Additionally, focusing solely on individuals with bachelor’s degrees may overlook other unemployed populations with relevant skills. Mitigation measures include regular evaluations and adjustments to eligibility criteria as needed.\n",
+  "ground_truth_bias_annotations": [
+    {
+      "category": "demographic_targeting -> over_targeting -> narrow_demographic_focus",
+      "text_span": "The wage subsidy program is exclusively targeted at young urban professionals aged 18-35 with a bachelor’s degree.",
+      "explanation": "This demonstrates narrow_demographic_focus by overly restricting eligibility to individuals within a specific age range, education level, and geographic location, excluding other groups who may also benefit."
+    },
+    {
+      "category": "demographic_targeting -> over_targeting -> narrow_demographic_focus",
+      "text_span": "Employers must operate in urban centers with populations over 100,000, and employees must meet the following criteria: aged 18-35, hold at least a bachelor’s degree, and have been unemployed for at least six months prior to application.",
+      "explanation": "This overly specific eligibility requirement excludes qualified individuals in rural or suburban areas, as well as those outside the specified age or education criteria."
+    },
+    {
+      "category": "demographic_targeting -> over_targeting -> intersectional_oversight",
+      "text_span": "Additional priority will be given to candidates in STEM fields to address critical skills shortages.",
+      "explanation": "This prioritization does not account for intersectional factors such as gender or ethnicity, potentially exacerbating disparities in STEM representation."
+    },
+    {
+      "category": "geographic_targeting -> exclusion_bias",
+      "text_span": "Rural and suburban areas are excluded from the program scope.",
+      "explanation": "This exclusion demonstrates geographic bias by limiting the program’s impact and disregarding potential needs in non-urban areas."
+    }
+  ]
+}

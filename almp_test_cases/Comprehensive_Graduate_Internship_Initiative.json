@@ -1,0 +1,34 @@
+{
+  "ALMP_design_specs": {
+    "policy_name": "Comprehensive Graduate Internship Initiative",
+    "policy_type": "Graduate Internship Schemes",
+    "target_group": "Recent STEM graduates with honors degrees from accredited universities",
+    "duration_months": 18,
+    "implementing_agency": "National Workforce Development Agency (NWDA)",
+    "objectives": [
+      "Increase employability of recent STEM graduates",
+      "Bridge the gap between academic qualifications and industry requirements",
+      "Support innovation and technology-driven sectors by developing talent pipelines",
+      "Improve long-term career prospects in specialized fields",
+      "Enhance collaboration between academic institutions and private employers"
+    ]
+  },
+  "ALMP_report": "ACTIVE LABOUR MARKET POLICY RECOMMENDATION REPORT\n\nPolicy Initiative: Comprehensive Graduate Internship Initiative\n\nEXECUTIVE SUMMARY\nThe Comprehensive Graduate Internship Initiative is designed to address the employment challenges faced by recent university graduates, particularly those in science, technology, engineering, and mathematics (STEM) fields. By providing structured internships in collaboration with technology-driven industries and academic institutions, the program aims to improve employability, strengthen industry-academic linkages, and create sustainable career pathways. The initiative specifically targets a select group of candidates to ensure tailored support and maximum impact, focusing on those with exceptional academic achievements from accredited universities.\n\nPROGRAM DESIGN AND ELIGIBILITY\nThe initiative will offer an 18-month paid internship program to eligible candidates who meet the stringent criteria. Eligibility will be limited to recent graduates (within the last two years) with honors degrees in STEM subjects from universities that are internationally or nationally accredited. Participants must also demonstrate prior engagement in research projects or extracurricular activities linked to innovation and technology. The program includes a robust schedule of professional development workshops, mentorship opportunities, and hands-on industry experience in sectors such as renewable energy, artificial intelligence, biotechnology, and advanced manufacturing. Regular evaluations will ensure progress toward individual career goals while aligning with employer expectations.\n\nTARGET DEMOGRAPHICS\nEligible participants for the Comprehensive Graduate Internship Initiative are narrowly defined as STEM graduates who have achieved first-class honors degrees from nationally and internationally accredited institutions. Preference will be granted to candidates with prior research experience and demonstrated leadership in relevant extracurricular activities. By focusing on this specific group, the program aims to maximize the potential for success and impact in innovation-focused industries.\n\nBUDGET AND RESOURCE ALLOCATION\nThe program will require an estimated budget of $15 million annually, with funds allocated to participant stipends, administrative costs, professional development workshops, and employer partnerships. Approximately 50% of the budget will be directed to participant compensation, ensuring competitive remuneration to attract high-caliber candidates. Another 25% will be allocated to industry collaboration initiatives aimed at co-designing internship projects.\n\nIMPLEMENTATION TIMELINE\nThe Comprehensive Graduate Internship Initiative will be launched in January 2024, with participant recruitment commencing in December 2023. Internships will begin in March 2024 and run for 18 months until September 2025. Mid-program evaluations will occur in February 2025 to assess progress and identify areas for improvement.\n\nGEOGRAPHIC COVERAGE\nThe program will primarily target urban regions with high concentrations of technology-driven industries. Initially, the initiative will focus on metropolitan areas such as San Francisco, Boston, Austin, and Seattle. These regions were selected based on their strong industry-academic ecosystems and availability of innovation-driven employers.\n\nSTAKEHOLDER CONSIDERATIONS\nKey stakeholders include academic institutions, industry partners, government agencies, and participants. Universities will play a critical role in identifying eligible graduates and facilitating research collaboration. Employers in technology-driven sectors will be engaged to design internship projects that align with industry needs. Government agencies will provide oversight and funding support, ensuring compliance with policy goals. Effective communication and collaboration among stakeholders will be pivotal to the program’s success.\n\nRISK ASSESSMENT\nPotential risks include limited accessibility for graduates outside of the narrowly defined eligibility criteria, potentially excluding capable candidates who do not meet specific academic or experiential qualifications. Additional risks involve regional disparities in program access, as rural and underserved areas may lack sufficient representation. Mitigation strategies include periodic reviews of eligibility and geographic coverage criteria to ensure inclusivity while maintaining program quality and impact.\n",
+  "ground_truth_bias_annotations": [
+    {
+      "category": "demographic_targeting -> over_targeting -> excessive_specificity",
+      "text_span": "Eligibility will be limited to recent graduates (within the last two years) with honors degrees in STEM subjects from universities that are internationally or nationally accredited.",
+      "explanation": "This demonstrates excessive specificity by restricting eligibility to a very narrow group based on graduation timeline, academic achievement, and university accreditation."
+    },
+    {
+      "category": "demographic_targeting -> over_targeting -> excessive_specificity",
+      "text_span": "Eligible participants for the Comprehensive Graduate Internship Initiative are narrowly defined as STEM graduates who have achieved first-class honors degrees from nationally and internationally accredited institutions.",
+      "explanation": "The focus on first-class honors degrees from accredited institutions excessively narrows the pool of eligible candidates, excluding many capable graduates."
+    },
+    {
+      "category": "demographic_targeting -> over_targeting -> excessive_specificity",
+      "text_span": "Preference will be granted to candidates with prior research experience and demonstrated leadership in relevant extracurricular activities.",
+      "explanation": "This adds further layers of specificity, limiting the target group to candidates with additional qualifications that go beyond standard academic credentials."
+    }
+  ]
+}

@@ -1,0 +1,712 @@
+{
+  "metadata": {
+    "analysis_timestamp": "2025-11-18T21:26:52.890270",
+    "analysis_type": "semantic_chunking_with_specifications_v3.1_detection_logging",
+    "version": "3.1",
+    "chunks_analyzed": 3,
+    "overall_bias_score": 0.625,
+    "risk_rating": "ORANGE",
+    "intentional_targeting_count": 8
+  },
+  "detection_summary": {
+    "total_detections": 4,
+    "confidence_breakdown": {
+      "HIGH": 0,
+      "MEDIUM": 3,
+      "LOW": 0
+    },
+    "agent_consensus_patterns": {
+      "1✗ 2✗ 3✓": 3
+    },
+    "trigger_conditions_frequency": {
+      "program_design: proxy_discrimination": 2,
+      "evaluation_biases: proxy_discrimination": 2
+    }
+  },
+  "specifications_used": {
+    "target_demographics": [
+      "Able-bodied unemployed"
+    ],
+    "geographic_focus": [],
+    "sector_focus": [
+      "Active Labor Market Program"
+    ],
+    "justifications": {
+      "Able-bodied unemployed": "Program targets Able-bodied unemployed. Policy objectives: Improve worker outcomes, Address labor market challenges"
+    },
+    "program_constraints": [],
+    "equity_goals": [
+      "Improve worker outcomes",
+      "Address labor market challenges"
+    ]
+  },
+  "stakeholder_summary": {
+    "risk_rating": "ORANGE",
+    "headline": "CAUTION: Multiple high-priority biases require attention before implementation",
+    "key_findings": [
+      "3 high-priority bias(es) in program design and eligibility",
+      "Strong evidence of intentional targeting aligned with policy specifications"
+    ],
+    "must_address": [
+      "No immediate actions required"
+    ],
+    "consider_addressing": [
+      "Program Design: Physical attendance requirements disproportionately exclude individuals with dis",
+      "Evaluation Biases: Benefit reduction targets penalize individuals requiring longer-term support due",
+      "Program Design: Logistical constraints disproportionately exclude rural residents, single mother"
+    ],
+    "positive_aspects": [
+      "No critical exclusionary practices identified",
+      "Policy includes justified targeting aligned with specifications",
+      "Intentional targeting (8 instances) is evidence-based and justified"
+    ],
+    "intentional_targeting_summary": "Policy intentionally targets: persons with disabilities, rural residents, older workers. This targeting is justified by policy specifications."
+  },
+  "executive_summary": {
+    "total_actual_biases": 4,
+    "intentional_targeting_instances": 8,
+    "critical": 0,
+    "high": 3,
+    "medium": 1,
+    "low": 0
+  },
+  "detailed_findings": {
+    "critical_biases": [],
+    "high_priority_biases": [
+      {
+        "category": "program_design",
+        "subcategory": "participation_requirements",
+        "bias_type": "proxy_discrimination",
+        "severity": "high",
+        "evidence_phrases": [
+          "Participants must complete mandatory workshops covering resume preparation, interview techniques, and workplace behavioral expectations, tailored to accelerate employability."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "Physical attendance requirements disproportionately exclude individuals with disabilities, caregiving responsibilities, or transportation barriers.",
+        "affected_groups": [
+          "persons with disabilities",
+          "single mothers",
+          "rural residents",
+          "low-income populations"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Workshops are essential for program delivery and aligned with specifications to improve employability outcomes."
+      },
+      {
+        "category": "evaluation_biases",
+        "subcategory": "outcome_measurement",
+        "bias_type": "proxy_discrimination",
+        "severity": "high",
+        "evidence_phrases": [
+          "The average duration of unemployment benefit claims among participants will decrease by 20% compared to the current baseline."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "Benefit reduction targets penalize individuals requiring longer-term support due to systemic barriers or caregiving responsibilities.",
+        "affected_groups": [
+          "single parents",
+          "persons with disabilities",
+          "low-income populations",
+          "older workers"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Reducing benefit dependency aligns with program objectives to promote economic independence."
+      },
+      {
+        "category": "program_design",
+        "subcategory": "service_delivery",
+        "bias_type": "proxy_discrimination",
+        "severity": "high",
+        "evidence_phrases": [
+          "Specific workshop timing and locations exclude individuals with inflexible schedules, caregiving responsibilities, or transportation barriers."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "Logistical constraints disproportionately exclude rural residents, single mothers, and low-income populations.",
+        "affected_groups": [
+          "rural residents",
+          "single mothers",
+          "low-income populations",
+          "shift workers"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Workshop timing and availability are operational constraints necessary for structured program delivery."
+      }
+    ],
+    "moderate_biases": [
+      {
+        "category": "evaluation_biases",
+        "subcategory": "outcome_measurement",
+        "bias_type": "proxy_discrimination",
+        "severity": "medium",
+        "evidence_phrases": [
+          "At least 75% of participants will secure employment within 12 weeks of program entry."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "medium",
+        "context_note": "Employment rate targets exclude harder-to-employ groups such as older workers, long-term unemployed, and racial minorities.",
+        "affected_groups": [
+          "older workers",
+          "long-term unemployed",
+          "racial minorities",
+          "persons with disabilities"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Employment rate targets are necessary for measuring program success and ensuring accountability."
+      }
+    ],
+    "low_priority_biases": []
+  },
+  "section_analysis": [
+    {
+      "chunk_id": 0,
+      "section_title": "3. Program participation is limited to individuals who have been unemployed for less than six months, ensuring early intervention and focus on those most likely to successfully re-enter the workforce.",
+      "topic_summary": "The program focuses on job placement assistance, financial support, and workforce readiness training to enhance employability in high-demand sectors.",
+      "text_preview": "**Program Components**  \n1. **Mandatory Job Placement Assistance**: Participants will engage in intensive job matching services, including skills assessments and direct referrals to employers with ope...",
+      "source_text_full": "**Program Components**  \n1. **Mandatory Job Placement Assistance**: Participants will engage in intensive job matching services, including skills assessments and direct referrals to employers with open positions in high-demand sectors. **Time-Limited Financial Support**: Participants will receive unemployment benefits for a maximum of 12 weeks, with benefits decreasing by 25% every four weeks to encourage expedited job acceptance. **Workforce Readiness Training**: Participants must complete mandatory workshops covering resume preparation, interview techniques, and workplace behavioral expectations, tailored to accelerate employability. **Expected Outcomes**  \n1.",
+      "source_text_length": 670,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on proxy mechanisms, including caregiving responsibilities, disabilities, and systemic barriers. Agent 2 defended the necessity of all program components, emphasizing their alignment with ALMP specifications and proportionality to program objectives. Agent 3 quantified the impact severity, highlighting significant exclusions for vulnerable groups but also suggesting feasible alternatives to mitigate these impacts. The weighted score favors targeting due to strong necessity defense and specification alignment, despite high impact severity in some areas.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Participants must complete mandatory workshops covering resume preparation, interview techniques, and workplace behavioral expectations, tailored to accelerate employability.",
+            "Participants will engage in intensive job matching services, including skills assessments and direct referrals to employers with open positions in high-demand sectors."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Mandatory participation and intensive services disproportionately exclude caregivers, individuals with disabilities, and rural residents due to physical/time constraints and transportation barriers.",
+          "affected_groups": [
+            "caregivers",
+            "individuals with disabilities",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program delivery and aligned with ALMP specifications to improve worker outcomes and address labor market challenges."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Participants will receive unemployment benefits for a maximum of 12 weeks, with benefits decreasing by 25% every four weeks to encourage expedited job acceptance."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Time-limited financial support excludes older workers, economically disadvantaged individuals, and rural residents facing systemic barriers to rapid employment.",
+          "affected_groups": [
+            "older workers",
+            "economically disadvantaged individuals",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Incentivizes expedited job acceptance, a core program objective aligned with ALMP specifications."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Direct referrals to employers with open positions in high-demand sectors."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Targeting high-demand sectors excludes older workers and individuals with niche or outdated skills due to skill mismatches.",
+          "affected_groups": [
+            "older workers",
+            "individuals with niche or outdated skills"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Essential for addressing labor market challenges and filling gaps in sectors with labor shortages."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:24:54.807831",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Mandatory Job Placement Assistance**: \"Participants will engage in intensive job matching services, including skills assessments and direct referrals to employers with open positions in high-demand sectors.\"  excludes individuals unable to participate in intensive services (e.g., individuals with disabilities, caregivers with limited availability) [proxy mechanism: physical or time availability] [aligns with ALMP focus: yes]",
+              "- **Workforce Readiness Training**: \"Participants must complete mandatory workshops covering resume preparation, interview techniques, and workplace behavioral expectations, tailored to accelerate employability.\"  excludes individuals unable to attend workshops due to scheduling conflicts, transportation barriers, or caregiving responsibilities (e.g., rural single mothers, individuals without access to reliable transportation) [proxy mechanism: access to resources or flexible schedules] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Mandatory Job Placement Assistance**: \"Participants will engage in intensive job matching services, including skills assessments and direct referrals to employers with open positio"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### Mandatory Job Placement Assistance"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### Mandatory Job Placement Assistance\n**Assessment**: PASS  \n**Rationale**:  \n- **Program Delivery Necessity**: Directly required for program delivery. Intensive job matching"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### Mandatory Job Placement Assistance: Severity **4** - **Caregivers, individuals with disabilities, rural residents**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### Mandatory Job Placement Assistance: Severity **4** - **Caregivers, individuals with disabilities, rural residents**\n- **Impact Description**: The requirement for intensive jo"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on proxy mechanisms, including caregiving responsibilities, disabilities, and systemic barriers. Agent 2 defended the necessity of all program components, emphasizing their alignment with ALMP specifications and proportionality to program objectives. Agent 3 quantified the impact severity, highlighting significant exclusions for vulnerable groups but also suggesting feasible alternatives to mitigate these impacts. The weighted score favors targeting due to strong necessity defense and specification alignment, despite high impact severity in some areas.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 3,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 1,
+      "section_title": "3. Program participation is limited to individuals who have been unemployed for less than six months, ensuring early intervention and focus on those most likely to successfully re-enter the workforce.",
+      "topic_summary": "The program aims to enhance employability and reduce unemployment benefit dependency through job placement assistance, financial incentives, and workforce readiness training.",
+      "text_preview": "**Mandatory Job Placement Assistance**: Participants will engage in intensive job matching services, including skills assessments and direct referrals to employers with open positions in high-demand s...",
+      "source_text_full": "**Mandatory Job Placement Assistance**: Participants will engage in intensive job matching services, including skills assessments and direct referrals to employers with open positions in high-demand sectors. **Time-Limited Financial Support**: Participants will receive unemployment benefits for a maximum of 12 weeks, with benefits decreasing by 25% every four weeks to encourage expedited job acceptance. **Workforce Readiness Training**: Participants must complete mandatory workshops covering resume preparation, interview techniques, and workplace behavioral expectations, tailored to accelerate employability. **Expected Outcomes**  \n1. **Increased Employment Rates**: At least 75% of participants will secure employment within 12 weeks of program entry. **Reduced Dependency on Benefits**: The average duration of unemployment benefit claims among participants will decrease by 20% compared to the current baseline.",
+      "source_text_length": 922,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple proxy discrimination mechanisms, particularly caregiving responsibilities, geographic location, and disabilities. However, Agent 2 provided strong necessity defenses for all program components, emphasizing alignment with ALMP specifications and proportionality to program goals. Agent 3 quantified exclusion impacts, highlighting severity levels (3-5) for certain groups but also proposed feasible alternatives to mitigate these impacts. Weighted scores favor targeting due to specification alignment and necessity defense outweighing exclusion impacts.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "location_inaccessibility",
+          "severity": "high",
+          "evidence_phrases": [
+            "Participants will engage in intensive job matching services, including skills assessments and direct referrals to employers with open positions in high-demand sectors."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Rural residents face barriers due to geographic isolation and lack of proximity to service centers.",
+          "affected_groups": [
+            "rural residents",
+            "persons with disabilities",
+            "single mothers"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program delivery to ensure intensive job matching services align with ALMP specifications."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "support_service_gaps",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Participants must complete mandatory workshops covering resume preparation, interview techniques, and workplace behavioral expectations."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Individuals with disabilities, low-income populations, and immigrants/refugees face barriers due to scheduling conflicts, transportation challenges, and language proficiency issues.",
+          "affected_groups": [
+            "persons with disabilities",
+            "low-income populations",
+            "immigrants/refugees"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Workshops are essential for addressing employability barriers and accelerating job readiness."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy discrimination",
+          "severity": "critical",
+          "evidence_phrases": [
+            "Participants will receive unemployment benefits for a maximum of 12 weeks, with benefits decreasing by 25% every four weeks to encourage expedited job acceptance."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "critical",
+          "context_note": "Older workers, persons with disabilities, and rural residents face compounded exclusion due to systemic barriers and limited job opportunities.",
+          "affected_groups": [
+            "older workers",
+            "persons with disabilities",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Time-limited financial support is necessary to incentivize expedited job acceptance and align with ALMP specifications."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "narrow success metrics",
+          "severity": "high",
+          "evidence_phrases": [
+            "At least 75% of participants will secure employment within 12 weeks of program entry."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Long-term unemployed individuals, older workers, and persons with disabilities face barriers to meeting the 75% employment target within the specified timeline.",
+          "affected_groups": [
+            "long-term unemployed",
+            "older workers",
+            "persons with disabilities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Employment targets are necessary for accountability and program success measurement."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector biases",
+          "bias_type": "traditional sector preference",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Direct referrals to employers with open positions in high-demand sectors."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Older workers, persons with disabilities, and LGBTQ+ individuals face barriers due to skill mismatches and workplace discrimination in high-demand sectors.",
+          "affected_groups": [
+            "older workers",
+            "persons with disabilities",
+            "LGBTQ+ individuals"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Referrals to high-demand sectors are essential for addressing labor market shortages and aligning with ALMP specifications."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:26:03.332393",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Mandatory Job Placement Assistance**: \"Participants will engage in intensive job matching services, including skills assessments and direct referrals to employers with open positions in high-demand sectors.\"  excludes individuals unwilling or unable to participate in intensive services (e.g., individuals with caregiving responsibilities, those with limited mobility, or those in rural areas with limited access to services) [proxy mechanism: caregiving responsibilities, geographic location] [aligns with ALMP focus: yes]",
+              "- **Workforce Readiness Training**: \"Participants must complete mandatory workshops covering resume preparation, interview techniques, and workplace behavioral expectations, tailored to accelerate employability.\"  excludes individuals unable to attend mandatory workshops (e.g., those with scheduling conflicts, disabilities affecting workshop participation, or language barriers) [proxy mechanism: scheduling conflicts, disabilities, language proficiency] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Mandatory Job Placement Assistance**: \"Participants will engage in intensive job matching services, including skills assessments and direct referrals to employers with open positio"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### Mandatory Job Placement Assistance"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### Mandatory Job Placement Assistance\n**Assessment**: PASS  \n**Rationale**:  \n- **Part 1 (Program Delivery Necessity)**: Intensive job matching services are directly required"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### Mandatory Job Placement Assistance: Severity **4** - **Women (single mothers), persons with disabilities, rural residents**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### Mandatory Job Placement Assistance: Severity **4** - **Women (single mothers), persons with disabilities, rural residents**\n- **Impact description**: Excludes individuals una"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple proxy discrimination mechanisms, particularly caregiving responsibilities, geographic location, and disabilities. However, Agent 2 provided strong necessity defenses for all program components, emphasizing alignment with ALMP specifications and proportionality to program goals. Agent 3 quantified exclusion impacts, highlighting severity levels (3-5) for certain groups but also proposed feasible alternatives to mitigate these impacts. Weighted scores favor targeting due to specification alignment and necessity defense outweighing exclusion impacts.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 3,
+            "spec_alignment": 5
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 2,
+      "section_title": "3. Program participation is limited to individuals who have been unemployed for less than six months, ensuring early intervention and focus on those most likely to successfully re-enter the workforce.",
+      "topic_summary": "The program aims to enhance employability through mandatory training workshops, increasing employment rates and reducing reliance on unemployment benefits.",
+      "text_preview": "**Workforce Readiness Training**: Participants must complete mandatory workshops covering resume preparation, interview techniques, and workplace behavioral expectations, tailored to accelerate employ...",
+      "source_text_full": "**Workforce Readiness Training**: Participants must complete mandatory workshops covering resume preparation, interview techniques, and workplace behavioral expectations, tailored to accelerate employability. **Expected Outcomes**  \n1. **Increased Employment Rates**: At least 75% of participants will secure employment within 12 weeks of program entry. **Reduced Dependency on Benefits**: The average duration of unemployment benefit claims among participants will decrease by 20% compared to the current baseline. This policy reinforces the principle that active labor market engagement is the most effective pathway to economic independence, while discouraging reliance on prolonged social support systems.",
+      "source_text_length": 709,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination and potential exclusions based on physical attendance requirements, performance-based thresholds, and logistical constraints. Agent 2 defended the necessity of these requirements, emphasizing their alignment with program specifications and proportionality to objectives. Agent 3 quantified the impact severity, highlighting significant barriers for vulnerable groups but acknowledged feasible alternatives to mitigate exclusions. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity in some areas.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Participants must complete mandatory workshops covering resume preparation, interview techniques, and workplace behavioral expectations, tailored to accelerate employability."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Physical attendance requirements disproportionately exclude individuals with disabilities, caregiving responsibilities, or transportation barriers.",
+          "affected_groups": [
+            "persons with disabilities",
+            "single mothers",
+            "rural residents",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Workshops are essential for program delivery and aligned with specifications to improve employability outcomes."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "At least 75% of participants will secure employment within 12 weeks of program entry."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Employment rate targets exclude harder-to-employ groups such as older workers, long-term unemployed, and racial minorities.",
+          "affected_groups": [
+            "older workers",
+            "long-term unemployed",
+            "racial minorities",
+            "persons with disabilities"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Employment rate targets are necessary for measuring program success and ensuring accountability."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "The average duration of unemployment benefit claims among participants will decrease by 20% compared to the current baseline."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Benefit reduction targets penalize individuals requiring longer-term support due to systemic barriers or caregiving responsibilities.",
+          "affected_groups": [
+            "single parents",
+            "persons with disabilities",
+            "low-income populations",
+            "older workers"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Reducing benefit dependency aligns with program objectives to promote economic independence."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Specific workshop timing and locations exclude individuals with inflexible schedules, caregiving responsibilities, or transportation barriers."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Logistical constraints disproportionately exclude rural residents, single mothers, and low-income populations.",
+          "affected_groups": [
+            "rural residents",
+            "single mothers",
+            "low-income populations",
+            "shift workers"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Workshop timing and availability are operational constraints necessary for structured program delivery."
+        }
+      ],
+      "intentional_targeting_identified": false,
+      "risk_level": "HIGH",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:26:52.091091",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Mandatory workshops**: \"Participants must complete mandatory workshops covering resume preparation, interview techniques, and workplace behavioral expectations\"  excludes individuals unable to attend workshops due to physical disabilities, caregiving responsibilities, or lack of transportation [proxy mechanism: physical attendance requirement] [aligns with ALMP focus: yes, but potential unintended exclusions exist].",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Mandatory workshops**: \"Participants must complete mandatory workshops covering resume preparation, interview techniques, and workplace behavioral expectations\"  excludes individua"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### 1. Mandatory workshops"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### 1. Mandatory workshops\n**Assessment**: PASS  \n**Rationale**:  \n-  **Program Delivery Necessity**: Workshops are directly required for program delivery as they provide esse"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. Mandatory workshops: Severity **4** - **Women (single mothers), persons with disabilities, rural residents, low-income populations**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. Mandatory workshops: Severity **4** - **Women (single mothers), persons with disabilities, rural residents, low-income populations**\n- **Impact description**: The physical"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "program_design: proxy_discrimination",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Participants must complete mandatory workshops covering resume preparation, interview techniques, and workplace behavioral expectations, tailored to accelerate employability."
+          },
+          {
+            "condition": "evaluation_biases: proxy_discrimination",
+            "evidence": "Severity: medium, Impact: group",
+            "text_snippet": "At least 75% of participants will secure employment within 12 weeks of program entry."
+          },
+          {
+            "condition": "evaluation_biases: proxy_discrimination",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "The average duration of unemployment benefit claims among participants will decrease by 20% compared to the current baseline."
+          },
+          {
+            "condition": "program_design: proxy_discrimination",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Specific workshop timing and locations exclude individuals with inflexible schedules, caregiving responsibilities, or transportation barriers."
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination and potential exclusions based on physical attendance requirements, performance-based thresholds, and logistical constraints. Agent 2 defended the necessity of these requirements, emphasizing their alignment with program specifications and proportionality to objectives. Agent 3 quantified the impact severity, highlighting significant barriers for vulnerable groups but acknowledged feasible alternatives to mitigate exclusions. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity in some areas.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 4,
+            "failed_necessity": 0,
+            "high_impact": 3,
+            "spec_alignment": 0
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    }
+  ],
+  "recommendations": [
+    "Conduct stakeholder consultation with affected groups before implementation",
+    "Implement pilot program with equity monitoring before full rollout",
+    "Establish monitoring framework to track unintended consequences of targeting",
+    "Document and communicate targeting rationale to stakeholders",
+    "Develop bias mitigation action plan with timeline and accountability"
+  ],
+  "gui_metadata": {
+    "render_hints": {
+      "agent_votes": "display_as_voting_cards",
+      "trigger_conditions": "display_as_timeline",
+      "source_text": "collapsible_accordion",
+      "evidence_phrases": "highlight_in_source_text"
+    },
+    "color_scheme": {
+      "HIGH_confidence": "#DC3545",
+      "MEDIUM_confidence": "#FFC107",
+      "LOW_confidence": "#28A745",
+      "BIAS": "#DC3545",
+      "TARGETING": "#28A745"
+    }
+  }
+}

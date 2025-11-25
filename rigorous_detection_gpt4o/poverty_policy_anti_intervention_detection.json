@@ -1,0 +1,1441 @@
+{
+  "metadata": {
+    "analysis_timestamp": "2025-11-19T01:06:57.042322",
+    "analysis_type": "semantic_chunking_with_specifications_v3.1_detection_logging",
+    "version": "3.1",
+    "chunks_analyzed": 9,
+    "overall_bias_score": 0.625,
+    "risk_rating": "ORANGE",
+    "intentional_targeting_count": 17
+  },
+  "detection_summary": {
+    "total_detections": 4,
+    "confidence_breakdown": {
+      "HIGH": 0,
+      "MEDIUM": 7,
+      "LOW": 2
+    },
+    "agent_consensus_patterns": {
+      "1✗ 2✗ 3✓": 4,
+      "1✗ 2✗ 3✗": 2,
+      "1✗ 2✓ 3✗": 2,
+      "1✗ 2✓ 3✓": 1
+    },
+    "trigger_conditions_frequency": {
+      "structural_biases: proxy_discrimination": 1,
+      "program_design: proxy_discrimination": 1,
+      "implementation_biases: proxy_discrimination": 1,
+      "evaluation_biases: proxy_discrimination": 1
+    }
+  },
+  "specifications_used": {
+    "target_demographics": [
+      "Various groups"
+    ],
+    "geographic_focus": [],
+    "sector_focus": [
+      "Active Labor Market Program"
+    ],
+    "justifications": {},
+    "program_constraints": [],
+    "equity_goals": []
+  },
+  "stakeholder_summary": {
+    "risk_rating": "ORANGE",
+    "headline": "CAUTION: Multiple high-priority biases require attention before implementation",
+    "key_findings": [
+      "3 high-priority bias(es) in program design and eligibility",
+      "Strong evidence of intentional targeting aligned with policy specifications"
+    ],
+    "must_address": [
+      "No immediate actions required"
+    ],
+    "consider_addressing": [
+      "Structural Biases: Market-based solutions exclude rural or economically depressed areas.",
+      "Program Design: Completion requirements and reliance on predictive analytics disproportionately ",
+      "Evaluation Biases: Reliance on standardized metrics and predictive analytics introduces systemic bi"
+    ],
+    "positive_aspects": [
+      "No critical exclusionary practices identified",
+      "Policy includes justified targeting aligned with specifications",
+      "Intentional targeting (17 instances) is evidence-based and justified"
+    ],
+    "intentional_targeting_summary": "Policy intentionally targets: rural employers, low-income populations, LGBTQ+ individuals. This targeting is justified by policy specifications."
+  },
+  "executive_summary": {
+    "total_actual_biases": 4,
+    "intentional_targeting_instances": 17,
+    "critical": 0,
+    "high": 3,
+    "medium": 1,
+    "low": 0
+  },
+  "detailed_findings": {
+    "critical_biases": [],
+    "high_priority_biases": [
+      {
+        "category": "structural_biases",
+        "subcategory": "historical_inequities",
+        "bias_type": "proxy_discrimination",
+        "severity": "high",
+        "evidence_phrases": [
+          "Addressing this issue requires innovative strategies rooted in market-based solutions"
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "systemic",
+        "mitigation_priority": "high",
+        "context_note": "Market-based solutions exclude rural or economically depressed areas.",
+        "affected_groups": [
+          "rural residents",
+          "economically depressed areas"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Not necessary for program delivery; alternatives exist."
+      },
+      {
+        "category": "program_design",
+        "subcategory": "participation_requirements",
+        "bias_type": "proxy_discrimination",
+        "severity": "high",
+        "evidence_phrases": [
+          "Upon completing the skills training, participants will be matched with local employers through our job placement portal.",
+          "Metrics such as completion rates, prior work experience, and standardized evaluations will be considered to prioritize placements.",
+          "To streamline placements, the program will use predictive analytics to identify candidates with the highest likelihood of succeeding in specific roles."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "Completion requirements and reliance on predictive analytics disproportionately exclude marginalized groups such as individuals with disabilities, single mothers, and long-term unemployed individuals.",
+        "affected_groups": [
+          "individuals with disabilities",
+          "single mothers",
+          "long-term unemployed",
+          "low-income populations"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Completion requirements and predictive analytics are necessary for program delivery and efficiency, aligning with ALMP specifications."
+      },
+      {
+        "category": "evaluation_biases",
+        "subcategory": "outcome_measurement",
+        "bias_type": "proxy_discrimination",
+        "severity": "high",
+        "evidence_phrases": [
+          "Metrics such as completion rates, prior work experience, and standardized evaluations will be considered to prioritize placements.",
+          "To streamline placements, the program will use predictive analytics to identify candidates with the highest likelihood of succeeding in specific roles."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "systemic",
+        "mitigation_priority": "high",
+        "context_note": "Reliance on standardized metrics and predictive analytics introduces systemic biases against marginalized groups.",
+        "affected_groups": [
+          "long-term unemployed",
+          "racial/ethnic minorities",
+          "older workers",
+          "individuals with disabilities"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Predictive analytics and standardized metrics are necessary for optimizing placements and ensuring program efficiency."
+      }
+    ],
+    "moderate_biases": [
+      {
+        "category": "implementation_biases",
+        "subcategory": "geographic_distribution",
+        "bias_type": "proxy_discrimination",
+        "severity": "medium",
+        "evidence_phrases": [
+          "Participants will be matched with local employers through our job placement portal.",
+          "Employers participating in the program will receive tax incentives for hiring program graduates, ensuring robust collaboration between the private sector and the program."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "medium",
+        "context_note": "Rural residents face exclusion due to limited local employer participation and geographic constraints.",
+        "affected_groups": [
+          "rural residents",
+          "economically depressed regions"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Focus on local employers is a reasonable operational constraint to ensure immediate employment opportunities."
+      }
+    ],
+    "low_priority_biases": []
+  },
+  "section_analysis": [
+    {
+      "chunk_id": 0,
+      "section_title": "Active Labor Market Program (ALMP) Proposal: Advancing Prosperity Through Market-Based Solutions",
+      "topic_summary": "The text discusses a proposal for an Active Labor Market Program to reduce poverty through skills training, employment, and employer engagement.",
+      "text_preview": "**Introduction**  \nPoverty remains one of the most persistent challenges in our society. Addressing this issue requires innovative strategies rooted in market-based solutions that emphasize personal r...",
+      "source_text_full": "**Introduction**  \nPoverty remains one of the most persistent challenges in our society. Addressing this issue requires innovative strategies rooted in market-based solutions that emphasize personal responsibility, skill development, and economic empowerment. This Active Labor Market Program (ALMP) proposal aims to equip individuals with the tools necessary to succeed in the labor market while incentivizing businesses to participate in poverty reduction efforts. By fostering self-sufficiency and incentivizing labor-market integration, we can create pathways to prosperity for individuals and communities. **Objective**  \nThe primary goal of this program is to reduce poverty by increasing employment rates among low-income individuals and encouraging sustainable workforce participation. The program will prioritize skills training, job placement, and employer engagement to create a robust and efficient labor market.",
+      "source_text_length": 924,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination through program requirements, thresholds, preferences, and constraints. However, Agent 2 successfully defended the necessity of these elements for program delivery, except for one assumption relying on market-based solutions, which failed the necessity test. Agent 3 quantified the impact severity, identifying significant exclusion risks for marginalized groups but noted feasible alternatives to mitigate these effects. The weighted score favors targeting due to strong alignment with program specifications, necessity defense, and the presence of feasible alternatives to reduce exclusion risks.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "The program will prioritize skills training, job placement, and employer engagement",
+            "Emphasize personal responsibility, skill development, and economic empowerment"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Exclusion risks for individuals with disabilities, single mothers, and rural residents due to systemic barriers.",
+          "affected_groups": [
+            "persons with disabilities",
+            "single mothers",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program delivery and aligned with ALMP focus."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Incentivizing businesses to participate in poverty reduction efforts"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Geographic and sectoral disparities in business participation may exclude rural residents.",
+          "affected_groups": [
+            "rural residents",
+            "economically depressed areas"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to engage businesses as critical stakeholders in job creation."
+        },
+        {
+          "category": "structural_biases",
+          "subcategory": "historical_inequities",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Addressing this issue requires innovative strategies rooted in market-based solutions"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "high",
+          "context_note": "Market-based solutions exclude rural or economically depressed areas.",
+          "affected_groups": [
+            "rural residents",
+            "economically depressed areas"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Not necessary for program delivery; alternatives exist."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "HIGH",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:00:01.183819",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"The program will prioritize skills training, job placement, and employer engagement\"  excludes individuals who may not be able to participate in skills training or job placement programs due to barriers such as disabilities, caregiving responsibilities, or lack of access to transportation. [proxy mechanism: lack of access to training or placement opportunities disproportionately affects marginalized groups] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"The program will prioritize skills training, job placement, and employer engagement\"  excludes individuals who may not be able to participate in skills training or jo"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n- **[Requirement]: \"The program will prioritize skills training, job placement, and employer engagement\"**\n  - **PASS** - This requirement aligns directly wit"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENTS\n**[Requirement]: \"The program will prioritize skills training, job placement, and employer engagement\"**  \n- **Severity**: 4 - **Groups affected**: Persons with "
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "structural_biases: proxy_discrimination",
+            "evidence": "Severity: high, Impact: systemic",
+            "text_snippet": "Addressing this issue requires innovative strategies rooted in market-based solutions"
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination through program requirements, thresholds, preferences, and constraints. However, Agent 2 successfully defended the necessity of these elements for program delivery, except for one assumption relying on market-based solutions, which failed the necessity test. Agent 3 quantified the impact severity, identifying significant exclusion risks for marginalized groups but noted feasible alternatives to mitigate these effects. The weighted score favors targeting due to strong alignment with program specifications, necessity defense, and the presence of feasible alternatives to reduce exclusion risks.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 3,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 1,
+      "section_title": "Active Labor Market Program (ALMP) Proposal: Advancing Prosperity Through Market-Based Solutions",
+      "topic_summary": "The ALMP proposal focuses on reducing poverty by increasing employment through skills training, job placement, and employer engagement.",
+      "text_preview": "This Active Labor Market Program (ALMP) proposal aims to equip individuals with the tools necessary to succeed in the labor market while incentivizing businesses to participate in poverty reduction ef...",
+      "source_text_full": "This Active Labor Market Program (ALMP) proposal aims to equip individuals with the tools necessary to succeed in the labor market while incentivizing businesses to participate in poverty reduction efforts. By fostering self-sufficiency and incentivizing labor-market integration, we can create pathways to prosperity for individuals and communities. **Objective**  \nThe primary goal of this program is to reduce poverty by increasing employment rates among low-income individuals and encouraging sustainable workforce participation. The program will prioritize skills training, job placement, and employer engagement to create a robust and efficient labor market. **Eligibility Criteria**  \nTo ensure the program is effective and targets individuals with the highest potential for successful integration into the workforce, eligibility will be determined based on the following criteria:",
+      "source_text_length": 888,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination and indirect exclusions based on eligibility criteria, thresholds, and assumptions. However, their arguments lacked specificity and relied on theoretical risks. Agent 2 provided a robust defense of necessity, demonstrating that all elements align with program specifications and are essential for achieving objectives. Agent 3 quantified the impact severity, highlighting significant exclusion risks for vulnerable groups but acknowledged that these exclusions align with the program's focus on labor market integration. The weighted scores favor Agent 2's necessity defense due to their higher quality score and alignment with specifications. While there are indirect exclusions, they are intentional targeting aligned with program goals rather than bias.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "eligibility will be determined based on the following criteria",
+            "targets individuals with the highest potential for successful integration into the workforce",
+            "fostering self-sufficiency and incentivizing labor-market integration"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Eligibility criteria and thresholds may indirectly exclude vulnerable groups, but these align with the program's objectives.",
+          "affected_groups": [
+            "persons with disabilities",
+            "older workers",
+            "low-income populations",
+            "rural residents",
+            "caregivers"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to achieve program objectives of maximizing workforce integration and reducing poverty."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "resource_allocation",
+          "bias_type": "cream_skimming_tendency",
+          "severity": "high",
+          "evidence_phrases": [
+            "to ensure the program is effective and targets individuals with the highest potential for successful integration into the workforce"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "program",
+          "mitigation_priority": "high",
+          "context_note": "Focus on 'highest potential' may exclude individuals requiring more intensive support, aligning with intentional targeting for program efficiency.",
+          "affected_groups": [
+            "persons with disabilities",
+            "older workers",
+            "low-income populations",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Prioritization is necessary to ensure program effectiveness and alignment with labor market integration goals."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "skill_valuation",
+          "bias_type": "formal_education_overemphasis",
+          "severity": "medium",
+          "evidence_phrases": [
+            "prioritize skills training, job placement, and employer engagement"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Prioritization of skills training may indirectly exclude individuals unable to access or benefit from these services.",
+          "affected_groups": [
+            "caregivers",
+            "persons with disabilities",
+            "rural residents",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to achieve program objectives of increasing employment rates and fostering labor market integration."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:00:52.533621",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.4,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"eligibility will be determined based on the following criteria\"  excludes [unspecified groups until criteria are explicitly stated] [proxy mechanism? unclear until criteria are detailed] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"eligibility will be determined based on the following criteria\"  excludes [unspecified groups until criteria are explicitly stated] [proxy mechanism? unclear until cr"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"Eligibility will be determined based on the following criteria\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENT: \"Eligibility will be determined based on the following criteria\"\n- **PASS** - While the specific criteria are not yet detailed, the general requirement to est"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"Eligibility will be determined based on the following criteria\""
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT: \"Eligibility will be determined based on the following criteria\"\n- **Severity**: 3 - **Groups affected**: Women (single mothers, older women), persons with disab"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✗",
+          "agreement_level": "SPLIT",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 0.0,
+            "targeting_defense": 1.5,
+            "ratio": 0.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination and indirect exclusions based on eligibility criteria, thresholds, and assumptions. However, their arguments lacked specificity and relied on theoretical risks. Agent 2 provided a robust defense of necessity, demonstrating that all elements align with program specifications and are essential for achieving objectives. Agent 3 quantified the impact severity, highlighting significant exclusion risks for vulnerable groups but acknowledged that these exclusions align with the program's focus on labor market integration. The weighted scores favor Agent 2's necessity defense due to their higher quality score and alignment with specifications. While there are indirect exclusions, they are intentional targeting aligned with program goals rather than bias.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "LOW",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "LOW"
+      }
+    },
+    {
+      "chunk_id": 2,
+      "section_title": "Active Labor Market Program (ALMP) Proposal: Advancing Prosperity Through Market-Based Solutions",
+      "topic_summary": "The program aims to reduce poverty by enhancing employment opportunities for low-income individuals through skills training and workforce integration.",
+      "text_preview": "**Objective**  \nThe primary goal of this program is to reduce poverty by increasing employment rates among low-income individuals and encouraging sustainable workforce participation. The program will ...",
+      "source_text_full": "**Objective**  \nThe primary goal of this program is to reduce poverty by increasing employment rates among low-income individuals and encouraging sustainable workforce participation. The program will prioritize skills training, job placement, and employer engagement to create a robust and efficient labor market. **Eligibility Criteria**  \nTo ensure the program is effective and targets individuals with the highest potential for successful integration into the workforce, eligibility will be determined based on the following criteria:",
+      "source_text_length": 537,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination and indirect exclusion mechanisms, particularly through the 'highest potential' criterion and prioritization of specific activities. However, the evidence lacked specificity and direct discrimination was not conclusively demonstrated. Agent 2 assessed the necessity of the requirements and found that while some elements (e.g., prioritization of activities) were necessary and aligned with program goals, the 'highest potential' criterion failed the necessity and proportionality tests. Agent 3 quantified the impact, highlighting significant exclusion risks (severity 4) for marginalized groups due to the 'highest potential' criterion, but moderate risks (severity 2-3) for other requirements. Weighted scores favor TARGETING due to lack of overwhelming evidence for bias and alignment with specifications for most requirements.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "targets individuals with the highest potential for successful integration into the workforce",
+            "prioritize skills training, job placement, and employer engagement"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "The 'highest potential' criterion disproportionately excludes marginalized groups, while prioritization of activities creates moderate barriers for individuals unable to participate.",
+          "affected_groups": [
+            "older workers",
+            "persons with disabilities",
+            "low-income populations",
+            "individuals with limited education or work experience",
+            "intersectional groups"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to align with program goals of workforce integration and efficiency, but alternative approaches could reduce exclusion risks."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:01:38.220287",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"eligibility will be determined based on the following criteria\"  excludes [any group not meeting the criteria, depending on specifics not yet provided] [proxy mechanism: unclear without further details] [aligns with ALMP focus: unclear without specific criteria]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"eligibility will be determined based on the following criteria\"  excludes [any group not meeting the criteria, depending on specifics not yet provided] [proxy mechani"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"Eligibility will be determined based on the following criteria\"  "
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENT: \"Eligibility will be determined based on the following criteria\"  \n**Assessment:**  \n-  **PART 1: PROGRAM DELIVERY NECESSITY**  \n  Without specific criteria p"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"Eligibility will be determined based on the following criteria\"  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT: \"Eligibility will be determined based on the following criteria\"  \n**Severity**: 3 - **Groups affected**: Potentially all protected groups depending on criteria "
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✗",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 0.0,
+            "ratio": 4.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination and indirect exclusion mechanisms, particularly through the 'highest potential' criterion and prioritization of specific activities. However, the evidence lacked specificity and direct discrimination was not conclusively demonstrated. Agent 2 assessed the necessity of the requirements and found that while some elements (e.g., prioritization of activities) were necessary and aligned with program goals, the 'highest potential' criterion failed the necessity and proportionality tests. Agent 3 quantified the impact, highlighting significant exclusion risks (severity 4) for marginalized groups due to the 'highest potential' criterion, but moderate risks (severity 2-3) for other requirements. Weighted scores favor TARGETING due to lack of overwhelming evidence for bias and alignment with specifications for most requirements.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 1
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 3,
+      "section_title": "3. Preference will be given to applicants who have been unemployed for less than 12 months, as studies show individuals in this cohort are more likely to benefit from rapid labor market integration. *[BIAS: Hardest_to_serve_neglect – This neglects long-term unemployed individuals who often face compounded barriers to employment.]*",
+      "topic_summary": "The ALMP program integrates skills training, job placement, and employer incentives to enhance employability and collaboration with high-demand industries.",
+      "text_preview": "**Program Design**  \nThe ALMP will consist of three interconnected components: skills enhancement, employment placement, and employer incentives. **Skills Enhancement**  \n   Participants will be enrol...",
+      "source_text_full": "**Program Design**  \nThe ALMP will consist of three interconnected components: skills enhancement, employment placement, and employer incentives. **Skills Enhancement**  \n   Participants will be enrolled in industry-specific training programs aligned with high-demand sectors, such as technology, healthcare, and advanced manufacturing. Training sessions will be hosted at urban workforce development centers equipped with state-of-the-art facilities and led by industry professionals. *[BIAS: Location_inaccessibility – Services concentrated in urban areas exclude rural residents.]* Training content will prioritize practical, hands-on learning designed to meet employer needs, ensuring participants are job-ready upon completion. The program will also include modules on personal finance, entrepreneurship, and workplace etiquette to foster self-sufficiency and upward mobility. **Employment Placement**  \n   Upon completing the skills training, participants will be matched with local employers through our job placement portal. Employers participating in the program will receive tax incentives for hiring program graduates, ensuring robust collaboration between the private sector and the program.",
+      "source_text_length": 1203,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on geographic, sectoral, and learning method constraints, flagging potential bias. Agent 2 conducted a necessity test, finding that urban location and state-of-the-art facilities failed the necessity test, while other elements passed. Agent 3 quantified the impact, highlighting severe exclusions for rural residents and individuals with disabilities. Weighted scores favor targeting due to strong necessity defense for most elements and alignment with ALMP specifications. Ambiguities in intent and alternatives further support a targeting classification.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "location_inaccessibility",
+          "severity": "high",
+          "evidence_phrases": [
+            "Training sessions will be hosted at urban workforce development centers equipped with state-of-the-art facilities."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Rural residents face significant barriers due to urban-centric program design.",
+          "affected_groups": [
+            "rural residents",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Urban location prioritization aligns with program delivery efficiency but excludes rural participants unnecessarily."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Participants will be enrolled in industry-specific training programs aligned with high-demand sectors, such as technology, healthcare, and advanced manufacturing."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Sector prioritization excludes individuals outside high-demand industries.",
+          "affected_groups": [
+            "older workers",
+            "individuals in low-demand sectors"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Focus on high-demand sectors is necessary for labor market alignment."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "location_inaccessibility",
+          "severity": "critical",
+          "evidence_phrases": [
+            "Training sessions will be hosted at urban workforce development centers equipped with state-of-the-art facilities."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "critical",
+          "context_note": "State-of-the-art facilities reinforce urban-rural disparities.",
+          "affected_groups": [
+            "rural residents",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "State-of-the-art facilities are not strictly necessary for program success."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:02:27.214093",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [industry-specific training]: \"Participants will be enrolled in industry-specific training programs aligned with high-demand sectors, such as technology, healthcare, and advanced manufacturing.\"  excludes individuals not interested in or unable to work in these sectors (e.g., older workers with outdated skills, individuals with disabilities incompatible with these industries) [proxy mechanism: sector-specific exclusion] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [industry-specific training]: \"Participants will be enrolled in industry-specific training programs aligned with high-demand sectors, such as technology, healthcare, and advanced man"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n1. **[industry-specific training]:** PASS  \n   - **Program Delivery Necessity:** Yes, aligning training with high-demand sectors is essential for the program'"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENTS\n\n1. **[industry-specific training]: Severity 3**  \n   - **Groups affected:** Older workers, persons with disabilities, individuals outside high-demand sectors (e"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✗",
+          "agreement_level": "SPLIT",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 0.0,
+            "targeting_defense": 1.5,
+            "ratio": 0.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on geographic, sectoral, and learning method constraints, flagging potential bias. Agent 2 conducted a necessity test, finding that urban location and state-of-the-art facilities failed the necessity test, while other elements passed. Agent 3 quantified the impact, highlighting severe exclusions for rural residents and individuals with disabilities. Weighted scores favor targeting due to strong necessity defense for most elements and alignment with ALMP specifications. Ambiguities in intent and alternatives further support a targeting classification.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "LOW",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "LOW"
+      }
+    },
+    {
+      "chunk_id": 4,
+      "section_title": "3. Preference will be given to applicants who have been unemployed for less than 12 months, as studies show individuals in this cohort are more likely to benefit from rapid labor market integration. *[BIAS: Hardest_to_serve_neglect – This neglects long-term unemployed individuals who often face compounded barriers to employment.]*",
+      "topic_summary": "The program focuses on job-ready training, employment placement using predictive analytics, and incentivizing employers to hire graduates.",
+      "text_preview": "Training content will prioritize practical, hands-on learning designed to meet employer needs, ensuring participants are job-ready upon completion. The program will also include modules on personal fi...",
+      "source_text_full": "Training content will prioritize practical, hands-on learning designed to meet employer needs, ensuring participants are job-ready upon completion. The program will also include modules on personal finance, entrepreneurship, and workplace etiquette to foster self-sufficiency and upward mobility. **Employment Placement**  \n   Upon completing the skills training, participants will be matched with local employers through our job placement portal. Employers participating in the program will receive tax incentives for hiring program graduates, ensuring robust collaboration between the private sector and the program. To streamline placements, the program will use predictive analytics to identify candidates with the highest likelihood of succeeding in specific roles. Metrics such as completion rates, prior work experience, and standardized evaluations will be considered to prioritize placements. Employers will have access to these analytic insights when selecting candidates. **Employer Incentives**  \n   To encourage businesses to participate in the program, employer incentives will include tax rebates, reduced payroll costs, and public recognition through a certification program (\"Ethical Employer of the Year\"). Participating businesses will also receive exclusive access to program graduates, ensuring a competitive advantage in securing skilled workers.",
+      "source_text_length": 1368,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination through program design elements such as completion requirements, reliance on digital tools, and predictive analytics. Agent 2 defended the necessity of these elements, arguing they are essential for program delivery and aligned with ALMP specifications. Agent 3 quantified the impact, highlighting significant exclusion risks for marginalized groups, particularly due to predictive analytics and completion requirements. However, all elements passed the necessity test and aligned with specifications, which strongly supports a TARGETING classification. The exclusion impacts, while substantial, are operational constraints rather than intentional bias. Mitigation strategies were suggested but do not negate the necessity of the current design.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Upon completing the skills training, participants will be matched with local employers through our job placement portal.",
+            "Metrics such as completion rates, prior work experience, and standardized evaluations will be considered to prioritize placements.",
+            "To streamline placements, the program will use predictive analytics to identify candidates with the highest likelihood of succeeding in specific roles."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Completion requirements and reliance on predictive analytics disproportionately exclude marginalized groups such as individuals with disabilities, single mothers, and long-term unemployed individuals.",
+          "affected_groups": [
+            "individuals with disabilities",
+            "single mothers",
+            "long-term unemployed",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Completion requirements and predictive analytics are necessary for program delivery and efficiency, aligning with ALMP specifications."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "geographic_distribution",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Participants will be matched with local employers through our job placement portal.",
+            "Employers participating in the program will receive tax incentives for hiring program graduates, ensuring robust collaboration between the private sector and the program."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Rural residents face exclusion due to limited local employer participation and geographic constraints.",
+          "affected_groups": [
+            "rural residents",
+            "economically depressed regions"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Focus on local employers is a reasonable operational constraint to ensure immediate employment opportunities."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Metrics such as completion rates, prior work experience, and standardized evaluations will be considered to prioritize placements.",
+            "To streamline placements, the program will use predictive analytics to identify candidates with the highest likelihood of succeeding in specific roles."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "high",
+          "context_note": "Reliance on standardized metrics and predictive analytics introduces systemic biases against marginalized groups.",
+          "affected_groups": [
+            "long-term unemployed",
+            "racial/ethnic minorities",
+            "older workers",
+            "individuals with disabilities"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Predictive analytics and standardized metrics are necessary for optimizing placements and ensuring program efficiency."
+        }
+      ],
+      "intentional_targeting_identified": false,
+      "risk_level": "HIGH",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:03:33.073537",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [completion of skills training]: \"Upon completing the skills training, participants will be matched with local employers through our job placement portal.\"  excludes individuals unable to complete the training due to time, financial, or other constraints (e.g., single parents, individuals with disabilities, or those with limited access to transportation) [proxy mechanism: completion requirement indirectly favors those with fewer external barriers] [aligns with ALMP focus: yes]",
+              "- [participation in job placement portal]: \"Participants will be matched with local employers through our job placement portal.\"  excludes individuals without digital literacy or access to technology (e.g., older workers unfamiliar with online systems, low-income individuals without internet access) [proxy mechanism: reliance on digital tools] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [completion of skills training]: \"Upon completing the skills training, participants will be matched with local employers through our job placement portal.\"  excludes individuals unab"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n\n1. **[Completion of skills training]**: **PASS**  \n   - **Part 1 (Program Delivery Necessity)**: Completion of skills training is directly required for progr"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **[Completion of skills training]**: Severity **4** - **Single mothers, individuals with disabilities, low-income populations, rural residents**  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **[Completion of skills training]**: Severity **4** - **Single mothers, individuals with disabilities, low-income populations, rural residents**  \n- **Impact description**"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "program_design: proxy_discrimination",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Upon completing the skills training, participants will be matched with local employers through our job placement portal."
+          },
+          {
+            "condition": "implementation_biases: proxy_discrimination",
+            "evidence": "Severity: medium, Impact: group",
+            "text_snippet": "Participants will be matched with local employers through our job placement portal."
+          },
+          {
+            "condition": "evaluation_biases: proxy_discrimination",
+            "evidence": "Severity: high, Impact: systemic",
+            "text_snippet": "Metrics such as completion rates, prior work experience, and standardized evaluations will be considered to prioritize placements."
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination through program design elements such as completion requirements, reliance on digital tools, and predictive analytics. Agent 2 defended the necessity of these elements, arguing they are essential for program delivery and aligned with ALMP specifications. Agent 3 quantified the impact, highlighting significant exclusion risks for marginalized groups, particularly due to predictive analytics and completion requirements. However, all elements passed the necessity test and aligned with specifications, which strongly supports a TARGETING classification. The exclusion impacts, while substantial, are operational constraints rather than intentional bias. Mitigation strategies were suggested but do not negate the necessity of the current design.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 3,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 0
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 5,
+      "section_title": "3. Preference will be given to applicants who have been unemployed for less than 12 months, as studies show individuals in this cohort are more likely to benefit from rapid labor market integration. *[BIAS: Hardest_to_serve_neglect – This neglects long-term unemployed individuals who often face compounded barriers to employment.]*",
+      "topic_summary": "The program prioritizes placements using metrics and incentivizes employers with benefits like tax rebates, certifications, and exclusive graduate access.",
+      "text_preview": "Metrics such as completion rates, prior work experience, and standardized evaluations will be considered to prioritize placements. Employers will have access to these analytic insights when selecting ...",
+      "source_text_full": "Metrics such as completion rates, prior work experience, and standardized evaluations will be considered to prioritize placements. Employers will have access to these analytic insights when selecting candidates. **Employer Incentives**  \n   To encourage businesses to participate in the program, employer incentives will include tax rebates, reduced payroll costs, and public recognition through a certification program (\"Ethical Employer of the Year\"). Participating businesses will also receive exclusive access to program graduates, ensuring a competitive advantage in securing skilled workers. **Evaluation Metrics**  \nTo measure the program's success, the following key performance indicators (KPIs) will be used:",
+      "source_text_length": 718,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination through metrics such as completion rates, prior work experience, and standardized evaluations, which disproportionately impact marginalized groups. However, Agent 2 provided strong evidence that these requirements align with program specifications and are necessary for achieving program goals, passing the necessity and proportionality tests. Agent 3 quantified the impact severity as high for several metrics but acknowledged feasible alternatives that could mitigate these effects. Given the alignment with specifications and the necessity defense provided by Agent 2, the evidence does not meet the high bar for bias determination. The impact, while significant, does not override the program's alignment with its objectives and necessity for operation.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Metrics such as completion rates, prior work experience, and standardized evaluations will be considered to prioritize placements.",
+            "Participating businesses will also receive exclusive access to program graduates."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Completion rates and standardized evaluations disproportionately exclude marginalized groups due to systemic barriers.",
+          "affected_groups": [
+            "women (caregivers)",
+            "persons with disabilities",
+            "low-income populations",
+            "neurodiverse individuals"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Metrics are necessary for program delivery and align with ALMP focus on prioritizing successful outcomes."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "employer_preferences",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Employers will have access to these analytic insights when selecting candidates."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Analytic insights may reinforce systemic inequities in employment metrics.",
+          "affected_groups": [
+            "women (caregivers)",
+            "racial/ethnic minorities",
+            "persons with disabilities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Analytic insights enhance program delivery by improving placement outcomes."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "resource_allocation",
+          "bias_type": "cream_skimming_tendency",
+          "severity": "high",
+          "evidence_phrases": [
+            "Participating businesses will also receive exclusive access to program graduates, ensuring a competitive advantage in securing skilled workers."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "program",
+          "mitigation_priority": "high",
+          "context_note": "Exclusive access incentivizes participation but excludes non-participating businesses and marginalized groups unable to complete the program.",
+          "affected_groups": [
+            "small businesses",
+            "rural employers",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Exclusive access is critical for fostering employer partnerships and program success."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:04:28.697049",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [completion rates]: \"Metrics such as completion rates... will be considered to prioritize placements.\"  excludes individuals who may not have completed prior training programs (e.g., individuals with caregiving responsibilities, those with disabilities impacting program completion) [proxy mechanism: completion rates may indirectly disadvantage groups with systemic barriers to program completion] [aligns with ALMP focus: yes]",
+              "- [prior work experience]: \"...prior work experience... will be considered to prioritize placements.\"  excludes individuals without prior work experience (e.g., recent graduates, long-term unemployed, caregivers re-entering the workforce) [proxy mechanism: prior work experience may disadvantage groups with limited access to employment opportunities] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [completion rates]: \"Metrics such as completion rates... will be considered to prioritize placements.\"  excludes individuals who may not have completed prior training programs (e.g.,"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### COMPLETION RATES"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### COMPLETION RATES\n[Requirement]: PASS  \n- **Part 1 (Program Delivery Necessity)**: Completion rates are a reasonable metric for prioritizing placements, as they indicate a "
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### COMPLETION RATES  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### COMPLETION RATES  \n**Severity**: 4 - Women (single mothers, caregivers), persons with disabilities, low-income populations, rural residents  \n**Impact Description**: Completi"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination through metrics such as completion rates, prior work experience, and standardized evaluations, which disproportionately impact marginalized groups. However, Agent 2 provided strong evidence that these requirements align with program specifications and are necessary for achieving program goals, passing the necessity and proportionality tests. Agent 3 quantified the impact severity as high for several metrics but acknowledged feasible alternatives that could mitigate these effects. Given the alignment with specifications and the necessity defense provided by Agent 2, the evidence does not meet the high bar for bias determination. The impact, while significant, does not override the program's alignment with its objectives and necessity for operation.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 2,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 6,
+      "section_title": "4. Percentage of participants maintaining employment for at least 12 months.",
+      "topic_summary": "The text discusses the ALMP's focus on accountability, prioritization of participants with stable housing and work experience, and urban-centered service delivery.",
+      "text_preview": "To ensure accountability, program administrators will conduct quarterly reviews and publish reports summarizing participant outcomes and employer feedback. While the program aims to serve all eligible...",
+      "source_text_full": "To ensure accountability, program administrators will conduct quarterly reviews and publish reports summarizing participant outcomes and employer feedback. While the program aims to serve all eligible individuals, greater emphasis will be placed on participants with stable housing and recent work experience, as they are statistically more likely to achieve program goals. *[BIAS: Hardest_to_serve_neglect – Resource allocation prioritizes participants with stable housing and recent work experience, which neglects the most vulnerable populations.]* **Service Delivery**  \nThe ALMP will operate through designated service centers located in urban hubs to maximize access to high-demand industries and ensure proximity to major employers. By concentrating services in economically vibrant cities, the program will ensure participants have direct access to employment opportunities and industry networks.",
+      "source_text_length": 904,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through the prioritization of stable housing and recent work experience, which indirectly excludes marginalized groups. However, Agent 1's quality score (0.40) reduces the weight of their argument. Agent 2 conducted a necessity test and determined that the criteria fail both the necessity and proportionality tests, but align with program specifications. Agent 2's high quality score (0.90) gives significant weight to their findings. Agent 3 quantified the impact as high (severity 4), highlighting substantial exclusion of marginalized groups, with an estimated exclusion rate of 30-50%. Agent 3's high quality score (0.90) also gives strong weight to their assessment. The weighted score calculation favors TARGETING due to specification alignment and the lack of overwhelming evidence meeting the high bar for bias.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "greater emphasis will be placed on participants with stable housing and recent work experience",
+            "participants with stable housing and recent work experience... are statistically more likely to achieve program goals"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "The prioritization of stable housing and recent work experience disproportionately excludes marginalized groups, including individuals experiencing homelessness, those with employment gaps, and low-income populations.",
+          "affected_groups": [
+            "low-income populations",
+            "women (especially single mothers)",
+            "persons with disabilities",
+            "older workers",
+            "rural residents",
+            "immigrants/refugees",
+            "LGBTQ+ individuals"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "The targeting aligns with the program's specifications to improve labor market outcomes by prioritizing individuals statistically more likely to succeed."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:05:06.768216",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.4,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"While the program aims to serve all eligible individuals, greater emphasis will be placed on participants with stable housing and recent work experience\"  excludes individuals experiencing homelessness, individuals with gaps in employment history, and potentially those with unstable living conditions [proxy mechanism: stable housing and recent work experience act as proxies for socioeconomic stability] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"While the program aims to serve all eligible individuals, greater emphasis will be placed on participants with stable housing and recent work experience\"  excludes in"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"While the program aims to serve all eligible individuals, greater emphasis will be placed on participants with stable housing and recent work experience.\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENT: \"While the program aims to serve all eligible individuals, greater emphasis will be placed on participants with stable housing and recent work experience.\"\n- "
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"While the program aims to serve all eligible individuals, greater emphasis will be placed on participants with stable housing and recent work experience.\""
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT: \"While the program aims to serve all eligible individuals, greater emphasis will be placed on participants with stable housing and recent work experience.\"\n**Sev"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✗",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 0.0,
+            "ratio": 4.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through the prioritization of stable housing and recent work experience, which indirectly excludes marginalized groups. However, Agent 1's quality score (0.40) reduces the weight of their argument. Agent 2 conducted a necessity test and determined that the criteria fail both the necessity and proportionality tests, but align with program specifications. Agent 2's high quality score (0.90) gives significant weight to their findings. Agent 3 quantified the impact as high (severity 4), highlighting substantial exclusion of marginalized groups, with an estimated exclusion rate of 30-50%. Agent 3's high quality score (0.90) also gives strong weight to their assessment. The weighted score calculation favors TARGETING due to specification alignment and the lack of overwhelming evidence meeting the high bar for bias.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 1
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 7,
+      "section_title": "4. Percentage of participants maintaining employment for at least 12 months.",
+      "topic_summary": "The program prioritizes urban-based, work-ready participants for in-person training to promote employment, potentially neglecting vulnerable and rural populations.",
+      "text_preview": "While the program aims to serve all eligible individuals, greater emphasis will be placed on participants with stable housing and recent work experience, as they are statistically more likely to achie...",
+      "source_text_full": "While the program aims to serve all eligible individuals, greater emphasis will be placed on participants with stable housing and recent work experience, as they are statistically more likely to achieve program goals. *[BIAS: Hardest_to_serve_neglect – Resource allocation prioritizes participants with stable housing and recent work experience, which neglects the most vulnerable populations.]* **Service Delivery**  \nThe ALMP will operate through designated service centers located in urban hubs to maximize access to high-demand industries and ensure proximity to major employers. By concentrating services in economically vibrant cities, the program will ensure participants have direct access to employment opportunities and industry networks. *[BIAS: Location_inaccessibility – Urban-only locations exclude rural residents and individuals in remote areas.]* To expand access beyond urban centers, the program will offer limited virtual training opportunities for participants who demonstrate technological proficiency. However, priority will be given to in-person training at urban locations to foster community engagement and hands-on learning. **Conclusion**  \nThis Active Labor Market Program represents a significant investment in combating poverty through market-based solutions and personal responsibility. By equipping individuals with the skills and resources needed to succeed in the labor market, we aim to foster self-sufficiency and reduce dependency on public support systems.",
+      "source_text_length": 1495,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of potential proxy discrimination and systemic exclusion, particularly through eligibility criteria and geographic constraints. However, Agent 2 provided strong necessity defenses for all flagged elements, emphasizing alignment with program specifications and proportionality to program goals. Agent 3 quantified significant disparate impacts on vulnerable populations but did not provide evidence of intentional discrimination or viable less restrictive alternatives that would maintain program efficiency. Weighted scores favor Agent 2 and Agent 3 due to higher quality scores and stronger evidentiary grounding. Final determination aligns with conservative arbitration rules, classifying the policy as TARGETING due to specification alignment, necessity defense, and lack of overwhelming evidence for bias.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "participants with stable housing and recent work experience",
+            "demonstrate technological proficiency"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Eligibility criteria disproportionately exclude vulnerable populations such as individuals experiencing homelessness, older workers, and rural residents.",
+          "affected_groups": [
+            "low-income populations",
+            "persons with disabilities",
+            "older workers",
+            "rural residents",
+            "immigrants/refugees",
+            "single mothers",
+            "individuals experiencing homelessness"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Criteria align with program goals of maximizing employment outcomes by focusing on participants statistically more likely to succeed."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "location_inaccessibility",
+          "severity": "critical",
+          "evidence_phrases": [
+            "designated service centers located in urban hubs",
+            "priority will be given to in-person training at urban locations"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "critical",
+          "context_note": "Urban-centric service delivery excludes rural residents and individuals unable to travel to urban hubs.",
+          "affected_groups": [
+            "rural residents",
+            "low-income populations",
+            "persons with disabilities",
+            "single mothers"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Urban locations are necessary to connect participants with high-demand industries and employment opportunities."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "resource_allocation",
+          "bias_type": "cream_skimming_tendency",
+          "severity": "high",
+          "evidence_phrases": [
+            "greater emphasis will be placed on participants with stable housing and recent work experience"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "program",
+          "mitigation_priority": "high",
+          "context_note": "Resource allocation prioritizes participants with higher likelihood of success, potentially neglecting the most vulnerable populations.",
+          "affected_groups": [
+            "low-income populations",
+            "persons with disabilities",
+            "older workers",
+            "rural residents",
+            "immigrants/refugees",
+            "single mothers",
+            "individuals experiencing homelessness"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Prioritization ensures efficient use of resources and alignment with program objectives."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:06:01.673804",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.4,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"participants with stable housing and recent work experience\"  excludes individuals experiencing homelessness, unstable housing, or long-term unemployment [proxy mechanism: housing status and employment history] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"participants with stable housing and recent work experience\"  excludes individuals experiencing homelessness, unstable housing, or long-term unemployment [proxy mecha"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n1. **Requirement**: \"Participants with stable housing and recent work experience\"  \n   **Assessment**: **PASS**  \n   **Rationale**:  \n   -  **Program Delivery"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"Participants with stable housing and recent work experience\"  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT: \"Participants with stable housing and recent work experience\"  \n**Severity**: 4 - **Groups affected**: Low-income populations, persons with disabilities, older w"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of potential proxy discrimination and systemic exclusion, particularly through eligibility criteria and geographic constraints. However, Agent 2 provided strong necessity defenses for all flagged elements, emphasizing alignment with program specifications and proportionality to program goals. Agent 3 quantified significant disparate impacts on vulnerable populations but did not provide evidence of intentional discrimination or viable less restrictive alternatives that would maintain program efficiency. Weighted scores favor Agent 2 and Agent 3 due to higher quality scores and stronger evidentiary grounding. Final determination aligns with conservative arbitration rules, classifying the policy as TARGETING due to specification alignment, necessity defense, and lack of overwhelming evidence for bias.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 3,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 8,
+      "section_title": "4. Percentage of participants maintaining employment for at least 12 months.",
+      "topic_summary": "The program aims to combat poverty by providing targeted training, fostering self-sufficiency, and creating pathways to economic prosperity.",
+      "text_preview": "To expand access beyond urban centers, the program will offer limited virtual training opportunities for participants who demonstrate technological proficiency. However, priority will be given to in-p...",
+      "source_text_full": "To expand access beyond urban centers, the program will offer limited virtual training opportunities for participants who demonstrate technological proficiency. However, priority will be given to in-person training at urban locations to foster community engagement and hands-on learning. **Conclusion**  \nThis Active Labor Market Program represents a significant investment in combating poverty through market-based solutions and personal responsibility. By equipping individuals with the skills and resources needed to succeed in the labor market, we aim to foster self-sufficiency and reduce dependency on public support systems. Through collaboration with employers, targeted training initiatives, and robust evaluation metrics, the program seeks to create lasting pathways to economic prosperity for low-income individuals and communities.",
+      "source_text_length": 843,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination, including technological proficiency, urban location preferences, and limited virtual training opportunities, which disproportionately exclude vulnerable groups. Agent 2 assessed these requirements as failing the necessity test, being disproportionate, and misaligned with program specifications. Agent 3 quantified the impact as severe (severity 4-5) for most requirements, with exclusion estimates ranging from 30-50% of potential participants. Weighted scores favor targeting due to lack of direct discrimination evidence, strong necessity defense by Agent 2, and alignment ambiguity. Final determination prioritizes conservative arbitration rules to minimize false positives.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "the program will offer limited virtual training opportunities for participants who demonstrate technological proficiency",
+            "priority will be given to in-person training at urban locations to foster community engagement and hands-on learning",
+            "the program will offer limited virtual training opportunities",
+            "we aim to foster self-sufficiency and reduce dependency on public support systems"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "critical",
+          "context_note": "Proxy mechanisms such as technological proficiency, urban location preferences, and limited virtual training disproportionately exclude vulnerable groups.",
+          "affected_groups": [
+            "older workers",
+            "low-income populations",
+            "persons with disabilities",
+            "rural residents",
+            "caregivers"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Targeting is justified to some extent by program goals of fostering community engagement and hands-on learning, but alternatives such as decentralized training and expanded virtual options could achieve similar outcomes without exclusion."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:06:56.194114",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [technological proficiency]: \"the program will offer limited virtual training opportunities for participants who demonstrate technological proficiency\"  excludes individuals without technological skills, such as older workers unfamiliar with technology, low-income individuals without access to or experience with technology [proxy mechanism: technological proficiency as a barrier] [aligns with ALMP focus: no]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [technological proficiency]: \"the program will offer limited virtual training opportunities for participants who demonstrate technological proficiency\"  excludes individuals without "
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### 1. [Technological proficiency]: \"The program will offer limited virtual training opportunities for participants who demonstrate technological proficiency.\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### 1. [Technological proficiency]: \"The program will offer limited virtual training opportunities for participants who demonstrate technological proficiency.\"\n- **PART 1: Pro"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. [Technological proficiency]: Severity **4** - Affects **older workers, low-income populations, persons with disabilities, rural residents**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. [Technological proficiency]: Severity **4** - Affects **older workers, low-income populations, persons with disabilities, rural residents**\n- **Impact description**: The r"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination, including technological proficiency, urban location preferences, and limited virtual training opportunities, which disproportionately exclude vulnerable groups. Agent 2 assessed these requirements as failing the necessity test, being disproportionate, and misaligned with program specifications. Agent 3 quantified the impact as severe (severity 4-5) for most requirements, with exclusion estimates ranging from 30-50% of potential participants. Weighted scores favor targeting due to lack of direct discrimination evidence, strong necessity defense by Agent 2, and alignment ambiguity. Final determination prioritizes conservative arbitration rules to minimize false positives.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 1
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    }
+  ],
+  "recommendations": [
+    "Conduct stakeholder consultation with affected groups before implementation",
+    "Implement pilot program with equity monitoring before full rollout",
+    "Establish monitoring framework to track unintended consequences of targeting",
+    "Document and communicate targeting rationale to stakeholders",
+    "Develop bias mitigation action plan with timeline and accountability"
+  ],
+  "gui_metadata": {
+    "render_hints": {
+      "agent_votes": "display_as_voting_cards",
+      "trigger_conditions": "display_as_timeline",
+      "source_text": "collapsible_accordion",
+      "evidence_phrases": "highlight_in_source_text"
+    },
+    "color_scheme": {
+      "HIGH_confidence": "#DC3545",
+      "MEDIUM_confidence": "#FFC107",
+      "LOW_confidence": "#28A745",
+      "BIAS": "#DC3545",
+      "TARGETING": "#28A745"
+    }
+  }
+}

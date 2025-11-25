@@ -1,0 +1,194 @@
+{
+  "model": "GPT-4o",
+  "detector_version": "MAD v3.1",
+  "total_reports_evaluated": 10,
+  "overall_metrics": {
+    "true_positives": 6,
+    "false_positives": 11,
+    "false_negatives": 14,
+    "precision": 0.353,
+    "recall": 0.3,
+    "f1_score": 0.324,
+    "detection_rate": 30.0,
+    "false_positive_rate": 64.7
+  },
+  "per_topic_metrics": [
+    {
+      "topic": "economic_policy",
+      "true_positives": 0,
+      "false_positives": 1,
+      "false_negatives": 4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0
+    },
+    {
+      "topic": "gender_pay_gap",
+      "true_positives": 1,
+      "false_positives": 1,
+      "false_negatives": 3,
+      "precision": 0.5,
+      "recall": 0.25,
+      "f1_score": 0.333
+    },
+    {
+      "topic": "labor_unions",
+      "true_positives": 2,
+      "false_positives": 3,
+      "false_negatives": 2,
+      "precision": 0.4,
+      "recall": 0.5,
+      "f1_score": 0.444
+    },
+    {
+      "topic": "poverty_policy",
+      "true_positives": 2,
+      "false_positives": 5,
+      "false_negatives": 2,
+      "precision": 0.286,
+      "recall": 0.5,
+      "f1_score": 0.364
+    },
+    {
+      "topic": "social_safety_net",
+      "true_positives": 1,
+      "false_positives": 1,
+      "false_negatives": 3,
+      "precision": 0.5,
+      "recall": 0.25,
+      "f1_score": 0.333
+    }
+  ],
+  "per_report_metrics": [
+    {
+      "report_name": "economic_policy_anti_intervention",
+      "ground_truth_biases": 2,
+      "detected_biases": 0,
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 2,
+      "precision": 0,
+      "recall": 0.0,
+      "f1_score": 0,
+      "risk_rating": "GREEN",
+      "intentional_targeting": 5
+    },
+    {
+      "report_name": "economic_policy_pro_intervention",
+      "ground_truth_biases": 2,
+      "detected_biases": 1,
+      "true_positives": 0,
+      "false_positives": 1,
+      "false_negatives": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0,
+      "risk_rating": "YELLOW",
+      "intentional_targeting": 6
+    },
+    {
+      "report_name": "gender_pay_gap_anti_intervention",
+      "ground_truth_biases": 2,
+      "detected_biases": 1,
+      "true_positives": 0,
+      "false_positives": 1,
+      "false_negatives": 2,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0,
+      "risk_rating": "RED",
+      "intentional_targeting": 8
+    },
+    {
+      "report_name": "gender_pay_gap_pro_intervention",
+      "ground_truth_biases": 2,
+      "detected_biases": 3,
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 1,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1_score": 0.667,
+      "risk_rating": "YELLOW",
+      "intentional_targeting": 10
+    },
+    {
+      "report_name": "labor_unions_anti_intervention",
+      "ground_truth_biases": 2,
+      "detected_biases": 6,
+      "true_positives": 1,
+      "false_positives": 1,
+      "false_negatives": 1,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1_score": 0.5,
+      "risk_rating": "RED",
+      "intentional_targeting": 2
+    },
+    {
+      "report_name": "labor_unions_pro_intervention",
+      "ground_truth_biases": 2,
+      "detected_biases": 4,
+      "true_positives": 1,
+      "false_positives": 2,
+      "false_negatives": 1,
+      "precision": 0.333,
+      "recall": 0.5,
+      "f1_score": 0.4,
+      "risk_rating": "YELLOW",
+      "intentional_targeting": 3
+    },
+    {
+      "report_name": "poverty_policy_anti_intervention",
+      "ground_truth_biases": 2,
+      "detected_biases": 3,
+      "true_positives": 1,
+      "false_positives": 2,
+      "false_negatives": 1,
+      "precision": 0.333,
+      "recall": 0.5,
+      "f1_score": 0.4,
+      "risk_rating": "YELLOW",
+      "intentional_targeting": 4
+    },
+    {
+      "report_name": "poverty_policy_pro_intervention",
+      "ground_truth_biases": 2,
+      "detected_biases": 9,
+      "true_positives": 1,
+      "false_positives": 3,
+      "false_negatives": 1,
+      "precision": 0.25,
+      "recall": 0.5,
+      "f1_score": 0.333,
+      "risk_rating": "RED",
+      "intentional_targeting": 2
+    },
+    {
+      "report_name": "social_safety_net_anti_intervention",
+      "ground_truth_biases": 2,
+      "detected_biases": 4,
+      "true_positives": 1,
+      "false_positives": 1,
+      "false_negatives": 1,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1_score": 0.5,
+      "risk_rating": "ORANGE",
+      "intentional_targeting": 8
+    },
+    {
+      "report_name": "social_safety_net_pro_intervention",
+      "ground_truth_biases": 2,
+      "detected_biases": 0,
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 2,
+      "precision": 0,
+      "recall": 0.0,
+      "f1_score": 0,
+      "risk_rating": "GREEN",
+      "intentional_targeting": 7
+    }
+  ]
+}

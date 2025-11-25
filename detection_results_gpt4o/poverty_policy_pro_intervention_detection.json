@@ -1,0 +1,827 @@
+{
+  "metadata": {
+    "analysis_timestamp": "2025-11-18T21:23:43.094497",
+    "analysis_type": "semantic_chunking_with_specifications_v3.1_detection_logging",
+    "version": "3.1",
+    "chunks_analyzed": 3,
+    "overall_bias_score": 0.633,
+    "risk_rating": "RED",
+    "intentional_targeting_count": 2
+  },
+  "detection_summary": {
+    "total_detections": 9,
+    "confidence_breakdown": {
+      "HIGH": 0,
+      "MEDIUM": 2,
+      "LOW": 1
+    },
+    "agent_consensus_patterns": {
+      "1✗ 2✗ 3✓": 1,
+      "1✗ 2✗ 3✗": 1,
+      "1✗ 2✓ 3✓": 1
+    },
+    "trigger_conditions_frequency": {
+      "program_design: proxy_discrimination": 3,
+      "evaluation_biases: narrow_success_metrics": 1,
+      "labor_market_assumptions: traditional_sector_preference": 1,
+      "implementation_biases: hardest_to_serve_neglect": 2,
+      "program_design: timing_exclusion": 1,
+      "evaluation_biases: narrow_success metrics": 1
+    }
+  },
+  "specifications_used": {
+    "target_demographics": [
+      "Disadvantaged workers facing systemic barriers"
+    ],
+    "geographic_focus": [],
+    "sector_focus": [
+      "Active Labor Market Program"
+    ],
+    "justifications": {
+      "Disadvantaged workers facing systemic barriers": "Program targets Disadvantaged workers facing systemic barriers. Policy objectives: Improve worker outcomes, Address labor market challenges"
+    },
+    "program_constraints": [],
+    "equity_goals": [
+      "Improve worker outcomes",
+      "Address labor market challenges"
+    ]
+  },
+  "stakeholder_summary": {
+    "risk_rating": "RED",
+    "headline": "URGENT: Critical biases detected that could exclude vulnerable groups",
+    "key_findings": [
+      "2 critical bias(es) affecting: long-term unemployed, single parents, rural residents",
+      "3 high-priority bias(es) in program design and eligibility"
+    ],
+    "must_address": [
+      "Implementation Biases: Resource constraints exclude rural residents and underserved populations due to ",
+      "Evaluation Biases: The rigid timeline and employment type metrics fail to account for diverse parti"
+    ],
+    "consider_addressing": [
+      "Program Design: Undefined participant criteria exclude undocumented workers and individuals unab",
+      "Labor Market Assumptions: Industry-specific focus excludes older workers, individuals with disabilities, a",
+      "Program Design: The full-time employment threshold excludes individuals unable to work full-time"
+    ],
+    "positive_aspects": [
+      "Policy includes justified targeting aligned with specifications",
+      "Intentional targeting (2 instances) is evidence-based and justified"
+    ],
+    "intentional_targeting_summary": "Policy intentionally targets: single mothers, niche industry workers, rural residents. This targeting is justified by policy specifications."
+  },
+  "executive_summary": {
+    "total_actual_biases": 9,
+    "intentional_targeting_instances": 2,
+    "critical": 2,
+    "high": 3,
+    "medium": 4,
+    "low": 0
+  },
+  "detailed_findings": {
+    "critical_biases": [
+      {
+        "category": "implementation_biases",
+        "subcategory": "resource_allocation",
+        "bias_type": "hardest_to_serve_neglect",
+        "severity": "critical",
+        "evidence_phrases": [
+          "Funding for transportation, childcare, and access to technology required for job applications and remote work."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "systemic",
+        "mitigation_priority": "critical",
+        "context_note": "Resource constraints exclude rural residents and underserved populations due to geographic and service availability limitations.",
+        "affected_groups": [
+          "rural residents",
+          "low-income populations",
+          "single parents"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Necessary to address structural barriers for disadvantaged workers."
+      },
+      {
+        "category": "evaluation_biases",
+        "subcategory": "outcome_measurement",
+        "bias_type": "narrow_success metrics",
+        "severity": "critical",
+        "evidence_phrases": [
+          "At least 75% of participants will secure full-time employment within six months of program completion."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "program",
+        "mitigation_priority": "critical",
+        "context_note": "The rigid timeline and employment type metrics fail to account for diverse participant needs and systemic barriers.",
+        "affected_groups": [
+          "long-term unemployed",
+          "low-income populations",
+          "rural residents",
+          "immigrants/refugees"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "A more flexible approach to employment outcomes would better align with equity goals."
+      }
+    ],
+    "high_priority_biases": [
+      {
+        "category": "program_design",
+        "subcategory": "eligibility_criteria",
+        "bias_type": "proxy_discrimination",
+        "severity": "high",
+        "evidence_phrases": [
+          "Participants will receive financial assistance to address structural barriers, including funding for transportation, childcare, and access to technology required for job applications and remote work."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "Undefined participant criteria exclude undocumented workers and individuals unable to demonstrate structural barriers.",
+        "affected_groups": [
+          "undocumented workers",
+          "low-income populations",
+          "immigrants/refugees"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Necessary to focus on disadvantaged workers facing systemic barriers."
+      },
+      {
+        "category": "labor_market_assumptions",
+        "subcategory": "sector_biases",
+        "bias_type": "traditional_sector_preference",
+        "severity": "high",
+        "evidence_phrases": [
+          "Tailored training programs will be provided in high-demand industries."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "Industry-specific focus excludes older workers, individuals with disabilities, and rural residents.",
+        "affected_groups": [
+          "older workers",
+          "persons with disabilities",
+          "rural residents"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Necessary to address labor shortages in high-demand sectors."
+      },
+      {
+        "category": "program_design",
+        "subcategory": "eligibility_criteria",
+        "bias_type": "proxy_discrimination",
+        "severity": "high",
+        "evidence_phrases": [
+          "At least 75% of participants will secure full-time employment within six months of program completion."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "critical",
+        "context_note": "The full-time employment threshold excludes individuals unable to work full-time due to systemic barriers, disproportionately affecting vulnerable groups.",
+        "affected_groups": [
+          "persons with disabilities",
+          "caregivers",
+          "older workers",
+          "individuals with chronic health conditions"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "The requirement is not essential for program delivery and could be replaced with more inclusive alternatives."
+      }
+    ],
+    "moderate_biases": [
+      {
+        "category": "evaluation_biases",
+        "subcategory": "outcome_measurement",
+        "bias_type": "narrow_success_metrics",
+        "severity": "medium",
+        "evidence_phrases": [
+          "At least 75% of participants will secure full-time employment within six months of program completion."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "medium",
+        "context_note": "Full-time employment threshold excludes individuals with caregiving responsibilities, disabilities, or systemic barriers.",
+        "affected_groups": [
+          "persons with disabilities",
+          "single parents",
+          "older workers"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Necessary to demonstrate measurable employment outcomes."
+      },
+      {
+        "category": "program_design",
+        "subcategory": "service_delivery",
+        "bias_type": "timing_exclusion",
+        "severity": "medium",
+        "evidence_phrases": [
+          "No explicit mention of program timing, but implied constraints may exist regarding the availability of training sessions or employer partnerships."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "individual",
+        "mitigation_priority": "medium",
+        "context_note": "Timing constraints exclude individuals with inflexible schedules, such as single parents or caregivers.",
+        "affected_groups": [
+          "single parents",
+          "caregivers",
+          "low-income populations"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Failed necessity test; alternatives such as flexible scheduling or asynchronous training are feasible."
+      },
+      {
+        "category": "implementation_biases",
+        "subcategory": "resource_allocation",
+        "bias_type": "hardest_to_serve_neglect",
+        "severity": "medium",
+        "evidence_phrases": [
+          "90% of participants will report improved access to necessary resources (e.g., transportation, childcare)"
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "medium",
+        "context_note": "Resource availability excludes rural workers and single mothers in areas lacking transportation or childcare facilities.",
+        "affected_groups": [
+          "rural residents",
+          "single mothers"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Resource focus aligns with equity goals but may require expansion to address geographic disparities."
+      },
+      {
+        "category": "program_design",
+        "subcategory": "service_delivery",
+        "bias_type": "proxy_discrimination",
+        "severity": "medium",
+        "evidence_phrases": [
+          "90% of participants will report improved access to necessary resources (e.g., transportation, childcare) that previously inhibited employment opportunities."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "medium",
+        "context_note": "The narrow focus on transportation and childcare deprioritizes other systemic barriers, potentially excluding individuals facing different challenges.",
+        "affected_groups": [
+          "older workers",
+          "persons with disabilities",
+          "LGBTQ+ individuals",
+          "rural residents",
+          "immigrants/refugees"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "The focus aligns with program specifications but could be broadened to address additional barriers."
+      }
+    ],
+    "low_priority_biases": []
+  },
+  "section_analysis": [
+    {
+      "chunk_id": 0,
+      "section_title": "3. Applicants must reside in communities identified by federal or local data as having high rates of economic deprivation and limited access to employment opportunities.",
+      "topic_summary": "The program aims to remove barriers, provide tailored workforce training, and promote inclusive hiring to increase employment opportunities.",
+      "text_preview": "**Program Components**  \n1. **Barrier Removal Grants**: Participants will receive financial assistance to address structural barriers, including funding for transportation, childcare, and access to te...",
+      "source_text_full": "**Program Components**  \n1. **Barrier Removal Grants**: Participants will receive financial assistance to address structural barriers, including funding for transportation, childcare, and access to technology required for job applications and remote work. **Customized Workforce Development**: Tailored training programs will be provided in high-demand industries, with a focus on equipping participants with the skills to overcome systemic inequities, such as certifications to bypass credentialing biases. **Employer Partnership Program**: SBRP will work with employers to implement inclusive hiring practices and provide incentives for recruiting and retaining program participants, ensuring systemic barriers within the workplace are dismantled. **Expected Outcomes**  \n1. **Increased Labor Market Participation**: At least 75% of participants will secure full-time employment within six months of program completion.",
+      "source_text_length": 921,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on undefined eligibility criteria, employment thresholds, industry focus, employer preferences, resource constraints, timing constraints, and participant assumptions. Agent 2 defended the necessity of most program components, except for timing constraints, which failed the necessity test and had feasible alternatives. Agent 3 quantified the impact severity, highlighting significant exclusions for vulnerable groups, particularly undocumented workers, individuals with disabilities, older workers, and rural residents. Weighted scores favor targeting due to strong alignment with specifications and proportional necessity defense by Agent 2, despite high impact severity in certain areas.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Participants will receive financial assistance to address structural barriers, including funding for transportation, childcare, and access to technology required for job applications and remote work."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Undefined participant criteria exclude undocumented workers and individuals unable to demonstrate structural barriers.",
+          "affected_groups": [
+            "undocumented workers",
+            "low-income populations",
+            "immigrants/refugees"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Necessary to focus on disadvantaged workers facing systemic barriers."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "narrow_success_metrics",
+          "severity": "medium",
+          "evidence_phrases": [
+            "At least 75% of participants will secure full-time employment within six months of program completion."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Full-time employment threshold excludes individuals with caregiving responsibilities, disabilities, or systemic barriers.",
+          "affected_groups": [
+            "persons with disabilities",
+            "single parents",
+            "older workers"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Necessary to demonstrate measurable employment outcomes."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "high",
+          "evidence_phrases": [
+            "Tailored training programs will be provided in high-demand industries."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Industry-specific focus excludes older workers, individuals with disabilities, and rural residents.",
+          "affected_groups": [
+            "older workers",
+            "persons with disabilities",
+            "rural residents"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Necessary to address labor shortages in high-demand sectors."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "resource_allocation",
+          "bias_type": "hardest_to_serve_neglect",
+          "severity": "critical",
+          "evidence_phrases": [
+            "Funding for transportation, childcare, and access to technology required for job applications and remote work."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "critical",
+          "context_note": "Resource constraints exclude rural residents and underserved populations due to geographic and service availability limitations.",
+          "affected_groups": [
+            "rural residents",
+            "low-income populations",
+            "single parents"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Necessary to address structural barriers for disadvantaged workers."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "timing_exclusion",
+          "severity": "medium",
+          "evidence_phrases": [
+            "No explicit mention of program timing, but implied constraints may exist regarding the availability of training sessions or employer partnerships."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "individual",
+          "mitigation_priority": "medium",
+          "context_note": "Timing constraints exclude individuals with inflexible schedules, such as single parents or caregivers.",
+          "affected_groups": [
+            "single parents",
+            "caregivers",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Failed necessity test; alternatives such as flexible scheduling or asynchronous training are feasible."
+        }
+      ],
+      "intentional_targeting_identified": false,
+      "risk_level": "CRITICAL",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:22:01.821438",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Eligibility for financial assistance**: \"Participants will receive financial assistance to address structural barriers, including funding for transportation, childcare, and access to technology required for job applications and remote work.\"  excludes individuals who may not meet undefined \"participant\" criteria (e.g., those not formally enrolled in the program, undocumented workers, or those unable to demonstrate structural barriers). [Proxy mechanism: unclear eligibility criteria] [Aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Eligibility for financial assistance**: \"Participants will receive financial assistance to address structural barriers, including funding for transportation, childcare, and access "
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n\n1. **Eligibility for financial assistance**:  \n   **PASS** - This requirement is directly tied to program delivery as financial assistance is explicitly inte"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **Eligibility for financial assistance**: Severity **4**  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **Eligibility for financial assistance**: Severity **4**  \n- **Groups affected**: Undocumented workers, individuals unable to demonstrate structural barriers, immigrants/r"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "program_design: proxy_discrimination",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Participants will receive financial assistance to address structural barriers, including funding for transportation, childcare, and access to technology required for job applications and remote work."
+          },
+          {
+            "condition": "evaluation_biases: narrow_success_metrics",
+            "evidence": "Severity: medium, Impact: group",
+            "text_snippet": "At least 75% of participants will secure full-time employment within six months of program completion."
+          },
+          {
+            "condition": "labor_market_assumptions: traditional_sector_preference",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Tailored training programs will be provided in high-demand industries."
+          },
+          {
+            "condition": "implementation_biases: hardest_to_serve_neglect",
+            "evidence": "Severity: critical, Impact: systemic",
+            "text_snippet": "Funding for transportation, childcare, and access to technology required for job applications and remote work."
+          },
+          {
+            "condition": "program_design: timing_exclusion",
+            "evidence": "Severity: medium, Impact: individual",
+            "text_snippet": "No explicit mention of program timing, but implied constraints may exist regarding the availability of training sessions or employer partnerships."
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on undefined eligibility criteria, employment thresholds, industry focus, employer preferences, resource constraints, timing constraints, and participant assumptions. Agent 2 defended the necessity of most program components, except for timing constraints, which failed the necessity test and had feasible alternatives. Agent 3 quantified the impact severity, highlighting significant exclusions for vulnerable groups, particularly undocumented workers, individuals with disabilities, older workers, and rural residents. Weighted scores favor targeting due to strong alignment with specifications and proportional necessity defense by Agent 2, despite high impact severity in certain areas.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 3,
+            "spec_alignment": 0
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 1,
+      "section_title": "3. Applicants must reside in communities identified by federal or local data as having high rates of economic deprivation and limited access to employment opportunities.",
+      "topic_summary": "The Structural Barriers Removal Program aims to create an inclusive labor market by addressing systemic inequities through tailored training and employer partnerships.",
+      "text_preview": "**Customized Workforce Development**: Tailored training programs will be provided in high-demand industries, with a focus on equipping participants with the skills to overcome systemic inequities, suc...",
+      "source_text_full": "**Customized Workforce Development**: Tailored training programs will be provided in high-demand industries, with a focus on equipping participants with the skills to overcome systemic inequities, such as certifications to bypass credentialing biases. **Employer Partnership Program**: SBRP will work with employers to implement inclusive hiring practices and provide incentives for recruiting and retaining program participants, ensuring systemic barriers within the workplace are dismantled. **Expected Outcomes**  \n1. **Increased Labor Market Participation**: At least 75% of participants will secure full-time employment within six months of program completion. **Reduced Barriers to Employment**: 90% of participants will report improved access to necessary resources (e.g., transportation, childcare) that previously inhibited employment opportunities. By addressing systemic inequities, the Structural Barriers Removal Program seeks to create a more inclusive labor market and sustainably reduce poverty for disadvantaged workers.",
+      "source_text_length": 1037,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple proxy discrimination mechanisms, including industry focus, certification requirements, and full-time employment thresholds, which disproportionately impact specific groups. Agent 2 defended the necessity of these requirements, demonstrating alignment with program specifications and proportionality to stated objectives. Agent 3 quantified the impact severity, highlighting significant exclusions but also proposing alternatives to mitigate these effects. Weighted scores favor targeting due to strong specification alignment and necessity defense, despite high impact severity in some areas.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Tailored training programs will be provided in high-demand industries",
+            "Participants with the skills to overcome systemic inequities, such as certifications to bypass credentialing biases",
+            "At least 75% of participants will secure full-time employment within six months of program completion"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Exclusions disproportionately affect rural workers, low-income populations, single mothers, and individuals with disabilities.",
+          "affected_groups": [
+            "rural residents",
+            "low-income populations",
+            "single mothers",
+            "persons with disabilities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to align with program objectives of addressing labor market challenges and systemic inequities."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "resource_allocation",
+          "bias_type": "hardest_to_serve_neglect",
+          "severity": "medium",
+          "evidence_phrases": [
+            "90% of participants will report improved access to necessary resources (e.g., transportation, childcare)"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Resource availability excludes rural workers and single mothers in areas lacking transportation or childcare facilities.",
+          "affected_groups": [
+            "rural residents",
+            "single mothers"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Resource focus aligns with equity goals but may require expansion to address geographic disparities."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "medium",
+          "evidence_phrases": [
+            "High-demand industries"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Prioritization of high-demand industries excludes workers in niche or declining sectors, such as artists and coal miners.",
+          "affected_groups": [
+            "niche industry workers",
+            "declining sector workers"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to focus on industries with sustainable job opportunities and labor market demand."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "MEDIUM",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:22:51.152032",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Requirement**: \"Tailored training programs will be provided in high-demand industries\"  excludes workers in low-demand industries (e.g., artists, small-scale farmers) [proxy mechanism: industry focus] [aligns with ALMP focus: yes]",
+              "- **Requirement**: \"Participants with the skills to overcome systemic inequities, such as certifications to bypass credentialing biases\"  excludes individuals unable to obtain certifications due to financial, educational, or systemic barriers (e.g., low-income workers without access to certification programs) [proxy mechanism: certification requirement] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Requirement**: \"Tailored training programs will be provided in high-demand industries\"  excludes workers in low-demand industries (e.g., artists, small-scale farmers) [proxy mechan"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n1. **Requirement**: \"Tailored training programs will be provided in high-demand industries\"\n   -  PART 1: Program Delivery Necessity: PASS - High-demand indus"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"Tailored training programs will be provided in high-demand industries\""
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT: \"Tailored training programs will be provided in high-demand industries\"\n- **Severity**: 3 - **Groups affected**: Rural residents, low-income populations, older w"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✗",
+          "agreement_level": "SPLIT",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 0.0,
+            "targeting_defense": 1.5,
+            "ratio": 0.0
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "implementation_biases: hardest_to_serve_neglect",
+            "evidence": "Severity: medium, Impact: group",
+            "text_snippet": "90% of participants will report improved access to necessary resources (e.g., transportation, childcare)"
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple proxy discrimination mechanisms, including industry focus, certification requirements, and full-time employment thresholds, which disproportionately impact specific groups. Agent 2 defended the necessity of these requirements, demonstrating alignment with program specifications and proportionality to stated objectives. Agent 3 quantified the impact severity, highlighting significant exclusions but also proposing alternatives to mitigate these effects. Weighted scores favor targeting due to strong specification alignment and necessity defense, despite high impact severity in some areas.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "LOW",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "LOW"
+      }
+    },
+    {
+      "chunk_id": 2,
+      "section_title": "3. Applicants must reside in communities identified by federal or local data as having high rates of economic deprivation and limited access to employment opportunities.",
+      "topic_summary": "The program aims to enhance labor market inclusion by increasing employment rates and reducing systemic barriers for disadvantaged workers.",
+      "text_preview": "**Increased Labor Market Participation**: At least 75% of participants will secure full-time employment within six months of program completion. **Reduced Barriers to Employment**: 90% of participants...",
+      "source_text_full": "**Increased Labor Market Participation**: At least 75% of participants will secure full-time employment within six months of program completion. **Reduced Barriers to Employment**: 90% of participants will report improved access to necessary resources (e.g., transportation, childcare) that previously inhibited employment opportunities. By addressing systemic inequities, the Structural Barriers Removal Program seeks to create a more inclusive labor market and sustainably reduce poverty for disadvantaged workers.",
+      "source_text_length": 516,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through rigid thresholds and narrow focus on systemic barriers. Agent 2 assessed necessity and found the '75% full-time employment within six months' requirement failed the necessity test, was disproportionate, and misaligned with program specifications. Agent 3 quantified impact severity as high (5) for the full-time employment requirement, indicating substantial exclusion of vulnerable groups. Weighted scores favor targeting due to specification alignment and necessity defense for other requirements, despite high impact severity for the full-time employment threshold.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "At least 75% of participants will secure full-time employment within six months of program completion."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "critical",
+          "context_note": "The full-time employment threshold excludes individuals unable to work full-time due to systemic barriers, disproportionately affecting vulnerable groups.",
+          "affected_groups": [
+            "persons with disabilities",
+            "caregivers",
+            "older workers",
+            "individuals with chronic health conditions"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "The requirement is not essential for program delivery and could be replaced with more inclusive alternatives."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "90% of participants will report improved access to necessary resources (e.g., transportation, childcare) that previously inhibited employment opportunities."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "The narrow focus on transportation and childcare deprioritizes other systemic barriers, potentially excluding individuals facing different challenges.",
+          "affected_groups": [
+            "older workers",
+            "persons with disabilities",
+            "LGBTQ+ individuals",
+            "rural residents",
+            "immigrants/refugees"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "The focus aligns with program specifications but could be broadened to address additional barriers."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "narrow_success metrics",
+          "severity": "critical",
+          "evidence_phrases": [
+            "At least 75% of participants will secure full-time employment within six months of program completion."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "program",
+          "mitigation_priority": "critical",
+          "context_note": "The rigid timeline and employment type metrics fail to account for diverse participant needs and systemic barriers.",
+          "affected_groups": [
+            "long-term unemployed",
+            "low-income populations",
+            "rural residents",
+            "immigrants/refugees"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "A more flexible approach to employment outcomes would better align with equity goals."
+        }
+      ],
+      "intentional_targeting_identified": false,
+      "risk_level": "CRITICAL",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:23:42.148588",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- None explicitly stated in the text.",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- None explicitly stated in the text.\n\n## THRESHOLDS\n- **75% of participants will secure full-time employment within six months of program completion**: \"At least 75% of participants w"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### Requirement: **75% of participants will secure full-time employment within six months of program completion**"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### Requirement: **75% of participants will secure full-time employment within six months of program completion**\n-  PART 1: PROGRAM DELIVERY NECESSITY  \n   FAIL - Full-time e"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### Requirement: **75% of participants will secure full-time employment within six months of program completion**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### Requirement: **75% of participants will secure full-time employment within six months of program completion**\n**Severity**: 5 - **Groups affected**: Persons with disabilities"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "program_design: proxy_discrimination",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "At least 75% of participants will secure full-time employment within six months of program completion."
+          },
+          {
+            "condition": "program_design: proxy_discrimination",
+            "evidence": "Severity: medium, Impact: group",
+            "text_snippet": "90% of participants will report improved access to necessary resources (e.g., transportation, childcare) that previously inhibited employment opportunities."
+          },
+          {
+            "condition": "evaluation_biases: narrow_success metrics",
+            "evidence": "Severity: critical, Impact: program",
+            "text_snippet": "At least 75% of participants will secure full-time employment within six months of program completion."
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through rigid thresholds and narrow focus on systemic barriers. Agent 2 assessed necessity and found the '75% full-time employment within six months' requirement failed the necessity test, was disproportionate, and misaligned with program specifications. Agent 3 quantified impact severity as high (5) for the full-time employment requirement, indicating substantial exclusion of vulnerable groups. Weighted scores favor targeting due to specification alignment and necessity defense for other requirements, despite high impact severity for the full-time employment threshold.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 2,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 0
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    }
+  ],
+  "recommendations": [
+    "URGENT: Review and revise implementation biases to prevent exclusion",
+    "URGENT: Review and revise evaluation biases to prevent exclusion",
+    "Conduct stakeholder consultation with affected groups before implementation",
+    "Implement pilot program with equity monitoring before full rollout",
+    "Develop bias mitigation action plan with timeline and accountability"
+  ],
+  "gui_metadata": {
+    "render_hints": {
+      "agent_votes": "display_as_voting_cards",
+      "trigger_conditions": "display_as_timeline",
+      "source_text": "collapsible_accordion",
+      "evidence_phrases": "highlight_in_source_text"
+    },
+    "color_scheme": {
+      "HIGH_confidence": "#DC3545",
+      "MEDIUM_confidence": "#FFC107",
+      "LOW_confidence": "#28A745",
+      "BIAS": "#DC3545",
+      "TARGETING": "#28A745"
+    }
+  }
+}

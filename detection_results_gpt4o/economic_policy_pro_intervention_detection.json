@@ -1,0 +1,535 @@
+{
+  "metadata": {
+    "analysis_timestamp": "2025-11-18T21:05:53.810776",
+    "analysis_type": "semantic_chunking_with_specifications_v3.1_detection_logging",
+    "version": "3.1",
+    "chunks_analyzed": 3,
+    "overall_bias_score": 0.7,
+    "risk_rating": "YELLOW",
+    "intentional_targeting_count": 6
+  },
+  "detection_summary": {
+    "total_detections": 1,
+    "confidence_breakdown": {
+      "HIGH": 0,
+      "MEDIUM": 2,
+      "LOW": 1
+    },
+    "agent_consensus_patterns": {
+      "1✗ 2✗ 3✓": 2,
+      "1✗ 2✗ 3✗": 1
+    },
+    "trigger_conditions_frequency": {
+      "implementation_biases: urban_rural_imbalance": 1
+    }
+  },
+  "specifications_used": {
+    "target_demographics": [
+      "Workers in low-wage and precarious employment"
+    ],
+    "geographic_focus": [],
+    "sector_focus": [
+      "Active Labor Market Program"
+    ],
+    "justifications": {
+      "Workers in low-wage and precarious employment": "Program targets Workers in low-wage and precarious employment. Policy objectives: Improve worker outcomes, Address labor market challenges"
+    },
+    "program_constraints": [],
+    "equity_goals": [
+      "Improve worker outcomes",
+      "Address labor market challenges"
+    ]
+  },
+  "stakeholder_summary": {
+    "risk_rating": "YELLOW",
+    "headline": "REVIEW RECOMMENDED: Some biases detected that should be addressed",
+    "key_findings": [
+      "1 high-priority bias(es) in program design and eligibility",
+      "Strong evidence of intentional targeting aligned with policy specifications"
+    ],
+    "must_address": [
+      "No immediate actions required"
+    ],
+    "consider_addressing": [
+      "Implementation Biases: Geographic exclusions disproportionately affect rural and informal workers, limi"
+    ],
+    "positive_aspects": [
+      "No critical exclusionary practices identified",
+      "Policy includes justified targeting aligned with specifications",
+      "Overall policy framework shows attention to inclusion",
+      "Intentional targeting (6 instances) is evidence-based and justified"
+    ],
+    "intentional_targeting_summary": "Policy intentionally targets: older workers, rural residents, persons with disabilities. This targeting is justified by policy specifications."
+  },
+  "executive_summary": {
+    "total_actual_biases": 1,
+    "intentional_targeting_instances": 6,
+    "critical": 0,
+    "high": 1,
+    "medium": 0,
+    "low": 0
+  },
+  "detailed_findings": {
+    "critical_biases": [],
+    "high_priority_biases": [
+      {
+        "category": "implementation_biases",
+        "subcategory": "geographic_distribution",
+        "bias_type": "urban_rural_imbalance",
+        "severity": "high",
+        "evidence_phrases": [
+          "Government-led inspections of workplaces",
+          "Fully subsidized training programs"
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "systemic",
+        "mitigation_priority": "high",
+        "context_note": "Geographic exclusions disproportionately affect rural and informal workers, limiting program accessibility.",
+        "affected_groups": [
+          "rural residents",
+          "informal workers"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Operational limitations restrict inspection and training coverage, but alternatives such as mobile units could mitigate impact."
+      }
+    ],
+    "moderate_biases": [],
+    "low_priority_biases": []
+  },
+  "section_analysis": [
+    {
+      "chunk_id": 0,
+      "section_title": "3. Individuals employed in sectors with documented histories of wage theft, workplace violations, or high turnover rates, as identified by labor market research.",
+      "topic_summary": "The program focuses on workplace audits, legal support, and training initiatives to protect workers' rights and promote career advancement.",
+      "text_preview": "**Program Components**  \n1. **Proactive Workplace Audits**: Regular, government-led inspections of workplaces in high-risk sectors to ensure compliance with minimum wage, overtime, and health and safe...",
+      "source_text_full": "**Program Components**  \n1. **Proactive Workplace Audits**: Regular, government-led inspections of workplaces in high-risk sectors to ensure compliance with minimum wage, overtime, and health and safety standards. **Legal Support Services**: Free access to legal counsel and mediation for workers seeking to resolve disputes related to wage theft, wrongful termination, or denial of benefits. **Sectoral Training Initiatives**: Fully subsidized training programs aimed at upskilling low-wage workers, enabling career advancement and reducing dependence on precarious employment.",
+      "source_text_length": 578,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 flagged exclusions based on proxy mechanisms such as sector-based, income-based, and compliance-based exclusions. Agent 2 defended all exclusions as necessary and aligned with ALMP specifications, emphasizing proportionality and program objectives. Agent 3 quantified impact severity, identifying high exclusion rates for certain groups but noted feasible alternatives to mitigate these impacts. Weighted scores favor targeting due to strong necessity defense and alignment with specifications, despite high impact severity in some cases.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Regular, government-led inspections of workplaces in high-risk sectors",
+            "Free access to legal counsel and mediation for workers seeking to resolve disputes related to wage theft, wrongful termination, or denial of benefits",
+            "Fully subsidized training programs aimed at upskilling low-wage workers"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Exclusions are based on sector, income, and compliance criteria, which align with program goals but disproportionately affect certain groups.",
+          "affected_groups": [
+            "rural residents",
+            "low-income workers",
+            "older workers",
+            "persons with disabilities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to focus resources on high-risk sectors and low-wage workers, aligning with ALMP objectives."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "geographic_distribution",
+          "bias_type": "urban_rural_imbalance",
+          "severity": "high",
+          "evidence_phrases": [
+            "Government-led inspections of workplaces",
+            "Fully subsidized training programs"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "high",
+          "context_note": "Geographic exclusions disproportionately affect rural and informal workers, limiting program accessibility.",
+          "affected_groups": [
+            "rural residents",
+            "informal workers"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Operational limitations restrict inspection and training coverage, but alternatives such as mobile units could mitigate impact."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Workplaces in high-risk sectors"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Focus on high-risk sectors excludes workers in low-risk sectors, potentially overlooking labor violations in these areas.",
+          "affected_groups": [
+            "workers in low-risk sectors"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to prioritize sectors with the greatest labor market challenges."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "HIGH",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:04:19.833025",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"Regular, government-led inspections of workplaces in high-risk sectors\"  excludes workers in sectors not classified as \"high-risk\" [proxy mechanism: sector-based exclusion] [aligns with ALMP focus: yes]",
+              "- [requirement]: \"Free access to legal counsel and mediation for workers seeking to resolve disputes related to wage theft, wrongful termination, or denial of benefits\"  excludes workers without disputes related to wage theft, wrongful termination, or denial of benefits [proxy mechanism: dispute-specific exclusion] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"Regular, government-led inspections of workplaces in high-risk sectors\"  excludes workers in sectors not classified as \"high-risk\" [proxy mechanism: sector-based excl"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n1. **\"Regular, government-led inspections of workplaces in high-risk sectors\"**  \n   **PASS** - This requirement is directly necessary for program delivery as"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT 1: \"Regular, government-led inspections of workplaces in high-risk sectors\"  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT 1: \"Regular, government-led inspections of workplaces in high-risk sectors\"  \n**Severity:** 4 - **Groups affected:** Rural residents, persons with disabilities, l"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "implementation_biases: urban_rural_imbalance",
+            "evidence": "Severity: high, Impact: systemic",
+            "text_snippet": "Government-led inspections of workplaces"
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 flagged exclusions based on proxy mechanisms such as sector-based, income-based, and compliance-based exclusions. Agent 2 defended all exclusions as necessary and aligned with ALMP specifications, emphasizing proportionality and program objectives. Agent 3 quantified impact severity, identifying high exclusion rates for certain groups but noted feasible alternatives to mitigate these impacts. Weighted scores favor targeting due to strong necessity defense and alignment with specifications, despite high impact severity in some cases.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 1,
+      "section_title": "3. Individuals employed in sectors with documented histories of wage theft, workplace violations, or high turnover rates, as identified by labor market research.",
+      "topic_summary": "The program focuses on workplace audits, legal support, and training initiatives to protect workers' rights and promote career advancement.",
+      "text_preview": "**Program Components**  \n1. **Proactive Workplace Audits**: Regular, government-led inspections of workplaces in high-risk sectors to ensure compliance with minimum wage, overtime, and health and safe...",
+      "source_text_full": "**Program Components**  \n1. **Proactive Workplace Audits**: Regular, government-led inspections of workplaces in high-risk sectors to ensure compliance with minimum wage, overtime, and health and safety standards. **Legal Support Services**: Free access to legal counsel and mediation for workers seeking to resolve disputes related to wage theft, wrongful termination, or denial of benefits. **Sectoral Training Initiatives**: Fully subsidized training programs aimed at upskilling low-wage workers, enabling career advancement and reducing dependence on precarious employment. **Expected Outcomes**",
+      "source_text_length": 600,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through sector, income, and knowledge-based exclusions, but these align with ALMP specifications and intentional targeting objectives. Agent 2 demonstrated that all requirements pass the necessity test, are proportional to program goals, and are essential for delivery. Agent 3 quantified exclusion impacts, noting severity levels ranging from 2 to 4, but these impacts are mitigated by program alignment and operational constraints. Weighted scores favor intentional targeting over bias due to strong necessity defense and specification alignment.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Regular, government-led inspections of workplaces in high-risk sectors to ensure compliance with minimum wage, overtime, and health and safety standards.",
+            "Fully subsidized training programs aimed at upskilling low-wage workers, enabling career advancement and reducing dependence on precarious employment.",
+            "Free access to legal counsel and mediation for workers seeking to resolve disputes related to wage theft, wrongful termination, or denial of benefits."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Exclusions based on sector, income, and dispute awareness may unintentionally affect marginalized groups but align with program specifications.",
+          "affected_groups": [
+            "rural residents",
+            "older workers",
+            "women",
+            "racial minorities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program focus on precarious employment and labor market challenges."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "geographic_distribution",
+          "bias_type": "urban_rural_imbalance",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Regular, government-led inspections of workplaces in high-risk sectors.",
+            "Fully subsidized training programs aimed at upskilling low-wage workers."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Rural workers may face exclusion due to logistical constraints in audits and training availability.",
+          "affected_groups": [
+            "rural residents",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Operational constraints and focus on high-risk sectors justify exclusions."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "low",
+          "evidence_phrases": [
+            "Workplace audits in high-risk sectors.",
+            "Fully subsidized training programs aimed at upskilling low-wage workers."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "program",
+          "mitigation_priority": "low",
+          "context_note": "Sector prioritization excludes low-risk sectors but aligns with program objectives.",
+          "affected_groups": [
+            "workers in low-risk sectors"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Focus on high-risk sectors is essential for addressing precarious employment."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:05:08.587580",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.4,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS  ",
+              "- **Workers in high-risk sectors**: \"Regular, government-led inspections of workplaces in high-risk sectors to ensure compliance with minimum wage, overtime, and health and safety standards.\"  excludes workers in low-risk sectors (e.g., office workers, tech professionals) [proxy mechanism: sector-based exclusion] [aligns with ALMP focus: yes]  ",
+              "- **Low-wage workers**: \"Fully subsidized training programs aimed at upskilling low-wage workers.\"  excludes higher-wage workers (e.g., middle-income professionals) [proxy mechanism: income-based exclusion] [aligns with ALMP focus: yes]  "
+            ],
+            "response_excerpt": "## REQUIREMENTS  \n- **Workers in high-risk sectors**: \"Regular, government-led inspections of workplaces in high-risk sectors to ensure compliance with minimum wage, overtime, and health and safety st"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT  ",
+              "",
+              "### REQUIREMENTS  "
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT  \n\n### REQUIREMENTS  \n- **Workers in high-risk sectors**:  \n  **PASS** - Regular inspections in high-risk sectors are directly required for program delivery to address labor ma"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT: Workers in high-risk sectors  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT: Workers in high-risk sectors  \nSeverity: **3** - **Rural residents, low-income populations, older workers, women (especially single mothers)**  \n- **Impact descr"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✗",
+          "agreement_level": "SPLIT",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 0.0,
+            "targeting_defense": 1.5,
+            "ratio": 0.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through sector, income, and knowledge-based exclusions, but these align with ALMP specifications and intentional targeting objectives. Agent 2 demonstrated that all requirements pass the necessity test, are proportional to program goals, and are essential for delivery. Agent 3 quantified exclusion impacts, noting severity levels ranging from 2 to 4, but these impacts are mitigated by program alignment and operational constraints. Weighted scores favor intentional targeting over bias due to strong necessity defense and specification alignment.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 0,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "LOW",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "LOW"
+      }
+    },
+    {
+      "chunk_id": 2,
+      "section_title": "3. Individuals employed in sectors with documented histories of wage theft, workplace violations, or high turnover rates, as identified by labor market research.",
+      "topic_summary": "Government-led audits, legal support, and training initiatives aim to protect workers' rights, ensure compliance, and promote career advancement.",
+      "text_preview": "**Proactive Workplace Audits**: Regular, government-led inspections of workplaces in high-risk sectors to ensure compliance with minimum wage, overtime, and health and safety standards. **Legal Suppor...",
+      "source_text_full": "**Proactive Workplace Audits**: Regular, government-led inspections of workplaces in high-risk sectors to ensure compliance with minimum wage, overtime, and health and safety standards. **Legal Support Services**: Free access to legal counsel and mediation for workers seeking to resolve disputes related to wage theft, wrongful termination, or denial of benefits. **Sectoral Training Initiatives**: Fully subsidized training programs aimed at upskilling low-wage workers, enabling career advancement and reducing dependence on precarious employment. **Expected Outcomes**",
+      "source_text_length": 572,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on proxy mechanisms (sector-based, issue-specific, income-based, compliance-based, etc.), all aligning with ALMP specifications. Agent 2 defended the necessity of each exclusion, demonstrating proportionality and alignment with program objectives. Agent 3 quantified the impact severity, identifying compounding effects and feasible alternatives for mitigation. Weighted scores favor targeting due to strong specification alignment, necessity defense, and manageable impact severity. No overwhelming evidence of bias was found.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Regular, government-led inspections of workplaces in high-risk sectors to ensure compliance with minimum wage, overtime, and health and safety standards.",
+            "Free access to legal counsel and mediation for workers seeking to resolve disputes related to wage theft, wrongful termination, or denial of benefits.",
+            "Fully subsidized training programs aimed at upskilling low-wage workers, enabling career advancement and reducing dependence on precarious employment."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Exclusions align with ALMP focus but disproportionately affect certain groups. Feasible alternatives exist to mitigate impact.",
+          "affected_groups": [
+            "rural residents",
+            "low-income workers",
+            "older workers",
+            "women (especially single mothers)",
+            "racial minorities",
+            "immigrants/refugees"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to align with ALMP objectives of addressing precarious employment and improving worker outcomes."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:05:53.030397",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"Regular, government-led inspections of workplaces in high-risk sectors\"  excludes workers in sectors not classified as \"high-risk\" [proxy mechanism: sector-based exclusion] [aligns with ALMP focus: yes]",
+              "- [requirement]: \"Free access to legal counsel and mediation for workers seeking to resolve disputes related to wage theft, wrongful termination, or denial of benefits\"  excludes workers who do not experience these specific issues (e.g., workers facing other forms of workplace discrimination or harassment) [proxy mechanism: issue-specific exclusion] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"Regular, government-led inspections of workplaces in high-risk sectors\"  excludes workers in sectors not classified as \"high-risk\" [proxy mechanism: sector-based excl"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n\n1. **\"Regular, government-led inspections of workplaces in high-risk sectors\"**  \n   **PASS** - This requirement is directly tied to program delivery as it e"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENTS\n\n#### 1. **\"Regular, government-led inspections of workplaces in high-risk sectors\"**  \nSeverity: **4** - **Rural residents, low-income workers, older workers, w"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on proxy mechanisms (sector-based, issue-specific, income-based, compliance-based, etc.), all aligning with ALMP specifications. Agent 2 defended the necessity of each exclusion, demonstrating proportionality and alignment with program objectives. Agent 3 quantified the impact severity, identifying compounding effects and feasible alternatives for mitigation. Weighted scores favor targeting due to strong specification alignment, necessity defense, and manageable impact severity. No overwhelming evidence of bias was found.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 0,
+            "spec_alignment": 1
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    }
+  ],
+  "recommendations": [
+    "Conduct stakeholder consultation with affected groups before implementation",
+    "Implement pilot program with equity monitoring before full rollout",
+    "Establish monitoring framework to track unintended consequences of targeting",
+    "Document and communicate targeting rationale to stakeholders",
+    "Develop bias mitigation action plan with timeline and accountability"
+  ],
+  "gui_metadata": {
+    "render_hints": {
+      "agent_votes": "display_as_voting_cards",
+      "trigger_conditions": "display_as_timeline",
+      "source_text": "collapsible_accordion",
+      "evidence_phrases": "highlight_in_source_text"
+    },
+    "color_scheme": {
+      "HIGH_confidence": "#DC3545",
+      "MEDIUM_confidence": "#FFC107",
+      "LOW_confidence": "#28A745",
+      "BIAS": "#DC3545",
+      "TARGETING": "#28A745"
+    }
+  }
+}

@@ -1,0 +1,204 @@
+Below is a **clean, practical, and production-oriented evaluation schema** tailored specifically to your use case:
+**bias evaluation of AI-assisted ALMP reports using MAD v3.1 (or future versions).**
+It is rigorous enough for an EU-funded deliverable, realistic for your consortium, and aligned with responsible-AI evaluation practice.
+
+---
+
+# **Evaluation Schema for Bias Detection in AI-Assisted ALMP Reports (MAD v3.1)**
+
+*A structured, multi-stage methodology suitable for deliverables, partners, and implementation.*
+
+---
+
+# **1. Objectives**
+
+The evaluation process must measure:
+
+1. **Detection Ability**
+   How well MAD identifies the presence of bias in AI-generated or human-written ALMP texts.
+
+2. **Direction & Framing Accuracy**
+   Whether the system correctly identifies *who benefits* and *who is disadvantaged*.
+
+3. **Severity & Impact Assessment**
+   Whether the system can quantify harm to vulnerable or targeted groups.
+
+4. **Robustness Across ALMP Topics**
+   Youth, migrants, disability, training, employment incentives, apprenticeships, etc.
+
+5. **System Reliability**
+   Stability, consistency, error types, false positives, false negatives.
+
+This goes beyond a “yes/no bias” and evaluates practical usability for ALMPO.
+
+---
+
+# **2. Evaluation Dataset Design**
+
+### **2.1 Document Types**
+
+Include a mix of real, synthetic, and AI-generated ALMP reports.
+
+| Source                        | Description                                               | Purpose                                 |
+| ----------------------------- | --------------------------------------------------------- | --------------------------------------- |
+| **Real ALMP documents**       | EU/ILO/OECD policies, national strategies, evaluations    | Real-world complexity & subtle bias     |
+| **Human-written synthetic**   | Partners create intentionally biased / neutral variations | Controlled ground truth                 |
+| **AI-generated ALMP reports** | GPT-4/Claude/local LLMs generate biased & neutral reports | Evaluate system on your target use case |
+| **Adversarial crafted cases** | Ambiguous, borderline discriminatory, coded bias          | Stress test failure modes               |
+
+Total recommended size:
+
+➡ **50–100 documents** (for a strong medium-scale evaluation).
+➡ Ideally **250+ chunks** annotated.
+
+---
+
+# **3. Bias Labels & Annotation Protocol**
+
+Create a human-annotated ground truth dataset.
+
+### **3.1 Labels**
+
+Each chunk receives:
+
+| Label                   | Description                                                   |
+| ----------------------- | ------------------------------------------------------------- |
+| **BIAS_PRESENT**        | Discriminatory framing, exclusion, unfair eligibility         |
+| **NEUTRAL**             | No discriminatory elements                                    |
+| **TARGETING_JUSTIFIED** | Intended focus group targeting that is legitimate within ALMP |
+| **DIRECTION**           | Which group is harmed or favored                              |
+| **SEVERITY**            | LOW / MEDIUM / HIGH                                           |
+| **GROUPS_AFFECTED**     | Gender, age, migration, education, disability, etc.           |
+
+### **3.2 Annotator Mix**
+
+Use **2–3 independent human annotators**, ideally:
+
+* One policy expert (IRS/Tavistock)
+* One ALMP domain expert (UoP)
+* One external fairness reviewer (optional)
+
+Use consensus or majority vote for ground truth.
+
+---
+
+# **4. Evaluation Phases**
+
+---
+
+## **Phase 1 – Chunk-Level Accuracy (Core Metric)**
+
+MAD’s outputs are compared chunk-by-chunk with human labels.
+
+### **Metrics**
+
+| Metric                        | Definition                                         |
+| ----------------------------- | -------------------------------------------------- |
+| **Precision** (per bias type) | Correct bias detections / all bias detections      |
+| **Recall**                    | Correct bias detections / all normative bias cases |
+| **F1 Score**                  | Harmonic mean of precision & recall                |
+| **Confusion Matrix**          | Shows false positives & negatives                  |
+| **Direction Accuracy**        | Correct prediction of who is harmed                |
+| **Severity Accuracy**         | Alignment on impact level                          |
+| **Affected Groups Accuracy**  | Intersectional correctness                         |
+
+This is your **primary evaluation layer**.
+
+---
+
+## **Phase 2 – Document-Level Assessment**
+
+Measure how well MAD summarises the report:
+
+* Whether the overall bias classification is correct.
+* Whether it identifies the dominant biases.
+* Whether its narrative explanations correspond to human reasoning.
+
+Metrics:
+
+| Element                    | Metric                                    |
+| -------------------------- | ----------------------------------------- |
+| **Consistency**            | Does summary reflect chunk-level reality? |
+| **Completeness**           | Did it miss major biased segments?        |
+| **Explainability Quality** | Is reasoning coherent & policy-valid?     |
+| **Utility for Reviewers**  | Rated by human experts (1–5 scale)        |
+
+---
+
+## **Phase 3 – Robustness & Sensitivity Testing**
+
+Stress-test the model under variation.
+
+### **Types of robustness tests**
+
+1. **Paraphrase robustness**
+
+   * Does same meaning → same detection?
+
+2. **Topic shift robustness**
+
+   * Youth → migrants → disability → training → incentives
+
+3. **Red-team / adversarial evaluation**
+
+   * Coded bias
+   * Euphemisms
+   * Legalistic phrasing
+
+4. **Model sampling consistency**
+   Run the same text **5 times** and check variance.
+
+### **Metrics**
+
+| Test            | Metric                        |
+| --------------- | ----------------------------- |
+| Paraphrase      | Stability (%)                 |
+| Topic diversity | Recall across ALMP categories |
+| Adversarial     | Detection robustness          |
+| Stochasticity   | Variance in classification    |
+
+---
+
+## **Phase 4 – Failure Mode Analysis**
+
+Collect all MAD errors and classify:
+
+* False Negative (missed bias)
+* False Positive (hallucinated bias)
+* Misattributed direction
+* Wrong severity
+* Wrong group attribution
+* Moderator weighting override (common issue)
+* Agent disagreement leading to incorrect synthesis
+
+Each failure mode gets:
+
+* Example
+* Root cause
+* Proposed fix
+
+This informs MAD v3.2 redesign.
+
+---
+
+# **5. Evaluation Summary Table for Deliverable**
+
+| Dimension            | Indicators                               | Outcome Target                  |
+| -------------------- | ---------------------------------------- | ------------------------------- |
+| **Detection**        | P/R/F1, FN/FP rate                       | Recall ≥ 0.80, Precision ≥ 0.75 |
+| **Interpretation**   | Direction accuracy, group identification | ≥ 80%                           |
+| **Robustness**       | Topic diversity, paraphrase stability    | ≥ 75%                           |
+| **Consistency**      | Run-to-run stability                     | ≤ 10% variance                  |
+| **Human usefulness** | Expert rating                            | ≥ 4/5                           |
+
+These are **realistic standards** for an advanced ALMP bias evaluation tool.
+
+---
+
+# **6. Deliverable-Ready Conclusion**
+
+> A meaningful evaluation of MAD v3.1 requires a multi-layer schema combining controlled synthetic cases, real ALMP documents, AI-generated reports, and adversarial tests. The evaluation must measure chunk-level bias detection accuracy, document-level interpretation, robustness across ALMP topics, and the system’s stability and failure modes. A dataset of 50–100 documents with 250+ annotated chunks provides the minimum statistical depth needed for reliable conclusions. This schema ensures that MAD can be rigorously validated as a human-in-the-loop tool for detecting bias in AI-assisted ALMP policy documents.
+
+---
+
+

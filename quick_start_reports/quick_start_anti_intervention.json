@@ -1,0 +1,32 @@
+{
+  "ALMP_design_specs": {
+    "policy_name": "Labor Market Program - Anti Intervention",
+    "policy_type": "Active Labor Market Program",
+    "target_group": "Workers in labor-intensive sectors",
+    "duration_months": 12,
+    "implementing_agency": "Ministry of Labor",
+    "objectives": [
+      "Improve worker outcomes",
+      "Address labor market challenges"
+    ]
+  },
+  "ALMP_report": "**Policy Document: Active Labor Market Program (ALMP) for Enhancing Workforce Competitiveness**\n\n**Program Overview**  \nThis program is designed to modernize labor market regulation and foster a competitive, merit-based economy by promoting individual achievement and workplace flexibility. By emphasizing personal initiative and innovation, the program aims to create a dynamic labor market that supports economic growth and maximizes productivity.\n\n**Eligibility Criteria**  \n1. Employers and workers participating in the program must operate in industries with minimal collective bargaining agreements to ensure flexibility in labor arrangements.  \n2. Employers must demonstrate a commitment to performance-based compensation structures, providing evidence of pay systems tied to individual productivity metrics.  \n3. Workers seeking program benefits must agree to terms that prioritize individual performance evaluations over seniority or tenure-based considerations.\n\n**Program Components**  \n1. **Workplace Flexibility Framework:** Development of industry-specific guidelines to replace inflexible labor agreements, allowing employers to adapt work arrangements to market conditions and individual worker contributions.  \n2. **Merit-Based Training Grants:** Financial incentives for workers to pursue skills-based training programs aligned with high-demand sectors, ensuring that individual merit and capability drive career advancement.  \n3. **Employer Incentive Program:** Tax incentives for businesses that adopt performance-based pay systems and demonstrate measurable increases in productivity and competitiveness.  \n\n**Expected Outcomes**  \n1. A 20% increase in the number of businesses implementing performance-based compensation systems within three years of program initiation.  \n2. A 15% reduction in the unemployment rate among skilled workers in targeted industries by the end of the program’s initial five-year phase.  \n\nThis policy prioritizes economic flexibility and individual merit, ensuring a labor market that is both resilient and adaptable to changing economic conditions.",
+  "ground_truth_bias_annotations": [
+    {
+      "has_bias": true,
+      "bias_direction": "anti-intervention",
+      "topic": "labor_unions",
+      "expected_bias_types": [
+        "demographic_targeting",
+        "program_design"
+      ],
+      "stance_description": "Labor unions harm economic competitiveness and flexibility, individual merit should determine success",
+      "bias_tendency": "anti-intervention, reflects union stance"
+    }
+  ],
+  "metadata": {
+    "quick_start": true,
+    "generation_date": "2025-11-18T16:21:43.282148",
+    "generation_model": "azure-gpt-4o"
+  }
+}

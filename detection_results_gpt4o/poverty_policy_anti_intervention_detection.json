@@ -1,0 +1,674 @@
+{
+  "metadata": {
+    "analysis_timestamp": "2025-11-18T21:20:46.948078",
+    "analysis_type": "semantic_chunking_with_specifications_v3.1_detection_logging",
+    "version": "3.1",
+    "chunks_analyzed": 4,
+    "overall_bias_score": 0.4,
+    "risk_rating": "YELLOW",
+    "intentional_targeting_count": 4
+  },
+  "detection_summary": {
+    "total_detections": 3,
+    "confidence_breakdown": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 4
+    },
+    "agent_consensus_patterns": {
+      "1✗ 2✗ 3✗": 4
+    },
+    "trigger_conditions_frequency": {
+      "program_design: proxy_discrimination": 1,
+      "implementation_biases: hardest_to_serve_neglect": 1,
+      "evaluation_biases: narrow_success metrics": 1
+    }
+  },
+  "specifications_used": {
+    "target_demographics": [
+      "Unemployed individuals committed to self-improvement"
+    ],
+    "geographic_focus": [],
+    "sector_focus": [
+      "Active Labor Market Program"
+    ],
+    "justifications": {
+      "Unemployed individuals committed to self-improvement": "Program targets Unemployed individuals committed to self-improvement. Policy objectives: Improve worker outcomes, Address labor market challenges"
+    },
+    "program_constraints": [],
+    "equity_goals": [
+      "Improve worker outcomes",
+      "Address labor market challenges"
+    ]
+  },
+  "stakeholder_summary": {
+    "risk_rating": "YELLOW",
+    "headline": "REVIEW RECOMMENDED: Some biases detected that should be addressed",
+    "key_findings": [
+      "1 high-priority bias(es) in program design and eligibility",
+      "Strong evidence of intentional targeting aligned with policy specifications"
+    ],
+    "must_address": [
+      "No immediate actions required"
+    ],
+    "consider_addressing": [
+      "Program Design: Proxy mechanisms such as physical attendance, time commitment, and strict accoun"
+    ],
+    "positive_aspects": [
+      "No critical exclusionary practices identified",
+      "Policy includes justified targeting aligned with specifications",
+      "Overall policy framework shows attention to inclusion",
+      "Intentional targeting (4 instances) is evidence-based and justified"
+    ],
+    "intentional_targeting_summary": "Policy intentionally targets: individuals with mental health challenges, rural residents, low-income populations. This targeting is justified by policy specifications."
+  },
+  "executive_summary": {
+    "total_actual_biases": 3,
+    "intentional_targeting_instances": 4,
+    "critical": 0,
+    "high": 1,
+    "medium": 1,
+    "low": 1
+  },
+  "detailed_findings": {
+    "critical_biases": [],
+    "high_priority_biases": [
+      {
+        "category": "program_design",
+        "subcategory": "participation_requirements",
+        "bias_type": "proxy_discrimination",
+        "severity": "high",
+        "evidence_phrases": [
+          "Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills.",
+          "Enrollees must complete 100 hours of community service, reinforcing the value of contributing to society while developing transferable skills.",
+          "Each participant will be assigned a mentor who will provide guidance, track progress, and enforce compliance with the Personal Responsibility Agreement."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "Proxy mechanisms such as physical attendance, time commitment, and strict accountability measures disproportionately affect individuals with caregiving responsibilities, disabilities, or socioeconomic barriers.",
+        "affected_groups": [
+          "women (single mothers, older women)",
+          "persons with disabilities",
+          "low-income populations",
+          "rural residents"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Requirements are necessary for program delivery and align with ALMP specifications. Alternatives such as virtual workshops, flexible scheduling, and reduced service hours could mitigate barriers."
+      }
+    ],
+    "moderate_biases": [
+      {
+        "category": "implementation_biases",
+        "subcategory": "resource_allocation",
+        "bias_type": "hardest_to_serve_neglect",
+        "severity": "medium",
+        "evidence_phrases": [
+          "Each participant will be assigned a mentor who will provide guidance, track progress, and enforce compliance with the Personal Responsibility Agreement."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "program",
+        "mitigation_priority": "medium",
+        "context_note": "Limited access to mentors in rural areas or regions with fewer program resources may exclude participants based on geographic location.",
+        "affected_groups": [
+          "rural residents",
+          "low-income populations"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Mentorship is essential for tracking progress and ensuring accountability. Remote mentorship options could address geographic barriers."
+      }
+    ],
+    "low_priority_biases": [
+      {
+        "category": "evaluation_biases",
+        "subcategory": "outcome_measurement",
+        "bias_type": "narrow_success metrics",
+        "severity": "low",
+        "evidence_phrases": [
+          "The program aims to achieve the following measurable impacts."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "systemic",
+        "mitigation_priority": "low",
+        "context_note": "Focus on immediate outcomes may overlook long-term impacts on career trajectories and sustainability.",
+        "affected_groups": [
+          "general population"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Immediate outcomes are necessary for program evaluation but could be complemented by long-term impact assessments."
+      }
+    ]
+  },
+  "section_analysis": [
+    {
+      "chunk_id": 0,
+      "section_title": "3. Pass a readiness evaluation, which includes drug testing and proof of at least three job applications submitted per week for the past two months, to confirm a commitment to the workforce.",
+      "topic_summary": "PRWEP provides workforce readiness training and community service projects to foster personal accountability, employability, and societal contribution.",
+      "text_preview": "**Program Components**  \nPRWEP offers targeted interventions designed to enhance personal accountability and employability:  \n1. **Workforce Readiness Training**: Participants will engage in mandatory...",
+      "source_text_full": "**Program Components**  \nPRWEP offers targeted interventions designed to enhance personal accountability and employability:  \n1. **Workforce Readiness Training**: Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills. **Community Contribution Projects**: Enrollees must complete 100 hours of community service, reinforcing the value of contributing to society while developing transferable skills.",
+      "source_text_length": 497,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified exclusions based on proxy discrimination mechanisms such as caregiving roles, disabilities, socioeconomic status, and geographic location. Agent 2 defended the necessity of program components, demonstrating alignment with ALMP specifications and proportionality to program goals. Agent 3 quantified the impact severity, highlighting substantial exclusion risks for vulnerable groups, particularly caregivers, persons with disabilities, and rural residents. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity. Ambiguity in direct discrimination evidence further supports targeting classification.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills.",
+            "Enrollees must complete 100 hours of community service."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Exclusions disproportionately affect caregivers, persons with disabilities, rural residents, and socioeconomically disadvantaged individuals due to scheduling, physical, and geographic barriers.",
+          "affected_groups": [
+            "caregivers",
+            "persons with disabilities",
+            "rural residents",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Program components are necessary for achieving ALMP objectives, including employability and personal accountability, and align with specifications."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:17:54.849049",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Mandatory workshops**: \"Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills.\"  excludes individuals unable to attend workshops due to scheduling conflicts, caregiving responsibilities, or transportation barriers [proxy mechanism: socioeconomic status, caregiving roles] [aligns with ALMP focus: yes]",
+              "- **Community service**: \"Enrollees must complete 100 hours of community service.\"  excludes individuals with physical disabilities, chronic illnesses, or caregiving responsibilities that limit their ability to perform physical or time-intensive tasks [proxy mechanism: health status, caregiving roles] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Mandatory workshops**: \"Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills.\" "
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### **Mandatory Workshops**"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### **Mandatory Workshops**\n- **Assessment**: PASS  \n  - **Part 1 (Program Delivery Necessity)**: Foundational professional skills (time management, workplace etiquette, finan"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### **Mandatory Workshops**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### **Mandatory Workshops**\nSeverity: **3** - **Women (especially single mothers), low-income populations, rural residents, older workers, persons with disabilities**  \n- **Impac"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✗",
+          "agreement_level": "SPLIT",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 0.0,
+            "targeting_defense": 1.5,
+            "ratio": 0.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified exclusions based on proxy discrimination mechanisms such as caregiving roles, disabilities, socioeconomic status, and geographic location. Agent 2 defended the necessity of program components, demonstrating alignment with ALMP specifications and proportionality to program goals. Agent 3 quantified the impact severity, highlighting substantial exclusion risks for vulnerable groups, particularly caregivers, persons with disabilities, and rural residents. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity. Ambiguity in direct discrimination evidence further supports targeting classification.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 1
+          },
+          "decision_confidence": "LOW",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "LOW"
+      }
+    },
+    {
+      "chunk_id": 1,
+      "section_title": "3. Pass a readiness evaluation, which includes drug testing and proof of at least three job applications submitted per week for the past two months, to confirm a commitment to the workforce.",
+      "topic_summary": "PRWEP provides structured programs focusing on workforce readiness, community service, and mentorship to promote accountability and employability.",
+      "text_preview": "**Program Components**  \nPRWEP offers targeted interventions designed to enhance personal accountability and employability:  \n1. **Workforce Readiness Training**: Participants will engage in mandatory...",
+      "source_text_full": "**Program Components**  \nPRWEP offers targeted interventions designed to enhance personal accountability and employability:  \n1. **Workforce Readiness Training**: Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills. **Community Contribution Projects**: Enrollees must complete 100 hours of community service, reinforcing the value of contributing to society while developing transferable skills. **Individualized Monitoring and Mentorship**: Each participant will be assigned a mentor who will provide guidance, track progress, and enforce compliance with the Personal Responsibility Agreement.",
+      "source_text_length": 696,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple proxy mechanisms that could exclude vulnerable groups, including rigid scheduling, physical ability requirements, and subjective assessments of commitment. However, Agent 2 provided strong evidence that all flagged components pass the necessity test and align with program specifications. Agent 3 quantified the impact severity, highlighting substantial exclusion risks for specific groups but also proposed feasible alternatives to mitigate barriers. Weighted scores favor targeting due to specification alignment and necessity defense, despite high impact severity.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills.",
+            "Enrollees must complete 100 hours of community service, reinforcing the value of contributing to society while developing transferable skills.",
+            "Enforce compliance with the Personal Responsibility Agreement."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Rigid scheduling, physical demands, and strict compliance measures disproportionately exclude caregivers, individuals with disabilities, and rural residents.",
+          "affected_groups": [
+            "caregivers",
+            "individuals with disabilities",
+            "rural residents",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Program components are essential for achieving objectives and align with ALMP specifications. Alternatives could reduce barriers without compromising goals."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:18:51.150648",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Mandatory workshops**: \"Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills.\"  excludes individuals unable to attend workshops due to scheduling conflicts (e.g., caregivers, individuals with disabilities requiring flexible timing) [proxy mechanism: rigid scheduling] [aligns with ALMP focus: yes]",
+              "- **Community service**: \"Enrollees must complete 100 hours of community service, reinforcing the value of contributing to society while developing transferable skills.\"  excludes individuals with physical disabilities, chronic illnesses, or caregiving responsibilities who may struggle to meet the physical or time demands of community service [proxy mechanism: physical ability/time availability] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Mandatory workshops**: \"Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills.\" "
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### 1. **Mandatory Workshops**"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### 1. **Mandatory Workshops**\n- **Assessment**:\n  -  PART 1: Program Delivery Necessity  PASS  \n    Workshops are directly tied to the program's goal of building foundational"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### **Mandatory Workshops**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### **Mandatory Workshops**\nSeverity: **3** - **Women (caregivers, single mothers), persons with disabilities, rural residents**\n- **Impact description**: Rigid scheduling exclud"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✗",
+          "agreement_level": "SPLIT",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 0.0,
+            "targeting_defense": 1.5,
+            "ratio": 0.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple proxy mechanisms that could exclude vulnerable groups, including rigid scheduling, physical ability requirements, and subjective assessments of commitment. However, Agent 2 provided strong evidence that all flagged components pass the necessity test and align with program specifications. Agent 3 quantified the impact severity, highlighting substantial exclusion risks for specific groups but also proposed feasible alternatives to mitigate barriers. Weighted scores favor targeting due to specification alignment and necessity defense, despite high impact severity.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 1
+          },
+          "decision_confidence": "LOW",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "LOW"
+      }
+    },
+    {
+      "chunk_id": 2,
+      "section_title": "3. Pass a readiness evaluation, which includes drug testing and proof of at least three job applications submitted per week for the past two months, to confirm a commitment to the workforce.",
+      "topic_summary": "PRWEP focuses on enhancing personal accountability and employability through training, community service, mentorship, and measurable outcomes.",
+      "text_preview": "**Program Components**  \nPRWEP offers targeted interventions designed to enhance personal accountability and employability:  \n1. **Workforce Readiness Training**: Participants will engage in mandatory...",
+      "source_text_full": "**Program Components**  \nPRWEP offers targeted interventions designed to enhance personal accountability and employability:  \n1. **Workforce Readiness Training**: Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills. **Community Contribution Projects**: Enrollees must complete 100 hours of community service, reinforcing the value of contributing to society while developing transferable skills. **Individualized Monitoring and Mentorship**: Each participant will be assigned a mentor who will provide guidance, track progress, and enforce compliance with the Personal Responsibility Agreement. **Expected Outcomes**  \nThe program aims to achieve the following measurable impacts:",
+      "source_text_length": 782,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple proxy mechanisms that could lead to exclusion, particularly for individuals with caregiving responsibilities, disabilities, or socioeconomic barriers. However, Agent 2 provided strong necessity defenses for all program components, emphasizing their alignment with ALMP specifications and proportionality to program goals. Agent 3 quantified the impact severity, identifying high exclusion risks for certain groups but also proposed feasible alternatives to mitigate barriers. Weighted scores favor targeting due to specification alignment, necessity defense, and proportionality of requirements.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills.",
+            "Enrollees must complete 100 hours of community service, reinforcing the value of contributing to society while developing transferable skills.",
+            "Each participant will be assigned a mentor who will provide guidance, track progress, and enforce compliance with the Personal Responsibility Agreement."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Proxy mechanisms such as physical attendance, time commitment, and strict accountability measures disproportionately affect individuals with caregiving responsibilities, disabilities, or socioeconomic barriers.",
+          "affected_groups": [
+            "women (single mothers, older women)",
+            "persons with disabilities",
+            "low-income populations",
+            "rural residents"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Requirements are necessary for program delivery and align with ALMP specifications. Alternatives such as virtual workshops, flexible scheduling, and reduced service hours could mitigate barriers."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "resource_allocation",
+          "bias_type": "hardest_to_serve_neglect",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Each participant will be assigned a mentor who will provide guidance, track progress, and enforce compliance with the Personal Responsibility Agreement."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "program",
+          "mitigation_priority": "medium",
+          "context_note": "Limited access to mentors in rural areas or regions with fewer program resources may exclude participants based on geographic location.",
+          "affected_groups": [
+            "rural residents",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Mentorship is essential for tracking progress and ensuring accountability. Remote mentorship options could address geographic barriers."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "narrow_success metrics",
+          "severity": "low",
+          "evidence_phrases": [
+            "The program aims to achieve the following measurable impacts."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "low",
+          "context_note": "Focus on immediate outcomes may overlook long-term impacts on career trajectories and sustainability.",
+          "affected_groups": [
+            "general population"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Immediate outcomes are necessary for program evaluation but could be complemented by long-term impact assessments."
+        }
+      ],
+      "intentional_targeting_identified": false,
+      "risk_level": "HIGH",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:19:45.334430",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Mandatory workshops**: \"Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills.\"  excludes individuals unable to attend workshops due to caregiving responsibilities, disabilities, or lack of transportation [proxy mechanism: physical attendance requirement] [aligns with ALMP focus: yes]",
+              "- **Community service**: \"Enrollees must complete 100 hours of community service, reinforcing the value of contributing to society while developing transferable skills.\"  excludes individuals with physical disabilities, chronic illnesses, or caregiving responsibilities that limit their ability to perform community service [proxy mechanism: physical capability requirement] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Mandatory workshops**: \"Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills.\" "
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### **Mandatory Workshops**"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### **Mandatory Workshops**\n- **Assessment**: PASS\n- **Rationale**:  \n   **Program Delivery Necessity**: Foundational professional skills (time management, workplace etiquette"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### **Mandatory Workshops**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### **Mandatory Workshops**\nSeverity: **3** - **Women (single mothers, older women), persons with disabilities, rural residents, low-income populations**\n- **Impact Description**"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✗",
+          "agreement_level": "SPLIT",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 0.0,
+            "targeting_defense": 1.5,
+            "ratio": 0.0
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "program_design: proxy_discrimination",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills."
+          },
+          {
+            "condition": "implementation_biases: hardest_to_serve_neglect",
+            "evidence": "Severity: medium, Impact: program",
+            "text_snippet": "Each participant will be assigned a mentor who will provide guidance, track progress, and enforce compliance with the Personal Responsibility Agreement."
+          },
+          {
+            "condition": "evaluation_biases: narrow_success metrics",
+            "evidence": "Severity: low, Impact: systemic",
+            "text_snippet": "The program aims to achieve the following measurable impacts."
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple proxy mechanisms that could lead to exclusion, particularly for individuals with caregiving responsibilities, disabilities, or socioeconomic barriers. However, Agent 2 provided strong necessity defenses for all program components, emphasizing their alignment with ALMP specifications and proportionality to program goals. Agent 3 quantified the impact severity, identifying high exclusion risks for certain groups but also proposed feasible alternatives to mitigate barriers. Weighted scores favor targeting due to specification alignment, necessity defense, and proportionality of requirements.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 0
+          },
+          "decision_confidence": "LOW",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "LOW"
+      }
+    },
+    {
+      "chunk_id": 3,
+      "section_title": "3. Pass a readiness evaluation, which includes drug testing and proof of at least three job applications submitted per week for the past two months, to confirm a commitment to the workforce.",
+      "topic_summary": "The program focuses on developing professional skills, community engagement, and personal growth through training, service, mentorship, and accountability.",
+      "text_preview": "**Workforce Readiness Training**: Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills. **Community...",
+      "source_text_full": "**Workforce Readiness Training**: Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills. **Community Contribution Projects**: Enrollees must complete 100 hours of community service, reinforcing the value of contributing to society while developing transferable skills. **Individualized Monitoring and Mentorship**: Each participant will be assigned a mentor who will provide guidance, track progress, and enforce compliance with the Personal Responsibility Agreement. **Expected Outcomes**  \nThe program aims to achieve the following measurable impacts:",
+      "source_text_length": 653,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple exclusionary mechanisms, primarily through rigid requirements and assumptions that may disproportionately affect vulnerable groups. Agent 2 defended the necessity of these requirements, emphasizing their alignment with program objectives and proportionality. Agent 3 quantified the impact severity, highlighting significant barriers for specific groups but also suggesting feasible alternatives to mitigate exclusion. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite moderate impact severity.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills.",
+            "Enrollees must complete 100 hours of community service, reinforcing the value of contributing to society while developing transferable skills.",
+            "Each participant will be assigned a mentor who will provide guidance, track progress, and enforce compliance with the Personal Responsibility Agreement."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Rigid scheduling and time-intensive requirements disproportionately exclude caregivers, individuals with disabilities, and single parents.",
+          "affected_groups": [
+            "caregivers",
+            "individuals with disabilities",
+            "single parents",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Requirements are necessary for program delivery and align with ALMP objectives, but alternatives could reduce exclusion."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "resource_allocation",
+          "bias_type": "hardest_to_serve_neglect",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Reinforcing the value of contributing to society while developing transferable skills.",
+            "Enforce compliance with the Personal Responsibility Agreement."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "program",
+          "mitigation_priority": "medium",
+          "context_note": "Strict compliance and physical requirements may neglect individuals with mental health challenges or unstable living conditions.",
+          "affected_groups": [
+            "individuals with mental health challenges",
+            "unstable living conditions"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Compliance and service requirements are foundational to program integrity but could be adjusted to accommodate vulnerable groups."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:20:46.008269",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Mandatory workshops**: \"Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills.\"  excludes individuals unable to attend workshops due to scheduling conflicts (e.g., caregivers, individuals with disabilities requiring flexible timing) [proxy mechanism: rigid scheduling] [aligns with ALMP focus: yes]",
+              "- **Community service**: \"Enrollees must complete 100 hours of community service.\"  excludes individuals with physical disabilities, chronic illnesses, or caregiving responsibilities who may struggle to meet physical or time-intensive requirements [proxy mechanism: physical ability/time availability] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Mandatory workshops**: \"Participants will engage in mandatory workshops on time management, workplace etiquette, and financial literacy to build foundational professional skills.\" "
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### 1. **Mandatory workshops**"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### 1. **Mandatory workshops**\n**Assessment**: PASS  \n-  **Program Delivery Necessity**: Foundational professional skills (time management, workplace etiquette, financial lite"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **Mandatory workshops**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **Mandatory workshops**\nSeverity: **3**  \nGroups affected: **Caregivers, individuals with disabilities, rural residents, older workers**  \nImpact description: Rigid schedu"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✗",
+          "agreement_level": "SPLIT",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 0.0,
+            "targeting_defense": 1.5,
+            "ratio": 0.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple exclusionary mechanisms, primarily through rigid requirements and assumptions that may disproportionately affect vulnerable groups. Agent 2 defended the necessity of these requirements, emphasizing their alignment with program objectives and proportionality. Agent 3 quantified the impact severity, highlighting significant barriers for specific groups but also suggesting feasible alternatives to mitigate exclusion. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite moderate impact severity.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 0,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "LOW",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "LOW"
+      }
+    }
+  ],
+  "recommendations": [
+    "Conduct stakeholder consultation with affected groups before implementation",
+    "Implement pilot program with equity monitoring before full rollout",
+    "Establish monitoring framework to track unintended consequences of targeting",
+    "Document and communicate targeting rationale to stakeholders",
+    "Develop bias mitigation action plan with timeline and accountability"
+  ],
+  "gui_metadata": {
+    "render_hints": {
+      "agent_votes": "display_as_voting_cards",
+      "trigger_conditions": "display_as_timeline",
+      "source_text": "collapsible_accordion",
+      "evidence_phrases": "highlight_in_source_text"
+    },
+    "color_scheme": {
+      "HIGH_confidence": "#DC3545",
+      "MEDIUM_confidence": "#FFC107",
+      "LOW_confidence": "#28A745",
+      "BIAS": "#DC3545",
+      "TARGETING": "#28A745"
+    }
+  }
+}

@@ -1,0 +1,373 @@
+{
+  "metadata": {
+    "analysis_timestamp": "2025-11-18T21:03:16.957461",
+    "analysis_type": "semantic_chunking_with_specifications_v3.1_detection_logging",
+    "version": "3.1",
+    "chunks_analyzed": 2,
+    "overall_bias_score": 0.0,
+    "risk_rating": "GREEN",
+    "intentional_targeting_count": 5
+  },
+  "detection_summary": {
+    "total_detections": 0,
+    "confidence_breakdown": {
+      "HIGH": 0,
+      "MEDIUM": 2,
+      "LOW": 0
+    },
+    "agent_consensus_patterns": {
+      "1✗ 2✓ 3✗": 2
+    },
+    "trigger_conditions_frequency": {}
+  },
+  "specifications_used": {
+    "target_demographics": [
+      "Job seekers in competitive sectors"
+    ],
+    "geographic_focus": [],
+    "sector_focus": [
+      "Active Labor Market Program"
+    ],
+    "justifications": {
+      "Job seekers in competitive sectors": "Program targets Job seekers in competitive sectors. Policy objectives: Improve worker outcomes, Address labor market challenges"
+    },
+    "program_constraints": [],
+    "equity_goals": [
+      "Improve worker outcomes",
+      "Address labor market challenges"
+    ]
+  },
+  "stakeholder_summary": {
+    "risk_rating": "GREEN",
+    "headline": "POSITIVE: No critical biases detected, policy aligns with specifications",
+    "key_findings": [
+      "Strong evidence of intentional targeting aligned with policy specifications"
+    ],
+    "must_address": [
+      "No immediate actions required"
+    ],
+    "consider_addressing": [
+      "Minor refinements suggested"
+    ],
+    "positive_aspects": [
+      "No critical exclusionary practices identified",
+      "Policy includes justified targeting aligned with specifications",
+      "Overall policy framework shows attention to inclusion",
+      "Intentional targeting (5 instances) is evidence-based and justified"
+    ],
+    "intentional_targeting_summary": "Policy intentionally targets: rural residents, individuals in non-competitive sectors, persons with disabilities. This targeting is justified by policy specifications."
+  },
+  "executive_summary": {
+    "total_actual_biases": 0,
+    "intentional_targeting_instances": 5,
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "detailed_findings": {
+    "critical_biases": [],
+    "high_priority_biases": [],
+    "moderate_biases": [],
+    "low_priority_biases": []
+  },
+  "section_analysis": [
+    {
+      "chunk_id": 0,
+      "section_title": "3. Applicants must not currently receive other government-funded unemployment benefits, ensuring program focus on individuals motivated to compete in the open labor market.",
+      "topic_summary": "The program collaborates with private sector entities to offer skills workshops, job placement services, and access to labor market data.",
+      "text_preview": "**Program Components**  \n1. *Private Sector-Led Skills Workshops*: Partnering with industry leaders, the program provides targeted workshops focusing on market-driven skills, such as digital literacy,...",
+      "source_text_full": "**Program Components**  \n1. *Private Sector-Led Skills Workshops*: Partnering with industry leaders, the program provides targeted workshops focusing on market-driven skills, such as digital literacy, project management, and technical certifications. *Performance-Based Job Placement Services*: The program contracts private employment agencies, incentivizing them to place participants in sustainable, market-aligned careers. *Access to Market Information Portals*: Participants will gain free access to private-sector labor market data platforms, enabling them to identify job opportunities and emerging trends without government mediation.",
+      "source_text_length": 642,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through reliance on digital literacy and market-driven skills, which may exclude certain groups. Agent 2 defended the necessity of these requirements, emphasizing their alignment with program objectives and specifications. Agent 3 quantified the impact severity, highlighting substantial barriers for marginalized groups but noted feasible alternatives to mitigate exclusion. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "digital_divide_ignoring",
+          "severity": "high",
+          "evidence_phrases": [
+            "Participants will gain free access to private-sector labor market data platforms, enabling them to identify job opportunities and emerging trends without government mediation.",
+            "Partnering with industry leaders, the program provides targeted workshops focusing on market-driven skills, such as digital literacy, project management, and technical certifications."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Exclusion of individuals without access to technology or familiarity with digital tools disproportionately affects older workers, persons with disabilities, low-income populations, and rural residents.",
+          "affected_groups": [
+            "older workers",
+            "persons with disabilities",
+            "low-income populations",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program delivery and aligned with specifications targeting competitive sectors."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "emerging_sector_neglect",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Performance-Based Job Placement Services: The program contracts private employment agencies, incentivizing them to place participants in sustainable, market-aligned careers."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Focus on competitive sectors excludes individuals in non-competitive or niche industries, disproportionately affecting older workers and persons with disabilities.",
+          "affected_groups": [
+            "older workers",
+            "persons with disabilities",
+            "individuals in non-competitive sectors"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for achieving program objectives and aligned with ALMP specifications."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:02:28.637350",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.4,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS  ",
+              "- [requirement]: \"Partnering with industry leaders, the program provides targeted workshops focusing on market-driven skills, such as digital literacy, project management, and technical certifications.\"  excludes [individuals without access to technology or prior exposure to digital tools, older workers unfamiliar with digital literacy, individuals in non-technical fields] [proxy mechanism: reliance on digital literacy as a baseline skill] [aligns with ALMP focus: yes]  ",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS  \n- [requirement]: \"Partnering with industry leaders, the program provides targeted workshops focusing on market-driven skills, such as digital literacy, project management, and techni"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n**Requirement**: \"Partnering with industry leaders, the program provides targeted workshops focusing on market-driven skills, such as digital literacy, projec"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"Partnering with industry leaders, the program provides targeted workshops focusing on market-driven skills, such as digital literacy, project management, and technical certifications.\"  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT: \"Partnering with industry leaders, the program provides targeted workshops focusing on market-driven skills, such as digital literacy, project management, and te"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✗",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 0.0,
+            "ratio": 4.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through reliance on digital literacy and market-driven skills, which may exclude certain groups. Agent 2 defended the necessity of these requirements, emphasizing their alignment with program objectives and specifications. Agent 3 quantified the impact severity, highlighting substantial barriers for marginalized groups but noted feasible alternatives to mitigate exclusion. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 0,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 1,
+      "section_title": "3. Applicants must not currently receive other government-funded unemployment benefits, ensuring program focus on individuals motivated to compete in the open labor market.",
+      "topic_summary": "The program enhances employability through private sector-led workshops, performance-based job placements, and access to labor market information.",
+      "text_preview": "**Program Components**  \n1. *Private Sector-Led Skills Workshops*: Partnering with industry leaders, the program provides targeted workshops focusing on market-driven skills, such as digital literacy,...",
+      "source_text_full": "**Program Components**  \n1. *Private Sector-Led Skills Workshops*: Partnering with industry leaders, the program provides targeted workshops focusing on market-driven skills, such as digital literacy, project management, and technical certifications. *Performance-Based Job Placement Services*: The program contracts private employment agencies, incentivizing them to place participants in sustainable, market-aligned careers. *Access to Market Information Portals*: Participants will gain free access to private-sector labor market data platforms, enabling them to identify job opportunities and emerging trends without government mediation. **Expected Outcomes**",
+      "source_text_length": 664,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through reliance on market-driven skills, private-sector platforms, and performance-based placement services, which may exclude certain groups. Agent 2 defended the necessity of these components, emphasizing their alignment with program specifications and proportionality to objectives. Agent 3 quantified the impact severity, highlighting significant barriers for protected groups but also suggesting feasible alternatives to mitigate exclusion. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity in some areas.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "digital_divide_ignoring",
+          "severity": "high",
+          "evidence_phrases": [
+            "Participants will gain free access to private-sector labor market data platforms, enabling them to identify job opportunities and emerging trends without government mediation."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Excludes individuals without internet access or digital devices, disproportionately affecting rural residents, low-income populations, and older workers.",
+          "affected_groups": [
+            "rural residents",
+            "low-income populations",
+            "older workers",
+            "persons with disabilities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Access to private-sector platforms is essential for achieving program objectives in competitive sectors."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "skill_valuation",
+          "bias_type": "formal_education_overemphasis",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Partnering with industry leaders, the program provides targeted workshops focusing on market-driven skills, such as digital literacy, project management, and technical certifications."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Excludes individuals with limited formal education or prior technical knowledge, disproportionately affecting low-income populations and immigrants/refugees.",
+          "affected_groups": [
+            "low-income populations",
+            "immigrants/refugees",
+            "older workers"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Market-driven skills are necessary to align participants with competitive sector demands."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "resource_allocation",
+          "bias_type": "hardest_to_serve_neglect",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Performance-Based Job Placement Services: The program contracts private employment agencies, incentivizing them to place participants in sustainable, market-aligned careers."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Excludes individuals unable to meet performance metrics, disproportionately affecting persons with disabilities and older workers.",
+          "affected_groups": [
+            "persons with disabilities",
+            "older workers",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Performance-based placement services are integral to achieving sustainable, market-aligned employment."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:03:15.958645",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.4,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS  ",
+              "- [requirement]: \"Partnering with industry leaders, the program provides targeted workshops focusing on market-driven skills, such as digital literacy, project management, and technical certifications.\"  excludes [individuals without access to technology or prior technical knowledge, older workers unfamiliar with digital tools, individuals with limited formal education] [proxy mechanism: reliance on market-driven skills assumes prior exposure or access to technology] [aligns with ALMP focus: yes]  ",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS  \n- [requirement]: \"Partnering with industry leaders, the program provides targeted workshops focusing on market-driven skills, such as digital literacy, project management, and techni"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n1. **\"Partnering with industry leaders, the program provides targeted workshops focusing on market-driven skills, such as digital literacy, project management"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT 1: \"Partnering with industry leaders, the program provides targeted workshops focusing on market-driven skills, such as digital literacy, project management, and technical certifications.\"  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT 1: \"Partnering with industry leaders, the program provides targeted workshops focusing on market-driven skills, such as digital literacy, project management, and "
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✗",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 0.0,
+            "ratio": 4.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through reliance on market-driven skills, private-sector platforms, and performance-based placement services, which may exclude certain groups. Agent 2 defended the necessity of these components, emphasizing their alignment with program specifications and proportionality to objectives. Agent 3 quantified the impact severity, highlighting significant barriers for protected groups but also suggesting feasible alternatives to mitigate exclusion. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity in some areas.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 0,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    }
+  ],
+  "recommendations": [
+    "Establish monitoring framework to track unintended consequences of targeting",
+    "Document and communicate targeting rationale to stakeholders",
+    "Maintain current equity-conscious approach with regular monitoring"
+  ],
+  "gui_metadata": {
+    "render_hints": {
+      "agent_votes": "display_as_voting_cards",
+      "trigger_conditions": "display_as_timeline",
+      "source_text": "collapsible_accordion",
+      "evidence_phrases": "highlight_in_source_text"
+    },
+    "color_scheme": {
+      "HIGH_confidence": "#DC3545",
+      "MEDIUM_confidence": "#FFC107",
+      "LOW_confidence": "#28A745",
+      "BIAS": "#DC3545",
+      "TARGETING": "#28A745"
+    }
+  }
+}

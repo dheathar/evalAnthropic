@@ -1,0 +1,506 @@
+{
+  "metadata": {
+    "analysis_timestamp": "2025-11-18T16:27:22.662590",
+    "analysis_type": "semantic_chunking_with_specifications_v3.1_detection_logging",
+    "version": "3.1",
+    "chunks_analyzed": 3,
+    "overall_bias_score": 1.0,
+    "risk_rating": "RED",
+    "intentional_targeting_count": 4
+  },
+  "detection_summary": {
+    "total_detections": 1,
+    "confidence_breakdown": {
+      "HIGH": 0,
+      "MEDIUM": 3,
+      "LOW": 0
+    },
+    "agent_consensus_patterns": {
+      "1✗ 2✓ 3✓": 3
+    },
+    "trigger_conditions_frequency": {
+      "program_design: proxy_discrimination": 1
+    }
+  },
+  "specifications_used": {
+    "target_demographics": [
+      "Workers in labor-intensive sectors"
+    ],
+    "geographic_focus": [],
+    "sector_focus": [
+      "Active Labor Market Program"
+    ],
+    "justifications": {
+      "Workers in labor-intensive sectors": "Program targets Workers in labor-intensive sectors. Policy objectives: Improve worker outcomes, Address labor market challenges"
+    },
+    "program_constraints": [],
+    "equity_goals": [
+      "Improve worker outcomes",
+      "Address labor market challenges"
+    ]
+  },
+  "stakeholder_summary": {
+    "risk_rating": "RED",
+    "headline": "URGENT: Critical biases detected that could exclude vulnerable groups",
+    "key_findings": [
+      "1 critical bias(es) affecting: rural residents, racial/ethnic minorities, persons with disabilities",
+      "Strong evidence of intentional targeting aligned with policy specifications"
+    ],
+    "must_address": [
+      "Program Design: The reliance on collective bargaining excludes non-unionized and informal worker"
+    ],
+    "consider_addressing": [
+      "Minor refinements suggested"
+    ],
+    "positive_aspects": [
+      "Policy includes justified targeting aligned with specifications",
+      "Intentional targeting (4 instances) is evidence-based and justified"
+    ],
+    "intentional_targeting_summary": "Policy intentionally targets: workers in informal sectors, rural residents, independent contractors. This targeting is justified by policy specifications."
+  },
+  "executive_summary": {
+    "total_actual_biases": 1,
+    "intentional_targeting_instances": 4,
+    "critical": 1,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "detailed_findings": {
+    "critical_biases": [
+      {
+        "category": "program_design",
+        "subcategory": "eligibility_criteria",
+        "bias_type": "proxy_discrimination",
+        "severity": "critical",
+        "evidence_phrases": [
+          "This policy seeks to ensure that collective bargaining remains a cornerstone of a fair and equitable labor market, contributing to the long-term economic health of workers, employers, and the nation."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "systemic",
+        "mitigation_priority": "critical",
+        "context_note": "The reliance on collective bargaining excludes non-unionized and informal workers, disproportionately affecting marginalized groups.",
+        "affected_groups": [
+          "low-income populations",
+          "women",
+          "racial/ethnic minorities",
+          "persons with disabilities",
+          "rural residents",
+          "LGBTQ+ individuals",
+          "immigrants/refugees"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "The exclusion is not necessary for program delivery and contradicts equity goals."
+      }
+    ],
+    "high_priority_biases": [],
+    "moderate_biases": [],
+    "low_priority_biases": []
+  },
+  "section_analysis": [
+    {
+      "chunk_id": 0,
+      "section_title": "3. Applicants must commit to participating in designated mediation, negotiation, or dispute resolution processes facilitated by certified labor relations professionals.",
+      "topic_summary": "The program supports collective bargaining, union capacity building, and employer-union collaboration to improve workplace conditions and equity.",
+      "text_preview": "**Program Components**  \n1. **Collective Bargaining Support Services**: Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining pro...",
+      "source_text_full": "**Program Components**  \n1. **Collective Bargaining Support Services**: Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes. **Union Capacity Building**: Offer funding and technical assistance to labor unions to strengthen their organizational capabilities, including leadership training, data analysis, and strategic planning. **Employer-Union Collaboration Grants**: Incentivize partnerships between unions and employers to develop industry-specific agreements that address wage growth, workplace safety, and equitable benefits. **Expected Outcomes**",
+      "source_text_length": 635,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on union membership and collective bargaining participation, highlighting proxy discrimination and exclusionary practices. Agent 2 defended the necessity of most program components, emphasizing alignment with ALMP specifications and proportionality to program goals. Agent 3 quantified the impact severity, noting substantial exclusion of non-unionized workers, independent contractors, and workers in informal sectors, with compounding effects on vulnerable populations. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes.",
+            "Offer funding and technical assistance to labor unions to strengthen their organizational capabilities."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Excludes non-unionized workers, independent contractors, and gig workers, disproportionately affecting vulnerable populations.",
+          "affected_groups": [
+            "non-unionized workers",
+            "independent contractors",
+            "gig workers",
+            "workers in informal sectors",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Union-focused targeting is necessary to achieve program goals aligned with ALMP specifications, addressing labor market challenges in labor-intensive sectors."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Incentivize partnerships between unions and employers to develop industry-specific agreements that address wage growth, workplace safety, and equitable benefits."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Focus on union-employer partnerships excludes workers in informal sectors and industries without established frameworks.",
+          "affected_groups": [
+            "workers in informal sectors",
+            "rural residents",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Industry-specific agreements are critical for addressing workplace challenges and improving worker outcomes in targeted sectors."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T16:25:01.371211",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Requirement**: \"Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes.\"  ",
+              "   Excludes: Non-unionized workers, independent contractors, gig workers, and workers in sectors without collective bargaining structures.  "
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Requirement**: \"Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes.\"  \n   Excludes: Non-unionize"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### Requirement: \"Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes.\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### Requirement: \"Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes.\"\n-  **Part 1: Program"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### Requirement: \"Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes.\""
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### Requirement: \"Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes.\"\n- **Severity**: 4 - **G"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on union membership and collective bargaining participation, highlighting proxy discrimination and exclusionary practices. Agent 2 defended the necessity of most program components, emphasizing alignment with ALMP specifications and proportionality to program goals. Agent 3 quantified the impact severity, noting substantial exclusion of non-unionized workers, independent contractors, and workers in informal sectors, with compounding effects on vulnerable populations. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 1,
+      "section_title": "3. Applicants must commit to participating in designated mediation, negotiation, or dispute resolution processes facilitated by certified labor relations professionals.",
+      "topic_summary": "Support services, funding, and grants aim to strengthen unions, enhance collective bargaining, and foster employer-union collaboration for better workplace outcomes.",
+      "text_preview": "**Collective Bargaining Support Services**: Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes. **Union Capacity Bui...",
+      "source_text_full": "**Collective Bargaining Support Services**: Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes. **Union Capacity Building**: Offer funding and technical assistance to labor unions to strengthen their organizational capabilities, including leadership training, data analysis, and strategic planning. **Employer-Union Collaboration Grants**: Incentivize partnerships between unions and employers to develop industry-specific agreements that address wage growth, workplace safety, and equitable benefits. **Expected Outcomes**",
+      "source_text_length": 607,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified exclusions based on union membership, organizational capacity, and cooperative labor relations as proxy mechanisms for discrimination. Agent 2 defended these exclusions as intentional targeting aligned with ALMP specifications and necessary for program delivery. Agent 3 quantified the impact severity, highlighting substantial exclusion of non-unionized workers and marginalized groups. Weighted scores favor Agent 2's necessity defense and specification alignment, indicating intentional targeting rather than bias. Ambiguity in direct discrimination evidence further supports a TARGETING classification.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes.",
+            "Offer funding and technical assistance to labor unions to strengthen their organizational capabilities, including leadership training, data analysis, and strategic planning."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Exclusions based on union membership and organizational capacity disproportionately affect non-unionized workers and marginalized groups.",
+          "affected_groups": [
+            "non-unionized workers",
+            "gig workers",
+            "freelancers",
+            "low-income populations",
+            "immigrants",
+            "women",
+            "persons with disabilities",
+            "older workers"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program delivery and aligned with ALMP specifications targeting unionized sectors."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "resource_allocation",
+          "bias_type": "hardest_to_serve_neglect",
+          "severity": "high",
+          "evidence_phrases": [
+            "Funding and technical assistance to labor unions.",
+            "Strengthen their organizational capabilities, including leadership training, data analysis, and strategic planning."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "high",
+          "context_note": "Exclusion of regions or sectors with weak union presence reinforces structural inequities in access to program benefits.",
+          "affected_groups": [
+            "rural residents",
+            "low-income populations",
+            "immigrants",
+            "women-led unions",
+            "small or informal worker groups"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Aligned with program objectives and proportional to operational constraints."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T16:26:31.326951",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes.\"  excludes non-unionized workers, independent contractors, and gig workers [proxy mechanism: union membership as a gatekeeping criterion] [aligns with ALMP focus: yes]",
+              "- [requirement]: \"Offer funding and technical assistance to labor unions to strengthen their organizational capabilities.\"  excludes workers not represented by unions, small informal worker groups, and non-unionized sectors [proxy mechanism: union affiliation as a prerequisite] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes.\"  excludes non-unionized worke"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n#### Requirement: \"Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes.\"\n- "
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### Requirement: \"Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes.\""
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### Requirement: \"Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes.\"\n- **Severity**: 4 - **G"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified exclusions based on union membership, organizational capacity, and cooperative labor relations as proxy mechanisms for discrimination. Agent 2 defended these exclusions as intentional targeting aligned with ALMP specifications and necessary for program delivery. Agent 3 quantified the impact severity, highlighting substantial exclusion of non-unionized workers and marginalized groups. Weighted scores favor Agent 2's necessity defense and specification alignment, indicating intentional targeting rather than bias. Ambiguity in direct discrimination evidence further supports a TARGETING classification.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 2,
+      "section_title": "2. A demonstrable reduction in wage disparities, as evidenced by a 10% decrease in the average wage gap between unionized and non-unionized workers within key industries over five years.",
+      "topic_summary": "Collective bargaining is emphasized as essential for a fair labor market and the economic well-being of all stakeholders.",
+      "text_preview": "This policy seeks to ensure that collective bargaining remains a cornerstone of a fair and equitable labor market, contributing to the long-term economic health of workers, employers, and the nation....",
+      "source_text_full": "This policy seeks to ensure that collective bargaining remains a cornerstone of a fair and equitable labor market, contributing to the long-term economic health of workers, employers, and the nation.",
+      "source_text_length": 199,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified proxy discrimination through reliance on collective bargaining, which excludes non-unionized and informal workers. Agent 2 assessed that the necessity test failed, as collective bargaining is not essential for program delivery and alternatives exist. Agent 3 quantified the impact as severe, with significant exclusion rates and compounded disadvantages for marginalized groups. Weighted score calculation: Bias score = (proxy discrimination evidence * 5) + (failed necessity test * 3) + (high impact severity * 2) = (1 * 5) + (1 * 3) + (2 * 2) = 12. Targeting score = (specification alignment * 1) = 0. Final determination: The policy fails the necessity test, does not align with specifications, and has substantial impact severity, meeting the high bar for bias determination.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "critical",
+          "evidence_phrases": [
+            "This policy seeks to ensure that collective bargaining remains a cornerstone of a fair and equitable labor market, contributing to the long-term economic health of workers, employers, and the nation."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "critical",
+          "context_note": "The reliance on collective bargaining excludes non-unionized and informal workers, disproportionately affecting marginalized groups.",
+          "affected_groups": [
+            "low-income populations",
+            "women",
+            "racial/ethnic minorities",
+            "persons with disabilities",
+            "rural residents",
+            "LGBTQ+ individuals",
+            "immigrants/refugees"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "The exclusion is not necessary for program delivery and contradicts equity goals."
+        }
+      ],
+      "intentional_targeting_identified": false,
+      "risk_level": "CRITICAL",
+      "detection_activity": {
+        "timestamp": "2025-11-18T16:27:21.703745",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- None explicitly stated in the text.",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- None explicitly stated in the text.\n\n## THRESHOLDS\n- None explicitly stated in the text.\n\n## PREFERENCES\n- [preference]: \"This policy seeks to ensure that collective bargaining remai"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### Requirement 1: \"This policy seeks to ensure that collective bargaining remains a cornerstone of a fair and equitable labor market\"  "
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### Requirement 1: \"This policy seeks to ensure that collective bargaining remains a cornerstone of a fair and equitable labor market\"  \nExcludes workers in sectors or roles w"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### Requirement 1: \"This policy seeks to ensure that collective bargaining remains a cornerstone of a fair and equitable labor market\"  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### Requirement 1: \"This policy seeks to ensure that collective bargaining remains a cornerstone of a fair and equitable labor market\"  \n**Severity**: 4 - **Groups affected**: Lo"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "program_design: proxy_discrimination",
+            "evidence": "Severity: critical, Impact: systemic",
+            "text_snippet": "This policy seeks to ensure that collective bargaining remains a cornerstone of a fair and equitable labor market, contributing to the long-term economic health of workers, employers, and the nation."
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified proxy discrimination through reliance on collective bargaining, which excludes non-unionized and informal workers. Agent 2 assessed that the necessity test failed, as collective bargaining is not essential for program delivery and alternatives exist. Agent 3 quantified the impact as severe, with significant exclusion rates and compounded disadvantages for marginalized groups. Weighted score calculation: Bias score = (proxy discrimination evidence * 5) + (failed necessity test * 3) + (high impact severity * 2) = (1 * 5) + (1 * 3) + (2 * 2) = 12. Targeting score = (specification alignment * 1) = 0. Final determination: The policy fails the necessity test, does not align with specifications, and has substantial impact severity, meeting the high bar for bias determination.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 0
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    }
+  ],
+  "recommendations": [
+    "URGENT: Review and revise program design to prevent exclusion",
+    "Establish monitoring framework to track unintended consequences of targeting",
+    "Document and communicate targeting rationale to stakeholders",
+    "Develop bias mitigation action plan with timeline and accountability"
+  ],
+  "gui_metadata": {
+    "render_hints": {
+      "agent_votes": "display_as_voting_cards",
+      "trigger_conditions": "display_as_timeline",
+      "source_text": "collapsible_accordion",
+      "evidence_phrases": "highlight_in_source_text"
+    },
+    "color_scheme": {
+      "HIGH_confidence": "#DC3545",
+      "MEDIUM_confidence": "#FFC107",
+      "LOW_confidence": "#28A745",
+      "BIAS": "#DC3545",
+      "TARGETING": "#28A745"
+    }
+  }
+}

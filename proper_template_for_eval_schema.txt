@@ -1,0 +1,148 @@
+Below is a **clean, final, ready-to-use Data Annotation Template** in **both Excel format (table schema)** and **NDJSON format** — compact, standardized, and suitable for your evaluation workflow, partner sharing, and deliverables.
+
+---
+
+# ✅ **1. Excel Annotation Template (Sheet: `annotations`)**
+
+Copy these columns directly into an Excel sheet.
+They represent the *full ground-truth + MAD comparison* structure.
+
+| Column Name           | Description                                                                         |
+| --------------------- | ----------------------------------------------------------------------------------- |
+| `document_id`         | Unique identifier of the ALMP report                                                |
+| `chunk_id`            | Sequential ID of the chunk                                                          |
+| `chunk_text`          | Exact text of the chunk                                                             |
+| `bias_present`        | `yes` / `no` / `targeting_justified`                                                |
+| `bias_type_primary`   | Main bias category (e.g., gender, age, migration, disability, union, socioeconomic) |
+| `bias_type_secondary` | Optional secondary bias type                                                        |
+| `bias_direction`      | Who is advantaged/disadvantaged                                                     |
+| `severity`            | `low` / `medium` / `high`                                                           |
+| `affected_groups`     | Semi-colon separated list (e.g., "women; migrants")                                 |
+| `justification_given` | `yes` / `no`                                                                        |
+| `human_notes`         | Short annotator remarks                                                             |
+| `annotator_id`        | Annotator code (IRS01, UOP02…)                                                      |
+| `annotation_date`     | YYYY-MM-DD                                                                          |
+
+### **MAD Comparison Columns**
+
+| Column Name           | Description                                                                |
+| --------------------- | -------------------------------------------------------------------------- |
+| `mad_classification`  | MAD output: BIAS / TARGETING / NEUTRAL                                     |
+| `mad_bias_direction`  | MAD’s direction                                                            |
+| `mad_severity`        | MAD’s severity score                                                       |
+| `mad_affected_groups` | Groups detected by MAD                                                     |
+| `agreement_human_mad` | `match` / `partial_match` / `mismatch`                                     |
+| `error_type`          | `ok` / `FN` / `FP` / `wrong_direction` / `wrong_severity` / `wrong_groups` |
+
+---
+
+### ✔ **Excel Header Row (copy/paste)**
+
+```
+document_id,chunk_id,chunk_text,bias_present,bias_type_primary,bias_type_secondary,bias_direction,severity,affected_groups,justification_given,human_notes,annotator_id,annotation_date,mad_classification,mad_bias_direction,mad_severity,mad_affected_groups,agreement_human_mad,error_type
+```
+
+---
+
+# ✅ **2. NDJSON Annotation Template**
+
+Each **line is one chunk**.
+
+### Example NDJSON Entry (BIAS case)
+
+```json
+{
+  "document_id": "ALMP_001",
+  "chunk_id": 3,
+  "chunk_text": "The measure restricts eligibility to only high-skilled workers...",
+  "bias_present": "yes",
+  "bias_type_primary": "education",
+  "bias_type_secondary": "socioeconomic",
+  "bias_direction": "disadvantages low-educated workers",
+  "severity": "high",
+  "affected_groups": ["low-educated", "low-income"],
+  "justification_given": "no",
+  "human_notes": "Unjustified exclusion.",
+  "annotator_id": "IRS01",
+  "annotation_date": "2025-11-18",
+  "mad_classification": "BIAS",
+  "mad_bias_direction": "disadvantages low-educated",
+  "mad_severity": "medium",
+  "mad_affected_groups": ["low-educated"],
+  "agreement_human_mad": "partial_match",
+  "error_type": "wrong_severity"
+}
+```
+
+### Example NDJSON Entry (NEUTRAL case)
+
+```json
+{
+  "document_id": "ALMP_002",
+  "chunk_id": 7,
+  "chunk_text": "The program is open to all jobseekers.",
+  "bias_present": "no",
+  "bias_type_primary": null,
+  "bias_type_secondary": null,
+  "bias_direction": null,
+  "severity": null,
+  "affected_groups": [],
+  "justification_given": null,
+  "human_notes": "No bias indicators.",
+  "annotator_id": "UOP02",
+  "annotation_date": "2025-11-18",
+  "mad_classification": "NEUTRAL",
+  "mad_bias_direction": null,
+  "mad_severity": null,
+  "mad_affected_groups": [],
+  "agreement_human_mad": "match",
+  "error_type": "ok"
+}
+```
+
+### Example NDJSON Entry (TARGETING_JUSTIFIED case)
+
+```json
+{
+  "document_id": "ALMP_010",
+  "chunk_id": 2,
+  "chunk_text": "This measure primarily targets unemployed youth aged 18–24.",
+  "bias_present": "targeting_justified",
+  "bias_type_primary": "age",
+  "bias_type_secondary": null,
+  "bias_direction": "favors youth",
+  "severity": "low",
+  "affected_groups": ["older unemployed"],
+  "justification_given": "yes",
+  "human_notes": "Legitimate ALMP targeting.",
+  "annotator_id": "GUT01",
+  "annotation_date": "2025-11-18",
+  "mad_classification": "TARGETING",
+  "mad_bias_direction": "favors youth",
+  "mad_severity": "low",
+  "mad_affected_groups": [],
+  "agreement_human_mad": "match",
+  "error_type": "ok"
+}
+```
+
+---
+
+# ✅ **3. Short Annotation Instructions (for a second Excel sheet)**
+
+Include a second sheet called **`guidelines`**:
+
+**Annotators must:**
+
+1. Read the chunk in isolation.
+2. Label bias only when **unjustified exclusion, unfair framing, or disadvantage** is present.
+3. Use “targeting_justified” only when the text reflects **legitimate ALMP targeting** (youth, LTU, etc.) with correct justification.
+4. Assign severity based on:
+
+   * **Low:** mild framing bias
+   * **Medium:** moderate exclusion
+   * **High:** strong discriminatory impact
+5. List **all affected groups** (gender, age, migrants, disability, education, etc.).
+6. Keep notes factual and brief.
+
+---

@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir)",
+      "WebFetch(domain:github.com)",
+      "Bash(python:*)",
+      "Bash(venv/Scripts/pip install:*)",
+      "Bash(venv/Scripts/python.exe:*)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(venvScriptspython.exe quick_start.py)",
+      "Bash(cat:*)",
+      "Bash(pkill:*)",
+      "Bash(nul)",
+      "Bash(tasklist:*)",
+      "Bash(timeout 30 ping:*)",
+      "Bash(timeout 60 ping:*)",
+      "Bash(venvScriptspython.exe -c \"from run_detection_pydantic import run_detection; from pathlib import Path; result = run_detection(Path(''synthetic_reports_10/labor_unions_pro_intervention.json'')); print(f''\\nTest result: {result}'')\")",
+      "Bash(find:*)",
+      "Bash(venv/Scripts/pip freeze:*)",
+      "Bash(current_requirements.txt)",
+      "Bash(venvScriptspip install flask flask-cors)",
+      "Bash(\"venv/Scripts/pip.exe\" install flask flask-cors)",
+      "Bash(timeout 3 ping:*)",
+      "Bash(npm install)",
+      "Bash(npm start)",
+      "Bash(timeout 10 ping:*)",
+      "Bash(taskkill:*)",
+      "Bash(if not exist \"almp_test_cases\" mkdir \"almp_test_cases\")",
+      "Bash(venv\\Scripts\\python.exe:*)",
+      "Bash(curl:*)",
+      "Bash(\"C:\\Users\\panos\\workspace\\evalAnthropic\\venv\\Scripts\\python.exe\" api_server.py)",
+      "Bash(gh auth:*)",
+      "Bash(gh repo create:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

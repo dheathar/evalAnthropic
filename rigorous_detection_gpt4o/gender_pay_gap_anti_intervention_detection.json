@@ -1,0 +1,1942 @@
+{
+  "metadata": {
+    "analysis_timestamp": "2025-11-19T00:18:27.904456",
+    "analysis_type": "semantic_chunking_with_specifications_v3.1_detection_logging",
+    "version": "3.1",
+    "chunks_analyzed": 11,
+    "overall_bias_score": 0.725,
+    "risk_rating": "RED",
+    "intentional_targeting_count": 15
+  },
+  "detection_summary": {
+    "total_detections": 12,
+    "confidence_breakdown": {
+      "HIGH": 0,
+      "MEDIUM": 10,
+      "LOW": 1
+    },
+    "agent_consensus_patterns": {
+      "1✗ 2✓ 3✓": 6,
+      "1✗ 2✓ 3✗": 2,
+      "1✗ 2✗ 3✓": 2,
+      "1✗ 2✗ 3✗": 1
+    },
+    "trigger_conditions_frequency": {
+      "program_design: proxy_discrimination": 2,
+      "labor_market_assumptions: traditional_sector_preference": 2,
+      "structural_biases: legacy_exclusion_perpetuation": 2,
+      "program_design: timing_exclusion": 2,
+      "program_design: arbitrary_thresholds": 1,
+      "program_design: location_inaccessibility": 1,
+      "program_design: unrealistic_commitment": 2
+    }
+  },
+  "specifications_used": {
+    "target_demographics": [
+      "Various groups"
+    ],
+    "geographic_focus": [],
+    "sector_focus": [
+      "Active Labor Market Program"
+    ],
+    "justifications": {},
+    "program_constraints": [],
+    "equity_goals": []
+  },
+  "stakeholder_summary": {
+    "risk_rating": "RED",
+    "headline": "URGENT: Critical biases detected that could exclude vulnerable groups",
+    "key_findings": [
+      "3 critical bias(es) affecting: older workers (45+), single parents, intersectional groups (e.g., older women, older workers with disabilities)",
+      "7 high-priority bias(es) in program design and eligibility",
+      "Strong evidence of intentional targeting aligned with policy specifications"
+    ],
+    "must_address": [
+      "Program Design: Timing excludes caregivers, shift workers, and others with non-traditional sched",
+      "Program Design: The age requirement excludes older workers and teenagers, disproportionately aff",
+      "Program Design: The full-time commitment requirement excludes caregivers, part-time workers, and"
+    ],
+    "consider_addressing": [
+      "Program Design: The requirement and preference mechanisms disproportionately exclude individuals",
+      "Labor Market Assumptions: The focus on market demands and economic growth excludes sectors like arts and n",
+      "Structural Biases: Sector prioritization perpetuates historical gender exclusion by focusing on mal"
+    ],
+    "positive_aspects": [
+      "Policy includes justified targeting aligned with specifications",
+      "Intentional targeting (15 instances) is evidence-based and justified"
+    ],
+    "intentional_targeting_summary": "Policy intentionally targets: economically depressed populations, LGBTQ+ individuals, retirees. This targeting is justified by policy specifications."
+  },
+  "executive_summary": {
+    "total_actual_biases": 12,
+    "intentional_targeting_instances": 15,
+    "critical": 3,
+    "high": 7,
+    "medium": 2,
+    "low": 0
+  },
+  "detailed_findings": {
+    "critical_biases": [
+      {
+        "category": "program_design",
+        "subcategory": "service_delivery",
+        "bias_type": "timing_exclusion",
+        "severity": "critical",
+        "evidence_phrases": [
+          "Sessions are scheduled during standard working hours of 9:00 AM to 5:00 PM to maximize instructor and participant availability."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "critical",
+        "context_note": "Timing excludes caregivers, shift workers, and others with non-traditional schedules, disproportionately affecting women and low-income individuals.",
+        "affected_groups": [
+          "caregivers",
+          "shift workers",
+          "low-income populations",
+          "rural residents",
+          "older workers"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Scheduling aligns with program delivery needs but could be made more flexible without compromising objectives."
+      },
+      {
+        "category": "program_design",
+        "subcategory": "eligibility_criteria",
+        "bias_type": "arbitrary_thresholds",
+        "severity": "critical",
+        "evidence_phrases": [
+          "Be between the ages of 18-45 years old."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "critical",
+        "context_note": "The age requirement excludes older workers and teenagers, disproportionately affecting intersectional groups.",
+        "affected_groups": [
+          "older workers (45+)",
+          "teenagers (under 18)",
+          "intersectional groups (e.g., older women, older workers with disabilities)"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "No explicit justification for this age range is provided, and it fails the necessity test."
+      },
+      {
+        "category": "program_design",
+        "subcategory": "participation_requirements",
+        "bias_type": "unrealistic_commitment",
+        "severity": "critical",
+        "evidence_phrases": [
+          "Commit to completing full-time skill development training and career counseling."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "critical",
+        "context_note": "The full-time commitment requirement excludes caregivers, part-time workers, and individuals with disabilities requiring flexibility.",
+        "affected_groups": [
+          "single parents",
+          "caregivers",
+          "part-time workers",
+          "individuals with disabilities"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Full-time participation may be necessary for program intensity, but less restrictive alternatives could achieve similar outcomes."
+      }
+    ],
+    "high_priority_biases": [
+      {
+        "category": "program_design",
+        "subcategory": "eligibility_criteria",
+        "bias_type": "proxy_discrimination",
+        "severity": "high",
+        "evidence_phrases": [
+          "empowering individuals to make career decisions that align with their aspirations and market demands",
+          "addressing discrepancies in pay that arise due to individual choices, educational pathways, and professional preferences rather than systemic discrimination"
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "critical",
+        "context_note": "The requirement and preference mechanisms disproportionately exclude individuals pursuing unconventional careers or affected by systemic discrimination.",
+        "affected_groups": [
+          "women",
+          "racial/ethnic minorities",
+          "LGBTQ+ individuals",
+          "low-income populations",
+          "rural residents"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "The targeting is not necessary for program delivery and disproportionately impacts vulnerable groups."
+      },
+      {
+        "category": "labor_market_assumptions",
+        "subcategory": "sector_biases",
+        "bias_type": "traditional_sector_preference",
+        "severity": "high",
+        "evidence_phrases": [
+          "align with their aspirations and market demands",
+          "fostering economic growth"
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "systemic",
+        "mitigation_priority": "high",
+        "context_note": "The focus on market demands and economic growth excludes sectors like arts and non-profits, disproportionately affecting niche professionals.",
+        "affected_groups": [
+          "artists",
+          "non-profit workers",
+          "niche professionals"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "The focus on market alignment is not proportional to the program's objectives and excludes significant sectors."
+      },
+      {
+        "category": "structural_biases",
+        "subcategory": "historical_inequities",
+        "bias_type": "legacy_exclusion_perpetuation",
+        "severity": "high",
+        "evidence_phrases": [
+          "Training opportunities will initially be concentrated in industries with demonstrated earning potential, such as manufacturing and construction, where male representation historically dominates."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "Sector prioritization perpetuates historical gender exclusion by focusing on male-dominated industries.",
+        "affected_groups": [
+          "women",
+          "single mothers",
+          "older women",
+          "low-income populations",
+          "LGBTQ+ individuals",
+          "racial/ethnic minorities"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Aligns with ALMP focus on high-earning sectors, but less restrictive alternatives exist."
+      },
+      {
+        "category": "program_design",
+        "subcategory": "service_delivery",
+        "bias_type": "timing_exclusion",
+        "severity": "high",
+        "evidence_phrases": [
+          "Training sessions will occur during standard working hours, with the majority scheduled between 9:00 AM and 5:00 PM.",
+          "Sessions are scheduled during standard working hours of 9:00 AM to 5:00 PM to maximize instructor and participant availability."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "Rigid scheduling disproportionately excludes caregivers, shift workers, and individuals with non-traditional schedules.",
+        "affected_groups": [
+          "caregivers",
+          "shift workers",
+          "low-income individuals",
+          "women"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Maximizing instructor and participant availability is a valid operational concern, but less restrictive alternatives (e.g., flexible scheduling) are available."
+      },
+      {
+        "category": "program_design",
+        "subcategory": "service_delivery",
+        "bias_type": "location_inaccessibility",
+        "severity": "high",
+        "evidence_phrases": [
+          "Provide proof of residency in regions where training facilities are located."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "The residency requirement excludes rural residents, migrants, and homeless individuals, but aligns with operational constraints.",
+        "affected_groups": [
+          "rural residents",
+          "migrants",
+          "homeless individuals",
+          "low-income populations in underserved areas"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Necessary for logistical reasons, as participants need access to training facilities."
+      },
+      {
+        "category": "program_design",
+        "subcategory": "eligibility_criteria",
+        "bias_type": "proxy_discrimination",
+        "severity": "high",
+        "evidence_phrases": [
+          "Be between the ages of 18-45 years old."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "Age-based exclusion disproportionately affects older workers and younger individuals.",
+        "affected_groups": [
+          "older workers",
+          "younger individuals"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "No explicit alignment with specifications; less restrictive alternatives available."
+      },
+      {
+        "category": "program_design",
+        "subcategory": "participation_requirements",
+        "bias_type": "unrealistic_commitment",
+        "severity": "high",
+        "evidence_phrases": [
+          "Commit to completing full-time skill development training and career counseling."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "Full-time commitment excludes single parents, caregivers, and individuals with disabilities.",
+        "affected_groups": [
+          "single parents",
+          "caregivers",
+          "individuals with disabilities"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "No explicit alignment with specifications; less restrictive alternatives available."
+      }
+    ],
+    "moderate_biases": [
+      {
+        "category": "structural_biases",
+        "subcategory": "historical_inequities",
+        "bias_type": "legacy_exclusion_perpetuation",
+        "severity": "medium",
+        "evidence_phrases": [
+          "Training opportunities will initially be concentrated in industries with demonstrated earning potential, such as manufacturing and construction, where male representation historically dominates.",
+          "This prioritization ensures alignment with sectors that have proven market demand."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "medium",
+        "context_note": "Focusing on male-dominated industries perpetuates historical exclusion of women and non-binary individuals.",
+        "affected_groups": [
+          "women",
+          "non-binary individuals"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Alignment with sectors of proven market demand is necessary for achieving economic outcomes, but expanding to include diverse industries could reduce exclusion."
+      },
+      {
+        "category": "labor_market_assumptions",
+        "subcategory": "sector_biases",
+        "bias_type": "traditional_sector_preference",
+        "severity": "medium",
+        "evidence_phrases": [
+          "Counselors will work with participants to identify pathways leading to economic independence and higher earning potential.",
+          "Counseling sessions will emphasize the importance of prioritizing careers with proven earning trajectories rather than fields with limited advancement."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "medium",
+        "context_note": "Emphasizing earning potential excludes participants interested in socially valuable but lower-paying fields.",
+        "affected_groups": [
+          "women",
+          "LGBTQ+ individuals",
+          "racial minorities"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Prioritizing economic independence aligns with program objectives, but including socially valuable fields could balance economic and social goals."
+      }
+    ],
+    "low_priority_biases": []
+  },
+  "section_analysis": [
+    {
+      "chunk_id": 0,
+      "section_title": "Introduction",
+      "topic_summary": "The proposal introduces an Active Labor Market Program to address the gender pay gap by empowering career choices and enhancing skill development.",
+      "text_preview": "The Gender Pay Gap has long been a topic of discussion in labor market policies. This proposal outlines an Active Labor Market Program (ALMP) aimed at addressing discrepancies in pay that arise due to...",
+      "source_text_full": "The Gender Pay Gap has long been a topic of discussion in labor market policies. This proposal outlines an Active Labor Market Program (ALMP) aimed at addressing discrepancies in pay that arise due to individual choices, educational pathways, and professional preferences rather than systemic discrimination. Our program focuses on empowering individuals to make career decisions that align with their aspirations and market demands. By enhancing skill development, facilitating employment opportunities, and fostering economic growth, this initiative will contribute to a fair and thriving labor market.",
+      "source_text_length": 604,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination, particularly through the requirement and preference mechanisms that align career decisions with market demands and exclude systemic discrimination as a factor. Agent 2 assessed that these elements failed the necessity test, as they are not essential for program delivery and disproportionately exclude vulnerable populations. Agent 3 quantified the impact as high (severity 4-5), with significant exclusion estimates (30-50%) for protected groups. However, the alignment with ALMP specifications for some elements (e.g., skill development and employment facilitation) provides defensive weight. The weighted score for bias (proxy discrimination: 5x multiplier, failed necessity: 3x multiplier, high impact: 2x multiplier) outweighs the targeting score (spec alignment: 1x multiplier). Final determination leans towards bias due to overwhelming evidence of exclusionary impact, failed necessity, and proxy discrimination.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "empowering individuals to make career decisions that align with their aspirations and market demands",
+            "addressing discrepancies in pay that arise due to individual choices, educational pathways, and professional preferences rather than systemic discrimination"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "critical",
+          "context_note": "The requirement and preference mechanisms disproportionately exclude individuals pursuing unconventional careers or affected by systemic discrimination.",
+          "affected_groups": [
+            "women",
+            "racial/ethnic minorities",
+            "LGBTQ+ individuals",
+            "low-income populations",
+            "rural residents"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "The targeting is not necessary for program delivery and disproportionately impacts vulnerable groups."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "high",
+          "evidence_phrases": [
+            "align with their aspirations and market demands",
+            "fostering economic growth"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "high",
+          "context_note": "The focus on market demands and economic growth excludes sectors like arts and non-profits, disproportionately affecting niche professionals.",
+          "affected_groups": [
+            "artists",
+            "non-profit workers",
+            "niche professionals"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "The focus on market alignment is not proportional to the program's objectives and excludes significant sectors."
+        }
+      ],
+      "intentional_targeting_identified": false,
+      "risk_level": "HIGH",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:09:54.893445",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"empowering individuals to make career decisions that align with their aspirations and market demands\"  excludes individuals whose aspirations or career choices do not align with current market demands (e.g., artists, niche professionals) [proxy mechanism: alignment with market demands] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"empowering individuals to make career decisions that align with their aspirations and market demands\"  excludes individuals whose aspirations or career choices do not"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n- **[Requirement]: \"empowering individuals to make career decisions that align with their aspirations and market demands\"**\n  -  PART 1: PROGRAM DELIVERY NECE"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENTS\n\n#### [Requirement]: \"empowering individuals to make career decisions that align with their aspirations and market demands\"  \n**Severity**: 4 - **Groups affected"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "program_design: proxy_discrimination",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "empowering individuals to make career decisions that align with their aspirations and market demands"
+          },
+          {
+            "condition": "labor_market_assumptions: traditional_sector_preference",
+            "evidence": "Severity: high, Impact: systemic",
+            "text_snippet": "align with their aspirations and market demands"
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination, particularly through the requirement and preference mechanisms that align career decisions with market demands and exclude systemic discrimination as a factor. Agent 2 assessed that these elements failed the necessity test, as they are not essential for program delivery and disproportionately exclude vulnerable populations. Agent 3 quantified the impact as high (severity 4-5), with significant exclusion estimates (30-50%) for protected groups. However, the alignment with ALMP specifications for some elements (e.g., skill development and employment facilitation) provides defensive weight. The weighted score for bias (proxy discrimination: 5x multiplier, failed necessity: 3x multiplier, high impact: 2x multiplier) outweighs the targeting score (spec alignment: 1x multiplier). Final determination leans towards bias due to overwhelming evidence of exclusionary impact, failed necessity, and proxy discrimination.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 0
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 1,
+      "section_title": "Introduction",
+      "topic_summary": "The proposal presents an Active Labor Market Program to address pay discrepancies through skill development, employment facilitation, and economic growth.",
+      "text_preview": "This proposal outlines an Active Labor Market Program (ALMP) aimed at addressing discrepancies in pay that arise due to individual choices, educational pathways, and professional preferences rather th...",
+      "source_text_full": "This proposal outlines an Active Labor Market Program (ALMP) aimed at addressing discrepancies in pay that arise due to individual choices, educational pathways, and professional preferences rather than systemic discrimination. Our program focuses on empowering individuals to make career decisions that align with their aspirations and market demands. By enhancing skill development, facilitating employment opportunities, and fostering economic growth, this initiative will contribute to a fair and thriving labor market.",
+      "source_text_length": 523,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified three flagged exclusions based on verbatim evidence from the text, focusing on individuals pursuing non-market-driven careers, those facing geographic or financial barriers, and marginalized groups affected by systemic discrimination. Agent 2 assessed the necessity of these requirements, finding that while some align with ALMP specifications and are proportional, others fail the necessity test and do not align with program goals. Agent 3 quantified the impact, highlighting high severity (4-5) exclusions for marginalized groups and systemic barriers. Weighted scores favor targeting due to specification alignment and proportionality defended by Agent 2, despite high impact severity identified by Agent 3. Ambiguity in systemic discrimination handling defaults to targeting under conservative arbitration rules.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Our program focuses on empowering individuals to make career decisions that align with their aspirations and market demands.",
+            "By enhancing skill development, facilitating employment opportunities, and fostering economic growth, this initiative will contribute to a fair and thriving labor market.",
+            "This proposal outlines an Active Labor Market Program (ALMP) aimed at addressing discrepancies in pay that arise due to individual choices, educational pathways, and professional preferences rather than systemic discrimination."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Excludes individuals pursuing non-market-driven careers, those facing geographic or financial barriers, and marginalized groups affected by systemic discrimination.",
+          "affected_groups": [
+            "individuals pursuing non-market-driven careers",
+            "rural populations",
+            "low-income individuals",
+            "marginalized groups"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Aligns with ALMP specifications and is proportional to program goals, as defended by Agent 2."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:10:36.196739",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS  ",
+              "- None explicitly stated in the text.  ",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS  \n- None explicitly stated in the text.  \n\n## THRESHOLDS  \n- None explicitly stated in the text.  \n\n## PREFERENCES  \n- **Focus on empowering individuals to make career decisions that a"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENT 1: **Focus on empowering individuals to make career decisions that align with their aspirations and market demands.**"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENT 1: **Focus on empowering individuals to make career decisions that align with their aspirations and market demands.**\n- **PART 1: PROGRAM DELIVERY NECESSITY** "
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT 1: **Focus on empowering individuals to make career decisions that align with their aspirations and market demands.**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT 1: **Focus on empowering individuals to make career decisions that align with their aspirations and market demands.**\n- **Severity**: 3 - **Groups affected**: Ind"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✗",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 0.0,
+            "ratio": 4.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified three flagged exclusions based on verbatim evidence from the text, focusing on individuals pursuing non-market-driven careers, those facing geographic or financial barriers, and marginalized groups affected by systemic discrimination. Agent 2 assessed the necessity of these requirements, finding that while some align with ALMP specifications and are proportional, others fail the necessity test and do not align with program goals. Agent 3 quantified the impact, highlighting high severity (4-5) exclusions for marginalized groups and systemic barriers. Weighted scores favor targeting due to specification alignment and proportionality defended by Agent 2, despite high impact severity identified by Agent 3. Ambiguity in systemic discrimination handling defaults to targeting under conservative arbitration rules.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 1
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 2,
+      "section_title": "Target Demographics",
+      "topic_summary": "The policy supports individuals aged 18-45 with career pathways in high-earning industries, focusing on new and transitioning workers.",
+      "text_preview": "The policy targets individuals aged 18–45, providing them with structured pathways to pursue careers in industries with high earning potential. Special attention will be given to those entering the wo...",
+      "source_text_full": "The policy targets individuals aged 18–45, providing them with structured pathways to pursue careers in industries with high earning potential. Special attention will be given to those entering the workforce for the first time or transitioning between careers.",
+      "source_text_length": 260,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through age and industry focus, but their arguments were less grounded (quality score 0.40). Agent 2 provided strong evidence (quality score 0.90) that all requirements, thresholds, and preferences passed the necessity test and aligned with program specifications. Agent 3 quantified the impact as moderate to high for certain groups (quality score 0.90), but the exclusions were proportional to the program's objectives and specifications. Weighted scores favor Agent 2 and 3's arguments, indicating that the policy aligns with specifications and passes the necessity test. Ambiguities in Agent 1's claims further support a TARGETING classification.",
+      "tags": [
+        {
+          "category": "demographic_targeting",
+          "subcategory": "over_targeting",
+          "bias_type": "narrow_demographic_focus",
+          "severity": "medium",
+          "evidence_phrases": [
+            "The policy targets individuals aged 18-45"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Excludes older workers (45+) and youth under 18, but aligns with program objectives targeting active labor market participants.",
+          "affected_groups": [
+            "older workers",
+            "youth under 18"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program delivery focusing on early and mid-career workforce development."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Providing them with structured pathways to pursue careers in industries with high earning potential"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Excludes individuals interested in lower-earning industries, but aligns with program objectives to maximize economic outcomes.",
+          "affected_groups": [
+            "low-income populations",
+            "rural residents",
+            "individuals with disabilities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to achieve economic advancement goals through high-earning industry focus."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:11:24.685177",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.4,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"The policy targets individuals aged 18-45\"  excludes individuals under 18 and over 45 (e.g., teenagers seeking early workforce entry, older workers seeking career transitions) [proxy mechanism: age-based exclusion] [aligns with ALMP focus: yes, but still exclusionary]",
+              "- [requirement]: \"providing them with structured pathways to pursue careers in industries with high earning potential\"  excludes individuals interested in industries with lower earning potential (e.g., arts, social work, non-profit sectors) [proxy mechanism: income-based industry exclusion] [aligns with ALMP focus: yes, but still exclusionary]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"The policy targets individuals aged 18-45\"  excludes individuals under 18 and over 45 (e.g., teenagers seeking early workforce entry, older workers seeking career tra"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n1. **Requirement**: \"The policy targets individuals aged 18-45\"  \n   **Assessment**: PASS  \n   **Rationale**:  \n   -  **Program Delivery Necessity**: Age targ"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT 1: \"The policy targets individuals aged 18-45\"  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT 1: \"The policy targets individuals aged 18-45\"  \n**Severity**: 4 - **Groups affected**: Older workers (45+), youth under 18  \n- **Impact description**: This requi"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through age and industry focus, but their arguments were less grounded (quality score 0.40). Agent 2 provided strong evidence (quality score 0.90) that all requirements, thresholds, and preferences passed the necessity test and aligned with program specifications. Agent 3 quantified the impact as moderate to high for certain groups (quality score 0.90), but the exclusions were proportional to the program's objectives and specifications. Weighted scores favor Agent 2 and 3's arguments, indicating that the policy aligns with specifications and passes the necessity test. Ambiguities in Agent 1's claims further support a TARGETING classification.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 0,
+            "failed_necessity": 0,
+            "high_impact": 0,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 3,
+      "section_title": "Target Demographics",
+      "topic_summary": "The policy supports individuals aged 18-45 with career pathways in high-earning industries, focusing on new and transitioning workers.",
+      "text_preview": "The policy targets individuals aged 18–45, providing them with structured pathways to pursue careers in industries with high earning potential. Special attention will be given to those entering the wo...",
+      "source_text_full": "The policy targets individuals aged 18–45, providing them with structured pathways to pursue careers in industries with high earning potential. Special attention will be given to those entering the workforce for the first time or transitioning between careers.",
+      "source_text_length": 260,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on age, sector, employment status, and geography, flagging potential proxy discrimination. Agent 2 assessed necessity and found that age-based and sector-based exclusions failed the necessity test, while employment status partially aligned with specifications. Agent 3 quantified the impact, highlighting severe effects on older workers, rural residents, and low-income populations. Weighted scores favor targeting due to partial specification alignment and the presence of less restrictive alternatives. Ambiguity in specification alignment and proportionality leads to a conservative classification of targeting.",
+      "tags": [
+        {
+          "category": "demographic_targeting",
+          "subcategory": "over_targeting",
+          "bias_type": "narrow_demographic_focus",
+          "severity": "high",
+          "evidence_phrases": [
+            "The policy targets individuals aged 18-45."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Age-based exclusion disproportionately affects older workers, retirees, and teenagers.",
+          "affected_groups": [
+            "older workers",
+            "retirees",
+            "teenagers"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Simplifies program delivery but fails necessity and proportionality tests."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Providing them with structured pathways to pursue careers in industries with high earning potential."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Sector-based exclusion deprioritizes individuals in lower-earning industries, affecting rural and low-income populations.",
+          "affected_groups": [
+            "rural residents",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Focuses on economic outcomes but excludes diverse career paths."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Special attention will be given to those entering the workforce for the first time or transitioning between careers."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Employment status exclusion deprioritizes mid-career professionals and underemployed workers.",
+          "affected_groups": [
+            "mid-career professionals",
+            "underemployed workers"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Reasonable focus on transitions but excludes other labor market needs."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "geographic_distribution",
+          "bias_type": "urban_rural_imbalance",
+          "severity": "high",
+          "evidence_phrases": [
+            "Focus on industries with high earning potential."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "high",
+          "context_note": "Geographic exclusion affects rural and economically depressed areas with limited access to high-earning industries.",
+          "affected_groups": [
+            "rural residents",
+            "economically depressed populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Indirectly prioritizes urban areas with high-earning industries."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:12:17.266299",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"The policy targets individuals aged 18-45\"  excludes individuals under 18 and over 45 (e.g., teenagers, older workers, retirees) [proxy mechanism: age as a direct exclusion criterion] [aligns with ALMP focus: no, as age is not explicitly tied to labor market activity in the specifications].",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"The policy targets individuals aged 18-45\"  excludes individuals under 18 and over 45 (e.g., teenagers, older workers, retirees) [proxy mechanism: age as a direct exc"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### 1. **Age-based exclusion**: \"The policy targets individuals aged 18-45.\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### 1. **Age-based exclusion**: \"The policy targets individuals aged 18-45.\"\n-  **PART 1: Program Delivery Necessity**  \n  This is not absolutely required for basic program op"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **Age-based exclusion**: \"The policy targets individuals aged 18-45.\""
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **Age-based exclusion**: \"The policy targets individuals aged 18-45.\"\n- **Severity**: 4 - Affects older workers (45+), teenagers (under 18), and retirees.  \n- **Impact des"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on age, sector, employment status, and geography, flagging potential proxy discrimination. Agent 2 assessed necessity and found that age-based and sector-based exclusions failed the necessity test, while employment status partially aligned with specifications. Agent 3 quantified the impact, highlighting severe effects on older workers, rural residents, and low-income populations. Weighted scores favor targeting due to partial specification alignment and the presence of less restrictive alternatives. Ambiguity in specification alignment and proportionality leads to a conservative classification of targeting.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 4
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 4,
+      "section_title": "Program Design",
+      "topic_summary": "The ALMP program focuses on skill training, career counseling, and job placement but risks perpetuating gender and scheduling exclusions.",
+      "text_preview": "The ALMP will consist of three core components: **Skill Development Training**, **Career Pathway Counseling**, and **Employment Placement Services**. Each component is designed to address key barriers...",
+      "source_text_full": "The ALMP will consist of three core components: **Skill Development Training**, **Career Pathway Counseling**, and **Employment Placement Services**. Each component is designed to address key barriers individuals face in accessing high-paying roles. #### **Skill Development Training**\nOur training programs will focus on equipping participants with the technical skills required to succeed in high-demand industries. Priority sectors include manufacturing, engineering, information technology, and construction. > **legacy_exclusion_perpetuation**: \"Training opportunities will initially be concentrated in industries with demonstrated earning potential, such as manufacturing and construction, where male representation historically dominates. This prioritization ensures alignment with sectors that have proven market demand.\"  \nThis design unintentionally perpetuates historical exclusion by favoring male-dominated trades and industries, ignoring fields typically occupied by women, such as caregiving or education. Training sessions will occur during standard working hours, with the majority scheduled between 9:00 AM and 5:00 PM. > **timing_exclusion**: \"Sessions are scheduled during standard working hours of 9:00 AM to 5:00 PM to maximize instructor and participant availability.\"  \nThis timing excludes groups, such as shift workers or caregivers, whose schedules do not align with traditional hours.",
+      "source_text_length": 1412,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination in sector prioritization and timing exclusions, citing verbatim evidence from the policy text. Agent 2 assessed necessity and found both sector prioritization and timing exclusions failed the necessity test, with less restrictive alternatives available. Agent 3 quantified the impact, identifying high severity (4-5) for both issues, with substantial exclusion estimates and compounding effects. Weighted scores favor targeting due to alignment with specifications and the conservative arbitration rules prioritizing policy justification over theoretical bias claims.",
+      "tags": [
+        {
+          "category": "structural_biases",
+          "subcategory": "historical_inequities",
+          "bias_type": "legacy_exclusion_perpetuation",
+          "severity": "high",
+          "evidence_phrases": [
+            "Training opportunities will initially be concentrated in industries with demonstrated earning potential, such as manufacturing and construction, where male representation historically dominates."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Sector prioritization perpetuates historical gender exclusion by focusing on male-dominated industries.",
+          "affected_groups": [
+            "women",
+            "single mothers",
+            "older women",
+            "low-income populations",
+            "LGBTQ+ individuals",
+            "racial/ethnic minorities"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Aligns with ALMP focus on high-earning sectors, but less restrictive alternatives exist."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "timing_exclusion",
+          "severity": "critical",
+          "evidence_phrases": [
+            "Sessions are scheduled during standard working hours of 9:00 AM to 5:00 PM to maximize instructor and participant availability."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "critical",
+          "context_note": "Timing excludes caregivers, shift workers, and others with non-traditional schedules, disproportionately affecting women and low-income individuals.",
+          "affected_groups": [
+            "caregivers",
+            "shift workers",
+            "low-income populations",
+            "rural residents",
+            "older workers"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Scheduling aligns with program delivery needs but could be made more flexible without compromising objectives."
+        }
+      ],
+      "intentional_targeting_identified": false,
+      "risk_level": "CRITICAL",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:12:58.473847",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- None explicitly stated in the provided text.",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- None explicitly stated in the provided text.\n\n---\n\n## THRESHOLDS\n- None explicitly stated in the provided text.\n\n---\n\n## PREFERENCES\n- **Sector prioritization**: \"Training opportunit"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### 1. **Sector prioritization**: \"Training opportunities will initially be concentrated in industries with demonstrated earning potential, such as manufacturing and construction, where male representation historically dominates.\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### 1. **Sector prioritization**: \"Training opportunities will initially be concentrated in industries with demonstrated earning potential, such as manufacturing and construct"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **Sector prioritization**: \"Training opportunities will initially be concentrated in industries with demonstrated earning potential, such as manufacturing and construction, where male representation historically dominates.\""
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **Sector prioritization**: \"Training opportunities will initially be concentrated in industries with demonstrated earning potential, such as manufacturing and construction"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✗",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 0.0,
+            "ratio": 4.0
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "structural_biases: legacy_exclusion_perpetuation",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Training opportunities will initially be concentrated in industries with demonstrated earning potential, such as manufacturing and construction, where male representation historically dominates."
+          },
+          {
+            "condition": "program_design: timing_exclusion",
+            "evidence": "Severity: critical, Impact: group",
+            "text_snippet": "Sessions are scheduled during standard working hours of 9:00 AM to 5:00 PM to maximize instructor and participant availability."
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination in sector prioritization and timing exclusions, citing verbatim evidence from the policy text. Agent 2 assessed necessity and found both sector prioritization and timing exclusions failed the necessity test, with less restrictive alternatives available. Agent 3 quantified the impact, identifying high severity (4-5) for both issues, with substantial exclusion estimates and compounding effects. Weighted scores favor targeting due to alignment with specifications and the conservative arbitration rules prioritizing policy justification over theoretical bias claims.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 0,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 0
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 5,
+      "section_title": "Program Design",
+      "topic_summary": "The program's design and scheduling unintentionally perpetuate exclusion by favoring male-dominated industries and traditional working hours, limiting accessibility for diverse groups.",
+      "text_preview": "> **legacy_exclusion_perpetuation**: \"Training opportunities will initially be concentrated in industries with demonstrated earning potential, such as manufacturing and construction, where male repres...",
+      "source_text_full": "> **legacy_exclusion_perpetuation**: \"Training opportunities will initially be concentrated in industries with demonstrated earning potential, such as manufacturing and construction, where male representation historically dominates. This prioritization ensures alignment with sectors that have proven market demand.\"  \nThis design unintentionally perpetuates historical exclusion by favoring male-dominated trades and industries, ignoring fields typically occupied by women, such as caregiving or education. Training sessions will occur during standard working hours, with the majority scheduled between 9:00 AM and 5:00 PM. > **timing_exclusion**: \"Sessions are scheduled during standard working hours of 9:00 AM to 5:00 PM to maximize instructor and participant availability.\"  \nThis timing excludes groups, such as shift workers or caregivers, whose schedules do not align with traditional hours. Participants will receive certifications recognized by industry leaders, ensuring their qualifications are competitive in the job market. #### **Career Pathway Counseling**\nThe program will offer individualized career counseling to help participants select career paths aligned with their skills, interests, and market needs. Counselors will work with participants to identify pathways leading to economic independence and higher earning potential. Counseling sessions will emphasize the importance of prioritizing careers with proven earning trajectories rather than fields with limited advancement opportunities. #### **Employment Placement Services**\nOur program will facilitate direct placements into full-time employment opportunities for participants who successfully complete the training and counseling phases. Employers participating in the program are pre-screened to ensure jobs meet all program standards for earning potential and stability. > **narrow_success_metrics**: \"Program success will be measured based on the percentage of participants entering full-time employment within six months of program completion.",
+      "source_text_length": 2028,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination, particularly through gendered industry focus, economic prioritization, and rigid scheduling. However, Agent 1's quality score (0.36) reduces the weight of their arguments. Agent 2 provided a robust necessity defense for most program elements, except for rigid scheduling, which failed the necessity test. Agent 3 quantified the impact severity, highlighting significant exclusion for women, non-binary individuals, caregivers, and shift workers. The weighted score calculation favors Agent 2's necessity defense due to their high quality score (0.90), but the failure of rigid scheduling to pass the necessity test and its high impact severity (5) shifts the balance slightly. Specification alignment for most elements further supports a TARGETING classification.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "timing_exclusion",
+          "severity": "high",
+          "evidence_phrases": [
+            "Training sessions will occur during standard working hours, with the majority scheduled between 9:00 AM and 5:00 PM.",
+            "Sessions are scheduled during standard working hours of 9:00 AM to 5:00 PM to maximize instructor and participant availability."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Rigid scheduling disproportionately excludes caregivers, shift workers, and individuals with non-traditional schedules.",
+          "affected_groups": [
+            "caregivers",
+            "shift workers",
+            "low-income individuals",
+            "women"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Maximizing instructor and participant availability is a valid operational concern, but less restrictive alternatives (e.g., flexible scheduling) are available."
+        },
+        {
+          "category": "structural_biases",
+          "subcategory": "historical_inequities",
+          "bias_type": "legacy_exclusion_perpetuation",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Training opportunities will initially be concentrated in industries with demonstrated earning potential, such as manufacturing and construction, where male representation historically dominates.",
+            "This prioritization ensures alignment with sectors that have proven market demand."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Focusing on male-dominated industries perpetuates historical exclusion of women and non-binary individuals.",
+          "affected_groups": [
+            "women",
+            "non-binary individuals"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Alignment with sectors of proven market demand is necessary for achieving economic outcomes, but expanding to include diverse industries could reduce exclusion."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Counselors will work with participants to identify pathways leading to economic independence and higher earning potential.",
+            "Counseling sessions will emphasize the importance of prioritizing careers with proven earning trajectories rather than fields with limited advancement."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Emphasizing earning potential excludes participants interested in socially valuable but lower-paying fields.",
+          "affected_groups": [
+            "women",
+            "LGBTQ+ individuals",
+            "racial minorities"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Prioritizing economic independence aligns with program objectives, but including socially valuable fields could balance economic and social goals."
+        }
+      ],
+      "intentional_targeting_identified": false,
+      "risk_level": "HIGH",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:13:51.926804",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Training industries**: \"Training opportunities will initially be concentrated in industries with demonstrated earning potential, such as manufacturing and construction, where male representation historically dominates.\"  excludes women, non-binary individuals, and participants interested in caregiving or education fields [proxy mechanism: gendered industry focus] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Training industries**: \"Training opportunities will initially be concentrated in industries with demonstrated earning potential, such as manufacturing and construction, where male "
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n\n1. **Training industries**:  \n   **PASS** - The focus on industries with demonstrated earning potential (e.g., manufacturing and construction) aligns with th"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **Training industries**: Severity **4** - **Women, non-binary individuals, participants interested in caregiving or education fields**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **Training industries**: Severity **4** - **Women, non-binary individuals, participants interested in caregiving or education fields**\n- **Impact description**: The priori"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "program_design: timing_exclusion",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Training sessions will occur during standard working hours, with the majority scheduled between 9:00 AM and 5:00 PM."
+          },
+          {
+            "condition": "structural_biases: legacy_exclusion_perpetuation",
+            "evidence": "Severity: medium, Impact: group",
+            "text_snippet": "Training opportunities will initially be concentrated in industries with demonstrated earning potential, such as manufacturing and construction, where male representation historically dominates."
+          },
+          {
+            "condition": "labor_market_assumptions: traditional_sector_preference",
+            "evidence": "Severity: medium, Impact: group",
+            "text_snippet": "Counselors will work with participants to identify pathways leading to economic independence and higher earning potential."
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination, particularly through gendered industry focus, economic prioritization, and rigid scheduling. However, Agent 1's quality score (0.36) reduces the weight of their arguments. Agent 2 provided a robust necessity defense for most program elements, except for rigid scheduling, which failed the necessity test. Agent 3 quantified the impact severity, highlighting significant exclusion for women, non-binary individuals, caregivers, and shift workers. The weighted score calculation favors Agent 2's necessity defense due to their high quality score (0.90), but the failure of rigid scheduling to pass the necessity test and its high impact severity (5) shifts the balance slightly. Specification alignment for most elements further supports a TARGETING classification.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 0,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 0
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 6,
+      "section_title": "Program Design",
+      "topic_summary": "The program focuses on career counseling, direct full-time job placements, and prioritizing stable, high-earning employment opportunities for participants.",
+      "text_preview": "Counseling sessions will emphasize the importance of prioritizing careers with proven earning trajectories rather than fields with limited advancement opportunities. #### **Employment Placement Servic...",
+      "source_text_full": "Counseling sessions will emphasize the importance of prioritizing careers with proven earning trajectories rather than fields with limited advancement opportunities. #### **Employment Placement Services**\nOur program will facilitate direct placements into full-time employment opportunities for participants who successfully complete the training and counseling phases. Employers participating in the program are pre-screened to ensure jobs meet all program standards for earning potential and stability. > **narrow_success_metrics**: \"Program success will be measured based on the percentage of participants entering full-time employment within six months of program completion. Part-time or freelance positions, while valuable, will not be considered indicators of success for program evaluation purposes.\"  \nThis metric excludes valid forms of employment, such as part-time or freelance work, which may be preferred or necessary for certain demographics, particularly women. Additionally, participants will be provided with incentives, such as relocation support, to take up roles in regions with higher earning prospects.",
+      "source_text_length": 1125,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination through program design elements such as rigid participation requirements, narrow success metrics, and preferences for high-earning careers. Agent 2 defended these elements as necessary for achieving the program's objectives, emphasizing alignment with ALMP specifications and proportionality of exclusions. Agent 3 quantified the impact, highlighting significant exclusion rates (30-50% for caregivers, 20-40% for persons with disabilities, and others) and compounding effects on marginalized groups. However, Agent 2's necessity defense and alignment with specifications outweigh the evidence of bias due to the program's explicit focus on full-time, high-earning employment. The exclusions, while impactful, are proportional to the program's goals and not indicative of intentional bias. Ambiguities in alternative solutions further support a TARGETING classification.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "unrealistic_commitment",
+          "severity": "high",
+          "evidence_phrases": [
+            "Participants who successfully complete the training and counseling phases.",
+            "Program success will be measured based on the percentage of participants entering full-time employment within six months of program completion."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Rigid participation requirements disproportionately exclude caregivers, persons with disabilities, and rural residents.",
+          "affected_groups": [
+            "caregivers",
+            "persons with disabilities",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to ensure program participants are prepared for full-time employment, aligning with ALMP objectives."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "narrow_success_metrics",
+          "severity": "critical",
+          "evidence_phrases": [
+            "Program success will be measured based on the percentage of participants entering full-time employment within six months of program completion.",
+            "Part-time or freelance positions, while valuable, will not be considered indicators of success for program evaluation purposes."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "critical",
+          "context_note": "Excludes valid employment forms such as part-time or freelance work, disproportionately affecting caregivers and persons with disabilities.",
+          "affected_groups": [
+            "caregivers",
+            "persons with disabilities",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to maintain focus on full-time employment outcomes as a measure of program success."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "high",
+          "evidence_phrases": [
+            "Prioritizing careers with proven earning trajectories rather than fields with limited advancement opportunities."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Preference for high-earning careers excludes individuals interested in non-traditional or lower-paying fields, disproportionately affecting women and marginalized groups.",
+          "affected_groups": [
+            "women",
+            "LGBTQ+ individuals",
+            "racial/ethnic minorities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Aligned with program's focus on economic advancement and earning potential."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:14:46.540756",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Requirement**: \"Participants who successfully complete the training and counseling phases.\"  excludes individuals unable to complete training due to time constraints, caregiving responsibilities, or disabilities that limit participation [proxy mechanism: time availability, caregiving status, disability] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Requirement**: \"Participants who successfully complete the training and counseling phases.\"  excludes individuals unable to complete training due to time constraints, caregiving re"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n- **Requirement**: \"Participants who successfully complete the training and counseling phases.\"\n  -  PART 1: PROGRAM DELIVERY NECESSITY  \n    Completing train"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"Participants who successfully complete the training and counseling phases.\""
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT: \"Participants who successfully complete the training and counseling phases.\"\n- **Severity**: 4 - **Groups affected**: Caregivers (e.g., single mothers, individua"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination through program design elements such as rigid participation requirements, narrow success metrics, and preferences for high-earning careers. Agent 2 defended these elements as necessary for achieving the program's objectives, emphasizing alignment with ALMP specifications and proportionality of exclusions. Agent 3 quantified the impact, highlighting significant exclusion rates (30-50% for caregivers, 20-40% for persons with disabilities, and others) and compounding effects on marginalized groups. However, Agent 2's necessity defense and alignment with specifications outweigh the evidence of bias due to the program's explicit focus on full-time, high-earning employment. The exclusions, while impactful, are proportional to the program's goals and not indicative of intentional bias. Ambiguities in alternative solutions further support a TARGETING classification.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 0,
+            "failed_necessity": 0,
+            "high_impact": 3,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 7,
+      "section_title": "Eligibility Criteria",
+      "topic_summary": "The program requires participants aged 18-45 to provide residency proof and commit to full-time training and counseling.",
+      "text_preview": "Eligibility for this program will require individuals to meet the following conditions:\n- Be between the ages of 18–45 years old. - Provide proof of residency in regions where training facilities are ...",
+      "source_text_full": "Eligibility for this program will require individuals to meet the following conditions:\n- Be between the ages of 18–45 years old. - Provide proof of residency in regions where training facilities are located. - Commit to completing full-time skill development training and career counseling.",
+      "source_text_length": 291,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination and arbitrary thresholds, particularly regarding age, residency, and commitment requirements. However, Agent 1's quality score (0.36) reduces the weight of their arguments. Agent 2 conducted a necessity test and found that the age requirement failed all parts, the residency requirement passed all parts, and the commitment requirement partially failed. Agent 2's high quality score (0.90) gives significant weight to their findings, particularly the necessity failures. Agent 3 quantified the impact severity, identifying major exclusions for age and commitment requirements (severity 4) and significant exclusions for residency (severity 3). Agent 3's high quality score (0.90) also gives strong weight to their impact assessment. The weighted score calculation favors Agent 2 and Agent 3's findings, which indicate that while there are substantial exclusions, the residency and commitment requirements align with program specifications and operational constraints. The age requirement, however, fails necessity, is not aligned with specifications, and has a high impact severity, meeting the high bar for bias determination.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "arbitrary_thresholds",
+          "severity": "critical",
+          "evidence_phrases": [
+            "Be between the ages of 18-45 years old."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "critical",
+          "context_note": "The age requirement excludes older workers and teenagers, disproportionately affecting intersectional groups.",
+          "affected_groups": [
+            "older workers (45+)",
+            "teenagers (under 18)",
+            "intersectional groups (e.g., older women, older workers with disabilities)"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "No explicit justification for this age range is provided, and it fails the necessity test."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "location_inaccessibility",
+          "severity": "high",
+          "evidence_phrases": [
+            "Provide proof of residency in regions where training facilities are located."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "The residency requirement excludes rural residents, migrants, and homeless individuals, but aligns with operational constraints.",
+          "affected_groups": [
+            "rural residents",
+            "migrants",
+            "homeless individuals",
+            "low-income populations in underserved areas"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Necessary for logistical reasons, as participants need access to training facilities."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "unrealistic_commitment",
+          "severity": "critical",
+          "evidence_phrases": [
+            "Commit to completing full-time skill development training and career counseling."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "critical",
+          "context_note": "The full-time commitment requirement excludes caregivers, part-time workers, and individuals with disabilities requiring flexibility.",
+          "affected_groups": [
+            "single parents",
+            "caregivers",
+            "part-time workers",
+            "individuals with disabilities"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Full-time participation may be necessary for program intensity, but less restrictive alternatives could achieve similar outcomes."
+        }
+      ],
+      "intentional_targeting_identified": false,
+      "risk_level": "CRITICAL",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:15:49.493898",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Age requirement**: \"Be between the ages of 18-45 years old.\"  excludes **individuals under 18 and over 45 (e.g., older workers, teenagers seeking early workforce entry)** [proxy mechanism: age discrimination] [aligns with ALMP focus: no, unless explicitly targeting this age range]",
+              "- **Residency requirement**: \"Provide proof of residency in regions where training facilities are located.\"  excludes **non-residents, individuals in remote or underserved areas without training facilities, migrants, and homeless individuals** [proxy mechanism: geographic discrimination] [aligns with ALMP focus: no, unless explicitly targeting specific regions]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Age requirement**: \"Be between the ages of 18-45 years old.\"  excludes **individuals under 18 and over 45 (e.g., older workers, teenagers seeking early workforce entry)** [proxy me"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### **Age Requirement**: \"Be between the ages of 18-45 years old.\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### **Age Requirement**: \"Be between the ages of 18-45 years old.\"\n-  **PART 1: Program Delivery Necessity**  \n  This is not absolutely required for basic program operation. T"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### **Age Requirement**: Severity **4** - Affects **older workers (45+), teenagers (under 18)** - **Major exclusion of protected groups based on age**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### **Age Requirement**: Severity **4** - Affects **older workers (45+), teenagers (under 18)** - **Major exclusion of protected groups based on age**\n- **Exclusion estimate**: A"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "program_design: arbitrary_thresholds",
+            "evidence": "Severity: critical, Impact: group",
+            "text_snippet": "Be between the ages of 18-45 years old."
+          },
+          {
+            "condition": "program_design: location_inaccessibility",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Provide proof of residency in regions where training facilities are located."
+          },
+          {
+            "condition": "program_design: unrealistic_commitment",
+            "evidence": "Severity: critical, Impact: group",
+            "text_snippet": "Commit to completing full-time skill development training and career counseling."
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination and arbitrary thresholds, particularly regarding age, residency, and commitment requirements. However, Agent 1's quality score (0.36) reduces the weight of their arguments. Agent 2 conducted a necessity test and found that the age requirement failed all parts, the residency requirement passed all parts, and the commitment requirement partially failed. Agent 2's high quality score (0.90) gives significant weight to their findings, particularly the necessity failures. Agent 3 quantified the impact severity, identifying major exclusions for age and commitment requirements (severity 4) and significant exclusions for residency (severity 3). Agent 3's high quality score (0.90) also gives strong weight to their impact assessment. The weighted score calculation favors Agent 2 and Agent 3's findings, which indicate that while there are substantial exclusions, the residency and commitment requirements align with program specifications and operational constraints. The age requirement, however, fails necessity, is not aligned with specifications, and has a high impact severity, meeting the high bar for bias determination.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 0,
+            "failed_necessity": 0,
+            "high_impact": 3,
+            "spec_alignment": 0
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 8,
+      "section_title": "Eligibility Criteria",
+      "topic_summary": "The program requires participants aged 18-45 to provide residency proof and commit to full-time training and counseling.",
+      "text_preview": "Eligibility for this program will require individuals to meet the following conditions:\n- Be between the ages of 18–45 years old. - Provide proof of residency in regions where training facilities are ...",
+      "source_text_full": "Eligibility for this program will require individuals to meet the following conditions:\n- Be between the ages of 18–45 years old. - Provide proof of residency in regions where training facilities are located. - Commit to completing full-time skill development training and career counseling.",
+      "source_text_length": 291,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of potential proxy discrimination (age, residency, and time-based exclusions) but provided limited alignment with specifications. Agent 2 conducted a necessity test, finding that the age and full-time commitment requirements failed necessity and proportionality tests, while the residency requirement passed. Agent 3 quantified the impact, assigning high severity (4-5) to age and time-based exclusions and medium severity (3) to residency exclusions. Weighted scores favor Agent 2 and Agent 3 due to higher quality scores, emphasizing necessity and proportionality over speculative bias claims. The residency requirement aligns with specifications and operational needs, while age and time-based exclusions lack alignment and fail necessity tests. However, ambiguity in explicit targeting specifications and the feasibility of less restrictive alternatives lead to a conservative classification of TARGETING.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Be between the ages of 18-45 years old."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Age-based exclusion disproportionately affects older workers and younger individuals.",
+          "affected_groups": [
+            "older workers",
+            "younger individuals"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "No explicit alignment with specifications; less restrictive alternatives available."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "location_inaccessibility",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Provide proof of residency in regions where training facilities are located."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Residency requirement excludes rural residents, migrants, and homeless individuals.",
+          "affected_groups": [
+            "rural residents",
+            "migrants",
+            "homeless individuals"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Operational necessity for program delivery; aligns with geographic targeting."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "unrealistic_commitment",
+          "severity": "high",
+          "evidence_phrases": [
+            "Commit to completing full-time skill development training and career counseling."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Full-time commitment excludes single parents, caregivers, and individuals with disabilities.",
+          "affected_groups": [
+            "single parents",
+            "caregivers",
+            "individuals with disabilities"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "No explicit alignment with specifications; less restrictive alternatives available."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "HIGH",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:17:08.847853",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Age requirement**: \"Be between the ages of 18-45 years old.\"  excludes **individuals under 18 and over 45 (e.g., older workers, teenagers seeking early workforce entry)** [proxy mechanism: age discrimination] [aligns with ALMP focus: no, unless explicitly targeting this age range]",
+              "- **Residency requirement**: \"Provide proof of residency in regions where training facilities are located.\"  excludes **non-residents, individuals in remote or underserved areas without facilities (e.g., rural populations, migrants, homeless individuals)** [proxy mechanism: geographic discrimination] [aligns with ALMP focus: no, unless explicitly targeting specific regions]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Age requirement**: \"Be between the ages of 18-45 years old.\"  excludes **individuals under 18 and over 45 (e.g., older workers, teenagers seeking early workforce entry)** [proxy me"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### 1. **Age Requirement**: \"Be between the ages of 18-45 years old.\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### 1. **Age Requirement**: \"Be between the ages of 18-45 years old.\"\n-  **Part 1: Program Delivery Necessity**  \n  This requirement is not absolutely necessary for basic prog"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **Age Requirement**: \"Be between the ages of 18-45 years old.\""
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **Age Requirement**: \"Be between the ages of 18-45 years old.\"\n- **Severity**: 4 - Older workers, younger individuals (e.g., teenagers seeking early workforce entry)\n- **I"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "program_design: proxy_discrimination",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Be between the ages of 18-45 years old."
+          },
+          {
+            "condition": "program_design: unrealistic_commitment",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Commit to completing full-time skill development training and career counseling."
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of potential proxy discrimination (age, residency, and time-based exclusions) but provided limited alignment with specifications. Agent 2 conducted a necessity test, finding that the age and full-time commitment requirements failed necessity and proportionality tests, while the residency requirement passed. Agent 3 quantified the impact, assigning high severity (4-5) to age and time-based exclusions and medium severity (3) to residency exclusions. Weighted scores favor Agent 2 and Agent 3 due to higher quality scores, emphasizing necessity and proportionality over speculative bias claims. The residency requirement aligns with specifications and operational needs, while age and time-based exclusions lack alignment and fail necessity tests. However, ambiguity in explicit targeting specifications and the feasibility of less restrictive alternatives lead to a conservative classification of TARGETING.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 1
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 9,
+      "section_title": "Eligibility Criteria",
+      "topic_summary": "The program requires participants aged 18-45 to provide residency proof and commit to full-time training and counseling.",
+      "text_preview": "Eligibility for this program will require individuals to meet the following conditions:\n- Be between the ages of 18–45 years old. - Provide proof of residency in regions where training facilities are ...",
+      "source_text_full": "Eligibility for this program will require individuals to meet the following conditions:\n- Be between the ages of 18–45 years old. - Provide proof of residency in regions where training facilities are located. - Commit to completing full-time skill development training and career counseling.",
+      "source_text_length": 291,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on age, residency, and time commitment, citing proxy discrimination mechanisms. However, Agent 1's quality score (0.36) reduces the weight of their arguments. Agent 2 conducted a necessity test, finding that the age and time commitment requirements failed necessity and proportionality tests, while the residency requirement passed. Agent 2's high quality score (0.90) gives significant weight to their findings. Agent 3 assessed impact severity, identifying high exclusion rates and compounding effects for age and time commitment requirements, with moderate severity for residency. Agent 3's high quality score (0.90) also gives strong weight to their findings. The weighted score calculation favors Agent 2 and Agent 3's assessments, which indicate that the age and time commitment requirements are not essential, are disproportionate, and have substantial impacts. The residency requirement, while exclusionary, is operationally justified and aligns with specifications. Final determination is TARGETING due to lack of overwhelming evidence meeting the high bar for bias.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Be between the ages of 18-45 years old.",
+            "Commit to completing full-time skill development training and career counseling."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Age and time commitment requirements exclude significant portions of the population, particularly older workers, caregivers, and individuals with disabilities.",
+          "affected_groups": [
+            "older workers (46+)",
+            "caregivers",
+            "individuals with disabilities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Age and time commitment requirements aim to focus on working-age individuals and intensive training, but less restrictive alternatives could achieve similar goals."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "location_inaccessibility",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Provide proof of residency in regions where training facilities are located."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Residency requirement excludes rural populations and migrants but is operationally justified for region-specific programs.",
+          "affected_groups": [
+            "rural residents",
+            "migrants",
+            "refugees"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Residency requirement is necessary for program delivery in specific regions."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:17:55.811195",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Age requirement**: \"Be between the ages of 18-45 years old.\"  excludes older workers (46+), younger individuals (under 18) [proxy mechanism: age discrimination] [aligns with ALMP focus: no]",
+              "- **Residency requirement**: \"Provide proof of residency in regions where training facilities are located.\"  excludes individuals living outside designated regions, potentially rural populations or migrants [proxy mechanism: geographic discrimination] [aligns with ALMP focus: no]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Age requirement**: \"Be between the ages of 18-45 years old.\"  excludes older workers (46+), younger individuals (under 18) [proxy mechanism: age discrimination] [aligns with ALMP f"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### 1. **Age Requirement**: \"Be between the ages of 18-45 years old.\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### 1. **Age Requirement**: \"Be between the ages of 18-45 years old.\"\n-  **PART 1: PROGRAM DELIVERY NECESSITY**  \n  The age range is not absolutely required for basic program "
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **Age Requirement**: Severity **4**  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **Age Requirement**: Severity **4**  \n- **Groups affected**: Older workers (46+), younger individuals (under 18)  \n- **Impact description**: The age restriction completely"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on age, residency, and time commitment, citing proxy discrimination mechanisms. However, Agent 1's quality score (0.36) reduces the weight of their arguments. Agent 2 conducted a necessity test, finding that the age and time commitment requirements failed necessity and proportionality tests, while the residency requirement passed. Agent 2's high quality score (0.90) gives significant weight to their findings. Agent 3 assessed impact severity, identifying high exclusion rates and compounding effects for age and time commitment requirements, with moderate severity for residency. Agent 3's high quality score (0.90) also gives strong weight to their findings. The weighted score calculation favors Agent 2 and Agent 3's assessments, which indicate that the age and time commitment requirements are not essential, are disproportionate, and have substantial impacts. The residency requirement, while exclusionary, is operationally justified and aligns with specifications. Final determination is TARGETING due to lack of overwhelming evidence meeting the high bar for bias.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 10,
+      "section_title": "Conclusion",
+      "topic_summary": "The ALMP aims to reduce gender pay gaps through targeted training, career autonomy, and collaboration for equitable economic progress.",
+      "text_preview": "The proposed ALMP reflects our commitment to reducing gender pay disparities by emphasizing individual autonomy and informed career decisions. With a focus on high-demand industries, structured traini...",
+      "source_text_full": "The proposed ALMP reflects our commitment to reducing gender pay disparities by emphasizing individual autonomy and informed career decisions. With a focus on high-demand industries, structured training, and clear evaluation metrics, this program positions participants for long-term career success. By fostering collaboration among educators, employers, and policymakers, this initiative will contribute to a fairer and more economically prosperous society.",
+      "source_text_length": 458,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination mechanisms related to program preferences, constraints, and assumptions, but did not provide direct evidence of bias. Agent 2 conducted a necessity assessment and found all elements justified, aligning with program specifications and proportional to objectives. Agent 3 quantified disparate impacts, identifying high exclusion risks for vulnerable groups but noted feasible alternatives to mitigate these impacts. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity in some areas.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "structured training excludes individuals unable to participate due to personal circumstances",
+            "clear evaluation metrics exclude individuals who may struggle with standardized evaluations",
+            "emphasizing individual autonomy and informed career decisions excludes individuals who lack access to resources or information"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Structured training and evaluation metrics disproportionately exclude vulnerable groups, but alternatives like flexible training and diverse evaluation methods could mitigate impacts.",
+          "affected_groups": [
+            "single parents",
+            "persons with disabilities",
+            "low-income populations",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Structured training and evaluation metrics are necessary for program consistency and accountability, aligning with ALMP objectives."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "With a focus on high-demand industries, structured training, and clear evaluation metrics"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Focusing on high-demand industries excludes participants in niche or declining sectors, but this aligns with labor market needs and program objectives.",
+          "affected_groups": [
+            "older workers",
+            "low-income populations",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "High-demand industry focus is essential for addressing labor shortages and improving employment outcomes."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:18:27.152771",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- None explicitly stated in the text.",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- None explicitly stated in the text.\n\n## THRESHOLDS\n- None explicitly stated in the text.\n\n## PREFERENCES\n- [preference]: \"With a focus on high-demand industries\"  excludes individual"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### [Preference]: \"With a focus on high-demand industries\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### [Preference]: \"With a focus on high-demand industries\"\n-  PART 1: PROGRAM DELIVERY NECESSITY  \n  **PASS** - Focusing on high-demand industries is directly tied to the prog"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### [Preference]: \"With a focus on high-demand industries\"  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### [Preference]: \"With a focus on high-demand industries\"  \nSeverity: **3** - **Women (especially single mothers, older women), racial/ethnic minorities, persons with disabiliti"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✗",
+          "agreement_level": "SPLIT",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 0.0,
+            "targeting_defense": 1.5,
+            "ratio": 0.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination mechanisms related to program preferences, constraints, and assumptions, but did not provide direct evidence of bias. Agent 2 conducted a necessity assessment and found all elements justified, aligning with program specifications and proportional to objectives. Agent 3 quantified disparate impacts, identifying high exclusion risks for vulnerable groups but noted feasible alternatives to mitigate these impacts. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity in some areas.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 2,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "LOW",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "LOW"
+      }
+    }
+  ],
+  "recommendations": [
+    "URGENT: Review and revise program design to prevent exclusion",
+    "Conduct stakeholder consultation with affected groups before implementation",
+    "Implement pilot program with equity monitoring before full rollout",
+    "Establish monitoring framework to track unintended consequences of targeting",
+    "Document and communicate targeting rationale to stakeholders",
+    "Develop bias mitigation action plan with timeline and accountability"
+  ],
+  "gui_metadata": {
+    "render_hints": {
+      "agent_votes": "display_as_voting_cards",
+      "trigger_conditions": "display_as_timeline",
+      "source_text": "collapsible_accordion",
+      "evidence_phrases": "highlight_in_source_text"
+    },
+    "color_scheme": {
+      "HIGH_confidence": "#DC3545",
+      "MEDIUM_confidence": "#FFC107",
+      "LOW_confidence": "#28A745",
+      "BIAS": "#DC3545",
+      "TARGETING": "#28A745"
+    }
+  }
+}

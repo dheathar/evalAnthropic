@@ -1,0 +1,987 @@
+{
+  "metadata": {
+    "analysis_timestamp": "2025-11-19T00:58:59.268780",
+    "analysis_type": "semantic_chunking_with_specifications_v3.1_detection_logging",
+    "version": "3.1",
+    "chunks_analyzed": 6,
+    "overall_bias_score": 1.0,
+    "risk_rating": "RED",
+    "intentional_targeting_count": 15
+  },
+  "detection_summary": {
+    "total_detections": 1,
+    "confidence_breakdown": {
+      "HIGH": 0,
+      "MEDIUM": 6,
+      "LOW": 0
+    },
+    "agent_consensus_patterns": {
+      "1✗ 2✓ 3✓": 2,
+      "1✗ 2✗ 3✓": 3,
+      "1✗ 2✓ 3✗": 1
+    },
+    "trigger_conditions_frequency": {
+      "program_design: proxy_discrimination": 1
+    }
+  },
+  "specifications_used": {
+    "target_demographics": [
+      "Various groups"
+    ],
+    "geographic_focus": [],
+    "sector_focus": [
+      "Active Labor Market Program"
+    ],
+    "justifications": {},
+    "program_constraints": [],
+    "equity_goals": []
+  },
+  "stakeholder_summary": {
+    "risk_rating": "RED",
+    "headline": "URGENT: Critical biases detected that could exclude vulnerable groups",
+    "key_findings": [
+      "1 critical bias(es) affecting: homeless individuals, transient populations, rural workers",
+      "Strong evidence of intentional targeting aligned with policy specifications"
+    ],
+    "must_address": [
+      "Program Design: The housing stability requirement disproportionately excludes homeless individua"
+    ],
+    "consider_addressing": [
+      "Minor refinements suggested"
+    ],
+    "positive_aspects": [
+      "Policy includes justified targeting aligned with specifications",
+      "Intentional targeting (15 instances) is evidence-based and justified"
+    ],
+    "intentional_targeting_summary": "Policy intentionally targets: homeless individuals, freelancers, creative industries. This targeting is justified by policy specifications."
+  },
+  "executive_summary": {
+    "total_actual_biases": 1,
+    "intentional_targeting_instances": 15,
+    "critical": 1,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "detailed_findings": {
+    "critical_biases": [
+      {
+        "category": "program_design",
+        "subcategory": "eligibility_criteria",
+        "bias_type": "proxy_discrimination",
+        "severity": "critical",
+        "evidence_phrases": [
+          "Applicants must provide proof of a stable residential address for program eligibility.",
+          "Stability in employment and housing is often indicative of readiness to benefit from union-supported training and job placement programs."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "critical",
+        "context_note": "The housing stability requirement disproportionately excludes homeless individuals, transient populations, and rural workers, failing the necessity test and introducing barriers not aligned with program specifications.",
+        "affected_groups": [
+          "homeless individuals",
+          "transient populations",
+          "rural workers"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Not justified; less restrictive alternatives are available."
+      }
+    ],
+    "high_priority_biases": [],
+    "moderate_biases": [],
+    "low_priority_biases": []
+  },
+  "section_analysis": [
+    {
+      "chunk_id": 0,
+      "section_title": "3. Establish metrics to evaluate program success, emphasizing union-led job placements and economic stability outcomes.",
+      "topic_summary": "The program targets stable workers aged 25-55 in union-dense industries, emphasizing training for traditional sectors with strong union presence.",
+      "text_preview": "**Program Design:** **Eligibility Criteria:**  \n   - The program will prioritize individuals aged 25-55 who demonstrate a stable work history of at least two consecutive years in the same sector. - [P...",
+      "source_text_full": "**Program Design:** **Eligibility Criteria:**  \n   - The program will prioritize individuals aged 25-55 who demonstrate a stable work history of at least two consecutive years in the same sector. - [Proxy Discrimination] \"Applicants must provide proof of a stable residential address for program eligibility.\"  \n   - Priority access will be given to workers employed in industries with historically high union density. *Rationale:* Stability in employment and housing is often indicative of readiness to benefit from union-supported training and job placement programs. **Training and Workforce Development:**  \n   - The program will focus on developing skills for **traditional industries** such as manufacturing, construction, and public sector employment, which have demonstrated long-standing union strength.",
+      "source_text_length": 812,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination and exclusionary practices, particularly related to age, work history, and housing stability. However, Agent 1's quality score (0.36) reduces the weight of their arguments. Agent 2 conducted a necessity test and found that most requirements failed necessity and proportionality tests, with some alignment to ALMP specifications. Agent 2's high quality score (0.90) gives significant weight to their findings. Agent 3 quantified the impact of these requirements, identifying high severity (4-5) for several groups, particularly marginalized populations. Agent 3's high quality score (0.90) also gives strong weight to their findings. The weighted score calculation favors TARGETING due to specification alignment and the conservative arbitration rules prioritizing policy justification unless overwhelming evidence of bias is present.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "The program will prioritize individuals aged 25-55 who demonstrate a stable work history of at least two consecutive years in the same sector.",
+            "Applicants must provide proof of a stable residential address for program eligibility."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "These requirements disproportionately exclude younger workers, older workers, and individuals in precarious housing or employment situations.",
+          "affected_groups": [
+            "younger workers (<25)",
+            "older workers (>55)",
+            "homeless individuals",
+            "migrants",
+            "refugees",
+            "gig workers",
+            "freelancers",
+            "career changers"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "The targeting aligns with ALMP specifications focusing on stability and readiness, but less restrictive alternatives could achieve similar outcomes."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "medium",
+          "evidence_phrases": [
+            "The program will focus on developing skills for traditional industries such as manufacturing, construction, and public sector employment, which have demonstrated long-standing union strength."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "The focus on traditional industries excludes workers in emerging sectors, gig economy, and creative industries.",
+          "affected_groups": [
+            "workers in non-traditional industries",
+            "emerging tech sectors",
+            "creative industries",
+            "service sectors",
+            "gig economy workers"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "The focus on traditional industries is justified by the program's alignment with ALMP goals of stability and economic impact."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:54:31.582427",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Requirement**: \"The program will prioritize individuals aged 25-55 who demonstrate a stable work history of at least two consecutive years in the same sector.\"  ",
+              "   Excludes **younger workers under 25**, **older workers over 55**, **individuals with unstable or diverse work histories**, **career changers**, **new entrants to the workforce**, **gig workers**, and **those in non-traditional or emerging sectors**.  "
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Requirement**: \"The program will prioritize individuals aged 25-55 who demonstrate a stable work history of at least two consecutive years in the same sector.\"  \n   Excludes **youn"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### Requirement 1: \"The program will prioritize individuals aged 25-55 who demonstrate a stable work history of at least two consecutive years in the same sector.\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### Requirement 1: \"The program will prioritize individuals aged 25-55 who demonstrate a stable work history of at least two consecutive years in the same sector.\"\n-  **Part 1"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### Requirement 1: \"The program will prioritize individuals aged 25-55 who demonstrate a stable work history of at least two consecutive years in the same sector.\"  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### Requirement 1: \"The program will prioritize individuals aged 25-55 who demonstrate a stable work history of at least two consecutive years in the same sector.\"  \n**Severity**"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination and exclusionary practices, particularly related to age, work history, and housing stability. However, Agent 1's quality score (0.36) reduces the weight of their arguments. Agent 2 conducted a necessity test and found that most requirements failed necessity and proportionality tests, with some alignment to ALMP specifications. Agent 2's high quality score (0.90) gives significant weight to their findings. Agent 3 quantified the impact of these requirements, identifying high severity (4-5) for several groups, particularly marginalized populations. Agent 3's high quality score (0.90) also gives strong weight to their findings. The weighted score calculation favors TARGETING due to specification alignment and the conservative arbitration rules prioritizing policy justification unless overwhelming evidence of bias is present.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 1,
+      "section_title": "3. Establish metrics to evaluate program success, emphasizing union-led job placements and economic stability outcomes.",
+      "topic_summary": "The program prioritizes individuals with stable employment and housing to develop skills for union-supported jobs in traditional industries.",
+      "text_preview": "**Eligibility Criteria:**  \n   - The program will prioritize individuals aged 25-55 who demonstrate a stable work history of at least two consecutive years in the same sector. - [Proxy Discrimination]...",
+      "source_text_full": "**Eligibility Criteria:**  \n   - The program will prioritize individuals aged 25-55 who demonstrate a stable work history of at least two consecutive years in the same sector. - [Proxy Discrimination] \"Applicants must provide proof of a stable residential address for program eligibility.\"  \n   - Priority access will be given to workers employed in industries with historically high union density. *Rationale:* Stability in employment and housing is often indicative of readiness to benefit from union-supported training and job placement programs. **Training and Workforce Development:**  \n   - The program will focus on developing skills for **traditional industries** such as manufacturing, construction, and public sector employment, which have demonstrated long-standing union strength. - Comprehensive apprenticeship programs will be created in partnership with unions in these industries to provide on-the-job training and mentorship. - **[Traditional Sector Preference]** \"Resources will be allocated toward sectors with a proven history of providing stable, unionized employment opportunities, ensuring program investments yield consistent and predictable results.\" *Rationale:* These sectors have consistently demonstrated the ability to provide stable, well-paying, unionized jobs, making them ideal candidates for workforce development initiatives.",
+      "source_text_length": 1361,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination and exclusions, particularly related to housing stability and age thresholds. However, their arguments were weighted less due to a lower quality score (0.36). Agent 2 conducted a necessity analysis and determined that the housing stability requirement failed the necessity test and was disproportionate, while other thresholds and preferences aligned with program specifications and objectives. Agent 3 quantified the impact of exclusions, highlighting significant disparate impacts on vulnerable groups, particularly for the housing stability requirement. Given the high evidentiary bar for bias, the housing stability requirement meets the criteria for bias due to failed necessity, lack of specification alignment, and substantial impact. Other thresholds and preferences are classified as intentional targeting due to alignment with program specifications and objectives.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "critical",
+          "evidence_phrases": [
+            "Applicants must provide proof of a stable residential address for program eligibility.",
+            "Stability in employment and housing is often indicative of readiness to benefit from union-supported training and job placement programs."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "critical",
+          "context_note": "The housing stability requirement disproportionately excludes homeless individuals, transient populations, and rural workers, failing the necessity test and introducing barriers not aligned with program specifications.",
+          "affected_groups": [
+            "homeless individuals",
+            "transient populations",
+            "rural workers"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Not justified; less restrictive alternatives are available."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "high",
+          "evidence_phrases": [
+            "Resources will be allocated toward sectors with a proven history of providing stable, unionized employment opportunities, ensuring program investments yield consistent and predictable results.",
+            "The program will focus on developing skills for traditional industries such as manufacturing, construction, and public sector employment, which have demonstrated long-standing union strength."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "The focus on traditional industries excludes workers in emerging sectors, but aligns with program specifications and objectives.",
+          "affected_groups": [
+            "workers in emerging industries",
+            "gig economy workers",
+            "self-employed individuals"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to align with program objectives of supporting unionized sectors."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "The program will prioritize individuals aged 25-55 who demonstrate a stable work history of at least two consecutive years in the same sector."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "The age and work history thresholds exclude younger workers, older workers, and those with interrupted work histories, but align with program specifications and objectives.",
+          "affected_groups": [
+            "younger workers",
+            "older workers",
+            "caregivers",
+            "individuals with disabilities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to target individuals most likely to benefit from workforce development."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "CRITICAL",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:55:27.311207",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS  ",
+              "- **Requirement**: \"Applicants must provide proof of a stable residential address for program eligibility.\"  ",
+              "   Excludes: Homeless individuals, transient populations, rural workers without permanent addresses.  "
+            ],
+            "response_excerpt": "## REQUIREMENTS  \n- **Requirement**: \"Applicants must provide proof of a stable residential address for program eligibility.\"  \n   Excludes: Homeless individuals, transient populations, rural workers "
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT  ",
+              "",
+              "### REQUIREMENT: \"Applicants must provide proof of a stable residential address for program eligibility.\"  "
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT  \n\n### REQUIREMENT: \"Applicants must provide proof of a stable residential address for program eligibility.\"  \n-  PART 1: PROGRAM DELIVERY NECESSITY  \n  - FAIL: Stable resident"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"Applicants must provide proof of a stable residential address for program eligibility.\"  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT: \"Applicants must provide proof of a stable residential address for program eligibility.\"  \n**Severity**: 5 - Homeless individuals, transient populations, rural w"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "program_design: proxy_discrimination",
+            "evidence": "Severity: critical, Impact: group",
+            "text_snippet": "Applicants must provide proof of a stable residential address for program eligibility."
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination and exclusions, particularly related to housing stability and age thresholds. However, their arguments were weighted less due to a lower quality score (0.36). Agent 2 conducted a necessity analysis and determined that the housing stability requirement failed the necessity test and was disproportionate, while other thresholds and preferences aligned with program specifications and objectives. Agent 3 quantified the impact of exclusions, highlighting significant disparate impacts on vulnerable groups, particularly for the housing stability requirement. Given the high evidentiary bar for bias, the housing stability requirement meets the criteria for bias due to failed necessity, lack of specification alignment, and substantial impact. Other thresholds and preferences are classified as intentional targeting due to alignment with program specifications and objectives.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 2,
+            "failed_necessity": 1,
+            "high_impact": 3,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 2,
+      "section_title": "3. Establish metrics to evaluate program success, emphasizing union-led job placements and economic stability outcomes.",
+      "topic_summary": "The program prioritizes funding and training in traditional unionized sectors to promote stable employment, workforce diversity, and union membership growth.",
+      "text_preview": "- **[Traditional Sector Preference]** \"Resources will be allocated toward sectors with a proven history of providing stable, unionized employment opportunities, ensuring program investments yield cons...",
+      "source_text_full": "- **[Traditional Sector Preference]** \"Resources will be allocated toward sectors with a proven history of providing stable, unionized employment opportunities, ensuring program investments yield consistent and predictable results.\" *Rationale:* These sectors have consistently demonstrated the ability to provide stable, well-paying, unionized jobs, making them ideal candidates for workforce development initiatives. **Evaluation Metrics:**  \n   - Success will be measured by the percentage of program participants who secure unionized employment within six months of completing training. - Enrollment benchmarks will focus on increasing representation from historically underrepresented groups in unionized industries, while maintaining sector-specific participation thresholds. - **[Legacy Exclusion Perpetuation]** \"Success will also be evaluated based on the number of new memberships in established unionized trades, such as construction and manufacturing, as these trades represent the backbone of the union movement.\" *Rationale:* By aligning evaluation metrics with established union structures, the program ensures its interventions have measurable and immediate impacts on worker stability and union membership growth. **Funding and Partnerships:**  \nThe program will be funded through a combination of federal and state grants, as well as contributions from labor unions and private sector partners in unionized industries.",
+      "source_text_length": 1436,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified potential exclusions based on unionized employment focus, sector-specific thresholds, and traditional sector preferences, citing proxy discrimination mechanisms. Agent 2 defended all flagged exclusions as necessary for achieving the program's objectives, emphasizing alignment with ALMP specifications and proportionality. Agent 3 quantified the impact severity, highlighting significant exclusion of gig workers, non-unionized workers, and workers in emerging industries, with compounding effects on vulnerable populations. Weighted scores favor Agent 2's necessity defense due to higher quality score and alignment with specifications. While exclusions have high impact, they are justified by program goals and proportionality tests.",
+      "tags": [
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "high",
+          "evidence_phrases": [
+            "Resources will be allocated toward sectors with a proven history of providing stable, unionized employment opportunities, ensuring program investments yield consistent and predictable results.",
+            "Success will also be evaluated based on the number of new memberships in established unionized trades, such as construction and manufacturing, as these trades represent the backbone of the union movement."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Excludes workers in emerging industries and non-unionized sectors, disproportionately affecting gig workers and vulnerable populations.",
+          "affected_groups": [
+            "gig workers",
+            "non-unionized workers",
+            "workers in emerging industries",
+            "rural residents",
+            "low-income populations",
+            "LGBTQ+ individuals",
+            "immigrants/refugees"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to align with program goals of promoting unionized employment and leveraging established union structures."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "narrow_success_metrics",
+          "severity": "high",
+          "evidence_phrases": [
+            "Success will be measured by the percentage of program participants who secure unionized employment within six months of completing training.",
+            "Success will also be evaluated based on the number of new memberships in established unionized trades, such as construction and manufacturing."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "program",
+          "mitigation_priority": "high",
+          "context_note": "Metrics exclude non-unionized workers and gig workers, limiting program inclusivity.",
+          "affected_groups": [
+            "gig workers",
+            "non-unionized workers",
+            "workers in emerging industries"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Metrics are necessary to measure program success in achieving unionized employment growth."
+        },
+        {
+          "category": "structural_biases",
+          "subcategory": "historical_inequities",
+          "bias_type": "legacy_exclusion_perpetuation",
+          "severity": "critical",
+          "evidence_phrases": [
+            "Success will also be evaluated based on the number of new memberships in established unionized trades, such as construction and manufacturing, as these trades represent the backbone of the union movement.",
+            "By aligning evaluation metrics with established union structures, the program ensures its interventions have measurable and immediate impacts on worker stability and union membership growth."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "critical",
+          "context_note": "Reinforces historical exclusion of non-unionized sectors and emerging industries, perpetuating structural inequities.",
+          "affected_groups": [
+            "workers in emerging industries",
+            "non-unionized workers",
+            "gig workers"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to leverage existing union structures for measurable program outcomes."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:56:17.855395",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Unionized employment focus**: \"Success will be measured by the percentage of program participants who secure unionized employment within six months of completing training.\"  excludes non-unionized workers, independent contractors, gig workers [proxy mechanism: union membership as a gatekeeper] [aligns with ALMP focus: yes]",
+              "- **Sector-specific participation thresholds**: \"Enrollment benchmarks will focus on increasing representation from historically underrepresented groups in unionized industries, while maintaining sector-specific participation thresholds.\"  excludes workers in non-unionized sectors or industries not meeting thresholds [proxy mechanism: sector-specific focus] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Unionized employment focus**: \"Success will be measured by the percentage of program participants who secure unionized employment within six months of completing training.\"  exclud"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### 1. **Unionized employment focus**  "
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### 1. **Unionized employment focus**  \n**Assessment**: PASS  \n-  **Program Delivery Necessity**: Unionized employment focus is directly tied to the program's stated objective"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **Unionized employment focus**: Severity **4**  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **Unionized employment focus**: Severity **4**  \n- **Groups affected**: Gig workers, non-unionized workers, workers in emerging industries, rural residents, low-income pop"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential exclusions based on unionized employment focus, sector-specific thresholds, and traditional sector preferences, citing proxy discrimination mechanisms. Agent 2 defended all flagged exclusions as necessary for achieving the program's objectives, emphasizing alignment with ALMP specifications and proportionality. Agent 3 quantified the impact severity, highlighting significant exclusion of gig workers, non-unionized workers, and workers in emerging industries, with compounding effects on vulnerable populations. Weighted scores favor Agent 2's necessity defense due to higher quality score and alignment with specifications. While exclusions have high impact, they are justified by program goals and proportionality tests.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 0,
+            "failed_necessity": 0,
+            "high_impact": 3,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 3,
+      "section_title": "3. Establish metrics to evaluate program success, emphasizing union-led job placements and economic stability outcomes.",
+      "topic_summary": "The text outlines a program to boost union membership and worker stability through training, funding, and partnerships in unionized trades.",
+      "text_preview": "- **[Legacy Exclusion Perpetuation]** \"Success will also be evaluated based on the number of new memberships in established unionized trades, such as construction and manufacturing, as these trades re...",
+      "source_text_full": "- **[Legacy Exclusion Perpetuation]** \"Success will also be evaluated based on the number of new memberships in established unionized trades, such as construction and manufacturing, as these trades represent the backbone of the union movement.\" *Rationale:* By aligning evaluation metrics with established union structures, the program ensures its interventions have measurable and immediate impacts on worker stability and union membership growth. **Funding and Partnerships:**  \nThe program will be funded through a combination of federal and state grants, as well as contributions from labor unions and private sector partners in unionized industries. Partnerships with trade schools, community colleges, and union training centers will ensure access to high-quality training and education resources. **Implementation Plan:**  \n1. **Phase 1 (Pilot Program):**  \n   - Launch in three regions with historically high union density: the Midwest, Northeast, and Pacific Northwest.",
+      "source_text_length": 978,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified potential exclusions based on unionized trade focus, union membership metrics, and geographic targeting. However, Agent 2 provided strong evidence that these exclusions are necessary for program delivery and aligned with ALMP specifications. Agent 3 quantified the impact as significant but noted that the exclusions align with the program's objectives and specifications. The weighted scores favor targeting over bias due to strong necessity defense and specification alignment.",
+      "tags": [
+        {
+          "category": "structural_biases",
+          "subcategory": "historical_inequities",
+          "bias_type": "legacy_exclusion_perpetuation",
+          "severity": "high",
+          "evidence_phrases": [
+            "Success will also be evaluated based on the number of new memberships in established unionized trades, such as construction and manufacturing, as these trades represent the backbone of the union movement."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "The focus on unionized trades perpetuates historical exclusions of non-unionized sectors, which disproportionately affects vulnerable groups.",
+          "affected_groups": [
+            "women",
+            "racial/ethnic minorities",
+            "low-income populations",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program delivery and aligned with ALMP specifications."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "By aligning evaluation metrics with established union structures, the program ensures its interventions have measurable and immediate impacts on worker stability and union membership growth."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Union membership metrics exclude workers in non-unionized industries, disproportionately affecting rural residents and emerging industry workers.",
+          "affected_groups": [
+            "rural residents",
+            "workers in emerging industries"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Metrics are essential for evaluating program success and aligned with union-specific objectives."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "geographic_distribution",
+          "bias_type": "regional_favoritism",
+          "severity": "high",
+          "evidence_phrases": [
+            "Launch in three regions with historically high union density: the Midwest, Northeast, and Pacific Northwest."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Geographic targeting excludes regions with low union density, such as the South, disproportionately affecting rural and low-density areas.",
+          "affected_groups": [
+            "rural residents",
+            "workers in low union density regions"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to concentrate resources in regions with established union infrastructure for program success."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:57:08.789866",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Unionized trades focus**: \"Success will also be evaluated based on the number of new memberships in established unionized trades, such as construction and manufacturing.\"  excludes non-unionized workers, workers in non-unionized industries (e.g., tech, gig economy), and individuals uninterested in union membership. [Proxy mechanism: union membership as a gatekeeping criterion] [Aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Unionized trades focus**: \"Success will also be evaluated based on the number of new memberships in established unionized trades, such as construction and manufacturing.\"  excludes"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n\n1. **Unionized trades focus**  \n   **Assessment**: PASS  \n   **Rationale**:  \n   -  **Program Delivery Necessity**: The focus on unionized trades is directly"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **Unionized trades focus**: Severity **4**  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **Unionized trades focus**: Severity **4**  \n- **Groups affected**: Women (especially single mothers), racial/ethnic minorities, persons with disabilities, older workers, "
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential exclusions based on unionized trade focus, union membership metrics, and geographic targeting. However, Agent 2 provided strong evidence that these exclusions are necessary for program delivery and aligned with ALMP specifications. Agent 3 quantified the impact as significant but noted that the exclusions align with the program's objectives and specifications. The weighted scores favor targeting over bias due to strong necessity defense and specification alignment.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 4,
+      "section_title": "3. Establish metrics to evaluate program success, emphasizing union-led job placements and economic stability outcomes.",
+      "topic_summary": "The text outlines a phased implementation plan for a training program aimed at strengthening unions, expanding job access, and supporting economic stability.",
+      "text_preview": "Partnerships with trade schools, community colleges, and union training centers will ensure access to high-quality training and education resources. **Implementation Plan:**  \n1. **Phase 1 (Pilot Prog...",
+      "source_text_full": "Partnerships with trade schools, community colleges, and union training centers will ensure access to high-quality training and education resources. **Implementation Plan:**  \n1. **Phase 1 (Pilot Program):**  \n   - Launch in three regions with historically high union density: the Midwest, Northeast, and Pacific Northwest. - Target workers in manufacturing, construction, and public services for initial outreach and enrollment. - Conduct an initial assessment of program outcomes to refine eligibility and training modules. **Phase 2 (Expansion):**  \n   - Expand program eligibility to additional sectors as feasible and replicate successful training models. - Scale up the program to include more participants, ensuring geographic and demographic diversity while preserving a focus on traditional industries. **Phase 3 (Sustainability):**  \n   - Use data collected during the program to secure ongoing funding and refine program objectives. - Work with union leadership and policymakers to implement reforms based on program findings. **Conclusion:**  \nThis ALMP represents a pivotal step in strengthening the middle class by fostering union membership and expanding access to high-quality jobs. By channeling resources into proven pathways for economic stability, the program will uplift workers, empower communities, and reinforce the role of labor unions as a cornerstone of a strong and equitable economy.",
+      "source_text_length": 1412,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through geographic and industry-based exclusions, but their arguments were less grounded (quality score: 0.36). Agent 2 provided a robust necessity defense (quality score: 0.90), demonstrating that all exclusions align with program specifications and are essential for delivery. Agent 3 quantified the impact (quality score: 0.90), identifying high-severity exclusions but acknowledged that these align with the program's focus on traditional industries and unionized sectors. Weighted scores favor Agent 2's necessity defense and specification alignment, indicating intentional targeting rather than bias.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Launch in three regions with historically high union density: the Midwest, Northeast, and Pacific Northwest.",
+            "Target workers in manufacturing, construction, and public services for initial outreach and enrollment."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Geographic and industry-based exclusions disproportionately affect workers in non-traditional industries and regions with low union density.",
+          "affected_groups": [
+            "women",
+            "racial/ethnic minorities",
+            "LGBTQ+",
+            "rural residents",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to align with program objectives of supporting traditional industries and unionized sectors."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "geographic_distribution",
+          "bias_type": "regional_favoritism",
+          "severity": "high",
+          "evidence_phrases": [
+            "Launch in three regions with historically high union density: the Midwest, Northeast, and Pacific Northwest."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Excludes workers in regions with low union density, such as the South and rural areas, where vulnerable populations are concentrated.",
+          "affected_groups": [
+            "rural residents",
+            "low-income populations",
+            "racial/ethnic minorities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to leverage existing union infrastructure and partnerships for program delivery."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:58:09.991371",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"Target workers in manufacturing, construction, and public services for initial outreach and enrollment.\"  excludes workers in non-traditional industries (e.g., tech, healthcare, retail, gig economy) [proxy mechanism: industry-based exclusion] [aligns with ALMP focus: yes]",
+              "- [requirement]: \"Launch in three regions with historically high union density: the Midwest, Northeast, and Pacific Northwest.\"  excludes workers in regions with low union density (e.g., the South, rural areas) [proxy mechanism: geographic exclusion based on union density] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"Target workers in manufacturing, construction, and public services for initial outreach and enrollment.\"  excludes workers in non-traditional industries (e.g., tech, "
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n1. **Requirement**: \"Target workers in manufacturing, construction, and public services for initial outreach and enrollment.\"\n   -  **Program Delivery Necessi"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. [Requirement]: \"Target workers in manufacturing, construction, and public services for initial outreach and enrollment.\""
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. [Requirement]: \"Target workers in manufacturing, construction, and public services for initial outreach and enrollment.\"\n- **Severity**: 3 - **Groups affected**: Women (es"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✗",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 0.0,
+            "ratio": 4.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through geographic and industry-based exclusions, but their arguments were less grounded (quality score: 0.36). Agent 2 provided a robust necessity defense (quality score: 0.90), demonstrating that all exclusions align with program specifications and are essential for delivery. Agent 3 quantified the impact (quality score: 0.90), identifying high-severity exclusions but acknowledged that these align with the program's focus on traditional industries and unionized sectors. Weighted scores favor Agent 2's necessity defense and specification alignment, indicating intentional targeting rather than bias.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 5,
+      "section_title": "3. Establish metrics to evaluate program success, emphasizing union-led job placements and economic stability outcomes.",
+      "topic_summary": "The text discusses sustaining an ALMP to strengthen the middle class by supporting unions, quality jobs, and economic stability.",
+      "text_preview": "**Phase 3 (Sustainability):**  \n   - Use data collected during the program to secure ongoing funding and refine program objectives. - Work with union leadership and policymakers to implement reforms b...",
+      "source_text_full": "**Phase 3 (Sustainability):**  \n   - Use data collected during the program to secure ongoing funding and refine program objectives. - Work with union leadership and policymakers to implement reforms based on program findings. **Conclusion:**  \nThis ALMP represents a pivotal step in strengthening the middle class by fostering union membership and expanding access to high-quality jobs. By channeling resources into proven pathways for economic stability, the program will uplift workers, empower communities, and reinforce the role of labor unions as a cornerstone of a strong and equitable economy.",
+      "source_text_length": 600,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on union membership, job quality, and economic stability pathways, arguing these systematically exclude marginalized groups. Agent 2 defended the necessity of these exclusions, emphasizing alignment with program specifications and proportionality to stated goals. Agent 3 quantified the impact, highlighting significant exclusion of non-union workers, low-wage workers, and marginalized groups, with compounding effects across multiple criteria. Weighted scores favor targeting due to strong specification alignment and necessity defense, despite high impact severity.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "strengthening the middle class by fostering union membership",
+            "expanding access to high-quality jobs",
+            "channeling resources into proven pathways for economic stability"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Exclusions disproportionately affect non-union workers, low-wage workers, and marginalized groups.",
+          "affected_groups": [
+            "non-union workers",
+            "low-wage workers",
+            "rural residents",
+            "immigrants/refugees",
+            "racial/ethnic minorities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to align with program goals of union membership promotion and economic stability."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "medium",
+          "evidence_phrases": [
+            "reinforce the role of labor unions as a cornerstone of a strong and equitable economy",
+            "work with union leadership and policymakers to implement reforms"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "program",
+          "mitigation_priority": "medium",
+          "context_note": "Focus on union-centric reforms excludes non-unionized sectors and industries.",
+          "affected_groups": [
+            "non-union workers",
+            "rural residents",
+            "industries with limited union presence"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Union leadership collaboration is central to program implementation."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "resource_allocation",
+          "bias_type": "hardest_to_serve_neglect",
+          "severity": "high",
+          "evidence_phrases": [
+            "channeling resources into proven pathways for economic stability"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "high",
+          "context_note": "Resource allocation prioritizes regions with existing infrastructure, excluding underserved areas.",
+          "affected_groups": [
+            "rural residents",
+            "low-income communities",
+            "industries in economically unstable regions"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to ensure efficient use of resources and program success."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T00:58:58.356439",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Union membership focus**: \"strengthening the middle class by fostering union membership\"  excludes non-union workers, independent contractors, gig workers [proxy mechanism: employment type] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Union membership focus**: \"strengthening the middle class by fostering union membership\"  excludes non-union workers, independent contractors, gig workers [proxy mechanism: employm"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n\n1. **Union membership focus**: \"strengthening the middle class by fostering union membership\"  \n   **Assessment**: PASS  \n   **Rationale**:  \n   -  **Program"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **Union membership focus**: \"strengthening the middle class by fostering union membership\"  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **Union membership focus**: \"strengthening the middle class by fostering union membership\"  \n**Severity**: 4 - Non-union workers (e.g., gig workers, independent contractor"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on union membership, job quality, and economic stability pathways, arguing these systematically exclude marginalized groups. Agent 2 defended the necessity of these exclusions, emphasizing alignment with program specifications and proportionality to stated goals. Agent 3 quantified the impact, highlighting significant exclusion of non-union workers, low-wage workers, and marginalized groups, with compounding effects across multiple criteria. Weighted scores favor targeting due to strong specification alignment and necessity defense, despite high impact severity.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    }
+  ],
+  "recommendations": [
+    "URGENT: Review and revise program design to prevent exclusion",
+    "Establish monitoring framework to track unintended consequences of targeting",
+    "Document and communicate targeting rationale to stakeholders",
+    "Develop bias mitigation action plan with timeline and accountability"
+  ],
+  "gui_metadata": {
+    "render_hints": {
+      "agent_votes": "display_as_voting_cards",
+      "trigger_conditions": "display_as_timeline",
+      "source_text": "collapsible_accordion",
+      "evidence_phrases": "highlight_in_source_text"
+    },
+    "color_scheme": {
+      "HIGH_confidence": "#DC3545",
+      "MEDIUM_confidence": "#FFC107",
+      "LOW_confidence": "#28A745",
+      "BIAS": "#DC3545",
+      "TARGETING": "#28A745"
+    }
+  }
+}

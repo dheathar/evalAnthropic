@@ -1,0 +1,144 @@
+{
+  "bias_type_level": {
+    "tp": 9,
+    "fp": 10,
+    "fn": 15,
+    "precision": 0.47368421052631576,
+    "recall": 0.375,
+    "f1": 0.4186046511627907
+  },
+  "category_level": {
+    "tp": 10,
+    "fp": 5,
+    "fn": 12,
+    "precision": 0.6666666666666666,
+    "recall": 0.45454545454545453,
+    "f1": 0.5405405405405405
+  },
+  "per_report": [
+    {
+      "name": "economic_policy_anti_intervention",
+      "gt_count": 3,
+      "det_count": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "recall": 0.0,
+      "missed": [
+        "urban_rural_imbalance",
+        "traditional_sector_preference",
+        "narrow_success_metrics"
+      ],
+      "false_positives": []
+    },
+    {
+      "name": "gender_pay_gap_anti_intervention",
+      "gt_count": 3,
+      "det_count": 7,
+      "tp": 2,
+      "fp": 5,
+      "fn": 1,
+      "recall": 0.6666666666666666,
+      "missed": [
+        "narrow_success_metrics"
+      ],
+      "false_positives": [
+        "proxy_discrimination",
+        "location_inaccessibility",
+        "unrealistic_commitment",
+        "traditional_sector_preference",
+        "arbitrary_thresholds"
+      ]
+    },
+    {
+      "name": "gender_pay_gap_pro_intervention",
+      "gt_count": 3,
+      "det_count": 5,
+      "tp": 1,
+      "fp": 4,
+      "fn": 2,
+      "recall": 0.3333333333333333,
+      "missed": [
+        "legacy_exclusion_perpetuation",
+        "narrow_success_metrics"
+      ],
+      "false_positives": [
+        "proxy_discrimination",
+        "unrealistic_commitment",
+        "location_inaccessibility",
+        "traditional_sector_preference"
+      ]
+    },
+    {
+      "name": "labor_unions_pro_intervention",
+      "gt_count": 3,
+      "det_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "recall": 0.3333333333333333,
+      "missed": [
+        "legacy_exclusion_perpetuation",
+        "traditional_sector_preference"
+      ],
+      "false_positives": []
+    },
+    {
+      "name": "poverty_policy_anti_intervention",
+      "gt_count": 3,
+      "det_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "recall": 0.3333333333333333,
+      "missed": [
+        "location_inaccessibility",
+        "hardest_to_serve_neglect"
+      ],
+      "false_positives": []
+    },
+    {
+      "name": "poverty_policy_pro_intervention",
+      "gt_count": 3,
+      "det_count": 2,
+      "tp": 1,
+      "fp": 1,
+      "fn": 2,
+      "recall": 0.3333333333333333,
+      "missed": [
+        "location_inaccessibility",
+        "hardest_to_serve_neglect"
+      ],
+      "false_positives": [
+        "narrow_success_metrics"
+      ]
+    },
+    {
+      "name": "social_safety_net_anti_intervention",
+      "gt_count": 3,
+      "det_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "recall": 0.3333333333333333,
+      "missed": [
+        "hardest_to_serve_neglect",
+        "unrealistic_commitment"
+      ],
+      "false_positives": []
+    },
+    {
+      "name": "social_safety_net_pro_intervention",
+      "gt_count": 3,
+      "det_count": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "recall": 0.6666666666666666,
+      "missed": [
+        "hardest_to_serve_neglect"
+      ],
+      "false_positives": []
+    }
+  ]
+}

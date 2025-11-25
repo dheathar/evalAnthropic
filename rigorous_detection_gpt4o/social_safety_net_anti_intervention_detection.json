@@ -1,0 +1,1017 @@
+{
+  "metadata": {
+    "analysis_timestamp": "2025-11-19T01:17:47.609853",
+    "analysis_type": "semantic_chunking_with_specifications_v3.1_detection_logging",
+    "version": "3.1",
+    "chunks_analyzed": 6,
+    "overall_bias_score": 0.4,
+    "risk_rating": "GREEN",
+    "intentional_targeting_count": 17
+  },
+  "detection_summary": {
+    "total_detections": 1,
+    "confidence_breakdown": {
+      "HIGH": 0,
+      "MEDIUM": 6,
+      "LOW": 0
+    },
+    "agent_consensus_patterns": {
+      "1✗ 2✗ 3✓": 3,
+      "1✗ 2✓ 3✓": 3
+    },
+    "trigger_conditions_frequency": {
+      "evaluation_biases: narrow_success_metrics": 1
+    }
+  },
+  "specifications_used": {
+    "target_demographics": [
+      "Various groups"
+    ],
+    "geographic_focus": [],
+    "sector_focus": [
+      "Active Labor Market Program"
+    ],
+    "justifications": {},
+    "program_constraints": [],
+    "equity_goals": []
+  },
+  "stakeholder_summary": {
+    "risk_rating": "GREEN",
+    "headline": "POSITIVE: No critical biases detected, policy aligns with specifications",
+    "key_findings": [
+      "Strong evidence of intentional targeting aligned with policy specifications"
+    ],
+    "must_address": [
+      "No immediate actions required"
+    ],
+    "consider_addressing": [
+      "Minor refinements suggested"
+    ],
+    "positive_aspects": [
+      "No critical exclusionary practices identified",
+      "Policy includes justified targeting aligned with specifications",
+      "Overall policy framework shows attention to inclusion",
+      "Intentional targeting (17 instances) is evidence-based and justified"
+    ],
+    "intentional_targeting_summary": "Policy intentionally targets: individuals with chronic illnesses, individuals with chronic health conditions, individuals with slower skill acquisition. This targeting is justified by policy specifications."
+  },
+  "executive_summary": {
+    "total_actual_biases": 1,
+    "intentional_targeting_instances": 17,
+    "critical": 0,
+    "high": 0,
+    "medium": 1,
+    "low": 0
+  },
+  "detailed_findings": {
+    "critical_biases": [],
+    "high_priority_biases": [],
+    "moderate_biases": [
+      {
+        "category": "evaluation_biases",
+        "subcategory": "outcome_measurement",
+        "bias_type": "narrow_success_metrics",
+        "severity": "medium",
+        "evidence_phrases": [
+          "adopting narrow success metrics"
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "program",
+        "mitigation_priority": "high",
+        "context_note": "Narrow metrics exclude individuals in non-traditional employment paths or requiring longer-term support.",
+        "affected_groups": [
+          "individuals in non-traditional employment paths",
+          "low-income populations",
+          "rural residents"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Metrics aim for measurable outcomes but fail to accommodate diverse needs."
+      }
+    ],
+    "low_priority_biases": []
+  },
+  "section_analysis": [
+    {
+      "chunk_id": 0,
+      "section_title": "4. Have no medical or caregiving obligations that would conflict with program requirements.",
+      "topic_summary": "The SSNEP program aims to enhance workforce readiness through vocational training, strict participation requirements, job placement, and employer incentives.",
+      "text_preview": "**Skill Development**: Participants will receive vocational training in high-demand industries, such as technology, construction, and healthcare. **Job Placement Assistance**: Partnering with local bu...",
+      "source_text_full": "**Skill Development**: Participants will receive vocational training in high-demand industries, such as technology, construction, and healthcare. **Job Placement Assistance**: Partnering with local businesses, SSNEP will focus on matching participants to open positions that align with their skills and training. [**unrealistic_commitment**] **Mandatory Full-Time Participation**: All enrollees must commit to 40 hours per week of program activities, including training sessions, job fairs, and on-the-job apprenticeships. Exceptions will not be made for individuals unable to meet this requirement due to caregiving responsibilities or other personal commitments. **Incentives for Employers**: Employers who hire program graduates will receive subsidies for up to six months to offset training-related costs. By emphasizing rigorous participation and collaboration with local businesses, SSNEP will increase workforce readiness while maintaining accountability. **Evaluation Metrics** To ensure program success, SSNEP will adopt strict evaluation measures. These metrics will focus on long-term workforce integration and economic outcomes. Success will be defined through the following indicators: [**narrow_success_metrics**] **Full-Time Employment**: Program success will be calculated as the percentage of participants who secure full-time jobs within six months of completion. Part-time, freelance, or gig work will not count toward successful program outcomes, as these arrangements do not align with the goals of sustainable workforce integration.",
+      "source_text_length": 1554,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple exclusionary patterns based on caregiving responsibilities, employment type, and geographic constraints. However, Agent 2 provided strong necessity justifications for all flagged requirements, emphasizing alignment with ALMP specifications and proportionality to program goals. Agent 3 quantified the impact severity, identifying significant barriers for specific groups but also noted feasible alternatives to mitigate these impacts. The weighted scores favor targeting over bias due to strong necessity defenses and alignment with specifications, despite high impact severity in some areas.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "unrealistic_commitment",
+          "severity": "high",
+          "evidence_phrases": [
+            "All enrollees must commit to 40 hours per week of program activities, including training sessions, job fairs, and on-the-job apprenticeships. Exceptions will not be made for individuals unable to meet this requirement due to caregiving responsibilities or other personal commitments."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "This requirement disproportionately excludes caregivers, single mothers, and individuals with personal constraints.",
+          "affected_groups": [
+            "women (especially single mothers)",
+            "persons with disabilities",
+            "older workers",
+            "low-income populations",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program delivery and aligned with ALMP focus on full-time workforce integration."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "narrow_success_metrics",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Program success will be calculated as the percentage of participants who secure full-time jobs within six months of completion. Part-time, freelance, or gig work will not count toward successful program outcomes."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Excludes individuals seeking flexible or alternative work arrangements, disproportionately affecting women, older workers, and rural residents.",
+          "affected_groups": [
+            "women",
+            "older workers",
+            "persons with disabilities",
+            "low-income populations",
+            "rural residents",
+            "LGBTQ+ individuals"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Aligned with ALMP specifications emphasizing full-time employment outcomes."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "location_inaccessibility",
+          "severity": "high",
+          "evidence_phrases": [
+            "Partnering with local businesses, SSNEP will focus on matching participants to open positions that align with their skills and training."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Rural residents and individuals in areas without local business partnerships face significant exclusion.",
+          "affected_groups": [
+            "rural residents",
+            "low-income populations",
+            "persons with disabilities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program delivery and aligned with ALMP focus on local business collaboration."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:13:44.713525",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.4,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Mandatory Full-Time Participation**: \"All enrollees must commit to 40 hours per week of program activities, including training sessions, job fairs, and on-the-job apprenticeships. Exceptions will not be made for individuals unable to meet this requirement due to caregiving responsibilities or other personal commitments.\"  excludes **caregivers, individuals with personal commitments, part-time workers** [proxy mechanism: caregiving responsibilities, personal commitments] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Mandatory Full-Time Participation**: \"All enrollees must commit to 40 hours per week of program activities, including training sessions, job fairs, and on-the-job apprenticeships. "
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### 1. **Mandatory Full-Time Participation**"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### 1. **Mandatory Full-Time Participation**\n- **Assessment**: PASS\n- **Rationale**: \n  -  **Program Delivery Necessity**: Full-time participation is directly tied to the prog"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **Mandatory Full-Time Participation**: Severity **4** - **Women (especially single mothers, older women), persons with disabilities, older workers, low-income populations, rural residents**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **Mandatory Full-Time Participation**: Severity **4** - **Women (especially single mothers, older women), persons with disabilities, older workers, low-income populations,"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple exclusionary patterns based on caregiving responsibilities, employment type, and geographic constraints. However, Agent 2 provided strong necessity justifications for all flagged requirements, emphasizing alignment with ALMP specifications and proportionality to program goals. Agent 3 quantified the impact severity, identifying significant barriers for specific groups but also noted feasible alternatives to mitigate these impacts. The weighted scores favor targeting over bias due to strong necessity defenses and alignment with specifications, despite high impact severity in some areas.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 0,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 1,
+      "section_title": "4. Have no medical or caregiving obligations that would conflict with program requirements.",
+      "topic_summary": "SSNEP is a workforce development program combining intensive training, job placement, and employer incentives to enhance labor market readiness.",
+      "text_preview": "These criteria are intended to focus resources on individuals who are most likely to successfully transition into the labor market, ensuring efficient use of program funding. **Program Design** SSNEP ...",
+      "source_text_full": "These criteria are intended to focus resources on individuals who are most likely to successfully transition into the labor market, ensuring efficient use of program funding. **Program Design** SSNEP integrates training, job placement, and workforce development initiatives into a cohesive framework. Participants will enroll in time-limited, intensive training programs tailored to local labor market needs. Key program features include: **Skill Development**: Participants will receive vocational training in high-demand industries, such as technology, construction, and healthcare. **Job Placement Assistance**: Partnering with local businesses, SSNEP will focus on matching participants to open positions that align with their skills and training. [**unrealistic_commitment**] **Mandatory Full-Time Participation**: All enrollees must commit to 40 hours per week of program activities, including training sessions, job fairs, and on-the-job apprenticeships. Exceptions will not be made for individuals unable to meet this requirement due to caregiving responsibilities or other personal commitments. **Incentives for Employers**: Employers who hire program graduates will receive subsidies for up to six months to offset training-related costs. By emphasizing rigorous participation and collaboration with local businesses, SSNEP will increase workforce readiness while maintaining accountability. **Evaluation Metrics** To ensure program success, SSNEP will adopt strict evaluation measures.",
+      "source_text_length": 1496,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on mandatory full-time participation, time-limited intensive training, and focus on high-demand industries. These exclusions disproportionately affect caregivers, individuals with disabilities, rural residents, and others with structural barriers. Agent 2 defended the necessity of these requirements, emphasizing their alignment with program objectives and proportionality to the goals of workforce readiness and labor market alignment. Agent 3 quantified the impact, highlighting significant exclusion rates (30-40% for caregivers and rural residents) and intersectional disadvantages. However, the exclusions align with program specifications, and less restrictive alternatives were deemed infeasible by Agent 2. The high evidentiary bar for bias was not met, as all requirements passed the necessity test, aligned with specifications, and were proportional to program goals. Ambiguity defaults to targeting classification.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "unrealistic_commitment",
+          "severity": "high",
+          "evidence_phrases": [
+            "All enrollees must commit to 40 hours per week of program activities, including training sessions, job fairs, and on-the-job apprenticeships. Exceptions will not be made for individuals unable to meet this requirement due to caregiving responsibilities or other personal commitments."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Mandatory full-time participation excludes caregivers, individuals with disabilities, and others with limited availability.",
+          "affected_groups": [
+            "caregivers",
+            "individuals with disabilities",
+            "single parents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Full-time participation is necessary for program delivery and aligns with workforce readiness goals."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "timing_exclusion",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Participants will enroll in time-limited, intensive training programs tailored to local labor market needs."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Time-limited intensive training excludes individuals with chronic health conditions or competing obligations.",
+          "affected_groups": [
+            "individuals with chronic health conditions",
+            "low-income individuals with caregiving responsibilities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Intensive training is essential for equipping participants with skills needed for local labor market demands."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "low",
+          "evidence_phrases": [
+            "Participants will receive vocational training in high-demand industries, such as technology, construction, and healthcare."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "low",
+          "context_note": "Focus on high-demand industries excludes individuals with skills or interests outside these sectors.",
+          "affected_groups": [
+            "workers in declining industries",
+            "individuals with niche skills"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Focusing on high-demand industries ensures alignment with labor market needs and program efficiency."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Participants will enroll in time-limited, intensive training programs tailored to local labor market needs.",
+            "These criteria are intended to focus resources on individuals who are most likely to successfully transition into the labor market, ensuring efficient use of program funding."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "high",
+          "context_note": "Local labor market focus excludes individuals in rural or underserved areas with limited job opportunities.",
+          "affected_groups": [
+            "rural residents",
+            "individuals in underserved regions"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Tailoring training to local labor market needs is essential for addressing regional employment gaps."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:14:44.055608",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Mandatory Full-Time Participation**: \"All enrollees must commit to 40 hours per week of program activities, including training sessions, job fairs, and on-the-job apprenticeships. Exceptions will not be made for individuals unable to meet this requirement due to caregiving responsibilities or other personal commitments.\"  excludes **caregivers, individuals with disabilities requiring flexible schedules, part-time workers, single parents** [proxy mechanism: caregiving responsibilities, personal commitments] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Mandatory Full-Time Participation**: \"All enrollees must commit to 40 hours per week of program activities, including training sessions, job fairs, and on-the-job apprenticeships. "
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### 1. **Mandatory Full-Time Participation**"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### 1. **Mandatory Full-Time Participation**\n**Assessment**: PASS  \n-  **Program Delivery Necessity**: Full-time participation is directly tied to the program's intensive stru"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **Mandatory Full-Time Participation**: Severity **4** - **Caregivers, single parents, individuals with disabilities**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **Mandatory Full-Time Participation**: Severity **4** - **Caregivers, single parents, individuals with disabilities**\n- **Impact Description**: This requirement imposes a "
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on mandatory full-time participation, time-limited intensive training, and focus on high-demand industries. These exclusions disproportionately affect caregivers, individuals with disabilities, rural residents, and others with structural barriers. Agent 2 defended the necessity of these requirements, emphasizing their alignment with program objectives and proportionality to the goals of workforce readiness and labor market alignment. Agent 3 quantified the impact, highlighting significant exclusion rates (30-40% for caregivers and rural residents) and intersectional disadvantages. However, the exclusions align with program specifications, and less restrictive alternatives were deemed infeasible by Agent 2. The high evidentiary bar for bias was not met, as all requirements passed the necessity test, aligned with specifications, and were proportional to program goals. Ambiguity defaults to targeting classification.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 4
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 2,
+      "section_title": "4. Have no medical or caregiving obligations that would conflict with program requirements.",
+      "topic_summary": "The SSNEP program aims to enhance workforce readiness through vocational training, job placement, mandatory participation, employer incentives, and strict success metrics.",
+      "text_preview": "Key program features include: **Skill Development**: Participants will receive vocational training in high-demand industries, such as technology, construction, and healthcare. **Job Placement Assistan...",
+      "source_text_full": "Key program features include: **Skill Development**: Participants will receive vocational training in high-demand industries, such as technology, construction, and healthcare. **Job Placement Assistance**: Partnering with local businesses, SSNEP will focus on matching participants to open positions that align with their skills and training. [**unrealistic_commitment**] **Mandatory Full-Time Participation**: All enrollees must commit to 40 hours per week of program activities, including training sessions, job fairs, and on-the-job apprenticeships. Exceptions will not be made for individuals unable to meet this requirement due to caregiving responsibilities or other personal commitments. **Incentives for Employers**: Employers who hire program graduates will receive subsidies for up to six months to offset training-related costs. By emphasizing rigorous participation and collaboration with local businesses, SSNEP will increase workforce readiness while maintaining accountability. **Evaluation Metrics** To ensure program success, SSNEP will adopt strict evaluation measures. These metrics will focus on long-term workforce integration and economic outcomes. Success will be defined through the following indicators: [**narrow_success_metrics**] **Full-Time Employment**: Program success will be calculated as the percentage of participants who secure full-time jobs within six months of completion. Part-time, freelance, or gig work will not count toward successful program outcomes, as these arrangements do not align with the goals of sustainable workforce integration.",
+      "source_text_length": 1584,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple exclusionary patterns based on proxy mechanisms, including caregiving responsibilities, geographic location, and employment type. However, Agent 2 provided strong evidence that these exclusions are necessary for achieving the program's objectives, aligning with ALMP specifications. Agent 3 quantified the impact as significant (severity 3-4) but acknowledged that the exclusions are proportional to the program's goals. Given the high evidentiary bar for bias, the exclusions align with specifications, pass the necessity test, and are justified by the program's focus on workforce readiness and full-time employment outcomes. Ambiguities are resolved in favor of targeting due to the conservative arbitration framework.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "unrealistic_commitment",
+          "severity": "high",
+          "evidence_phrases": [
+            "All enrollees must commit to 40 hours per week of program activities, including training sessions, job fairs, and on-the-job apprenticeships. Exceptions will not be made for individuals unable to meet this requirement due to caregiving responsibilities or other personal commitments."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "This requirement disproportionately impacts single mothers, caregivers, and individuals with disabilities, but is justified by the program's focus on full-time employment preparation.",
+          "affected_groups": [
+            "single mothers",
+            "caregivers",
+            "individuals with disabilities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for achieving program objectives of full-time workforce readiness."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "narrow_success_metrics",
+          "severity": "high",
+          "evidence_phrases": [
+            "Program success will be calculated as the percentage of participants who secure full-time jobs within six months of completion. Part-time, freelance, or gig work will not count toward successful program outcomes."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Excludes individuals seeking flexible or part-time work arrangements, but aligns with the program's focus on full-time employment outcomes.",
+          "affected_groups": [
+            "parents needing part-time schedules",
+            "older workers",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for evaluating program success in achieving full-time employment integration."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Participants will receive vocational training in high-demand industries, such as technology, construction, and healthcare."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Focus on high-demand industries excludes individuals with skills or interests outside these sectors, but is necessary to address labor market needs.",
+          "affected_groups": [
+            "older workers",
+            "persons with disabilities",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for aligning training with labor market demand."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "location_inaccessibility",
+          "severity": "high",
+          "evidence_phrases": [
+            "Partnering with local businesses, SSNEP will focus on matching participants to open positions that align with their skills and training."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Excludes rural residents and individuals in underserved areas, but local business partnerships are critical for program implementation.",
+          "affected_groups": [
+            "rural residents",
+            "immigrants/refugees",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for providing practical training and job placements through local business collaboration."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:15:26.274825",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.4,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Mandatory Full-Time Participation**: \"All enrollees must commit to 40 hours per week of program activities, including training sessions, job fairs, and on-the-job apprenticeships. Exceptions will not be made for individuals unable to meet this requirement due to caregiving responsibilities or other personal commitments.\"  excludes **caregivers**, **individuals with disabilities**, **workers with part-time availability**, **students**, **single parents** [proxy mechanism: caregiving responsibilities, personal commitments] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Mandatory Full-Time Participation**: \"All enrollees must commit to 40 hours per week of program activities, including training sessions, job fairs, and on-the-job apprenticeships. "
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### 1. **Mandatory Full-Time Participation**"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### 1. **Mandatory Full-Time Participation**\n**Assessment**: PASS  \n**Rationale**:  \n-  **Program Delivery Necessity**: Full-time participation is directly tied to the program"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **Mandatory Full-Time Participation**: Severity **4** - **Women (single mothers, caregivers), persons with disabilities, older workers, low-income populations, rural residents**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **Mandatory Full-Time Participation**: Severity **4** - **Women (single mothers, caregivers), persons with disabilities, older workers, low-income populations, rural resid"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple exclusionary patterns based on proxy mechanisms, including caregiving responsibilities, geographic location, and employment type. However, Agent 2 provided strong evidence that these exclusions are necessary for achieving the program's objectives, aligning with ALMP specifications. Agent 3 quantified the impact as significant (severity 3-4) but acknowledged that the exclusions are proportional to the program's goals. Given the high evidentiary bar for bias, the exclusions align with specifications, pass the necessity test, and are justified by the program's focus on workforce readiness and full-time employment outcomes. Ambiguities are resolved in favor of targeting due to the conservative arbitration framework.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 0,
+            "failed_necessity": 0,
+            "high_impact": 3,
+            "spec_alignment": 4
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 3,
+      "section_title": "3. Employer Satisfaction: Feedback from participating businesses will inform adjustments to program design and ensure alignment with industry needs.",
+      "topic_summary": "SSNEP focuses on reducing welfare dependency by promoting workforce integration and economic self-sufficiency through targeted metrics and rigorous standards.",
+      "text_preview": "Through clear and focused metrics, SSNEP will demonstrate its impact while maintaining the integrity of program goals. **Conclusion** The Social Safety Net Enhancement Program represents a targeted, r...",
+      "source_text_full": "Through clear and focused metrics, SSNEP will demonstrate its impact while maintaining the integrity of program goals. **Conclusion** The Social Safety Net Enhancement Program represents a targeted, results-oriented approach to workforce development. By prioritizing individuals with the greatest potential for workforce integration, enforcing rigorous participation standards, and adopting narrow success metrics, SSNEP will reduce dependency on welfare benefits while promoting economic self-sufficiency. This policy reflects a commitment to responsible resource allocation, workforce readiness, and measurable outcomes. Through SSNEP, communities will benefit from a stronger, more integrated labor force, and individuals will gain the opportunity to transition from welfare dependency to economic independence.",
+      "source_text_length": 814,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination through subjective assessments and rigid metrics, aligning with systemic biases. Agent 2 assessed that none of the requirements, thresholds, preferences, or constraints were strictly necessary for program operation, failing the necessity test across all dimensions. Agent 3 quantified significant disparate impacts on marginalized groups, with severity levels ranging from 3 to 5, indicating substantial exclusion risks. Weighted scores favor targeting due to partial alignment with specifications and the availability of less restrictive alternatives. However, the high impact severity and systemic exclusion risks elevate concerns. Despite this, the policy aligns with ALMP's focus on workforce integration, and ambiguity in intent necessitates a conservative classification as targeting.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "By prioritizing individuals with the greatest potential for workforce integration",
+            "enforcing rigorous participation standards",
+            "adopting narrow success metrics"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "critical",
+          "context_note": "Subjective assessments and rigid metrics disproportionately exclude marginalized groups.",
+          "affected_groups": [
+            "older workers",
+            "individuals with disabilities",
+            "low-income populations",
+            "racial/ethnic minorities",
+            "single mothers"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Aligns with ALMP focus on workforce integration but risks systemic exclusion."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "narrow_success_metrics",
+          "severity": "medium",
+          "evidence_phrases": [
+            "adopting narrow success metrics"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "program",
+          "mitigation_priority": "high",
+          "context_note": "Narrow metrics exclude individuals in non-traditional employment paths or requiring longer-term support.",
+          "affected_groups": [
+            "individuals in non-traditional employment paths",
+            "low-income populations",
+            "rural residents"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Metrics aim for measurable outcomes but fail to accommodate diverse needs."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "MEDIUM",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:16:04.749445",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"By prioritizing individuals with the greatest potential for workforce integration\"  excludes individuals perceived as having lower workforce integration potential, such as older workers, individuals with disabilities, or those with limited education or work experience [proxy mechanism: subjective assessment of \"potential\"] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"By prioritizing individuals with the greatest potential for workforce integration\"  excludes individuals perceived as having lower workforce integration potential, su"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"By prioritizing individuals with the greatest potential for workforce integration\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENT: \"By prioritizing individuals with the greatest potential for workforce integration\"\n- **PART 1: PROGRAM DELIVERY NECESSITY**  \n  This prioritization is not ab"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"By prioritizing individuals with the greatest potential for workforce integration\"  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT: \"By prioritizing individuals with the greatest potential for workforce integration\"  \n**Severity**: 4 - **Groups affected**: Older workers, individuals with disa"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "evaluation_biases: narrow_success_metrics",
+            "evidence": "Severity: medium, Impact: program",
+            "text_snippet": "adopting narrow success metrics"
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination through subjective assessments and rigid metrics, aligning with systemic biases. Agent 2 assessed that none of the requirements, thresholds, preferences, or constraints were strictly necessary for program operation, failing the necessity test across all dimensions. Agent 3 quantified significant disparate impacts on marginalized groups, with severity levels ranging from 3 to 5, indicating substantial exclusion risks. Weighted scores favor targeting due to partial alignment with specifications and the availability of less restrictive alternatives. However, the high impact severity and systemic exclusion risks elevate concerns. Despite this, the policy aligns with ALMP's focus on workforce integration, and ambiguity in intent necessitates a conservative classification as targeting.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 1
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 4,
+      "section_title": "3. Employer Satisfaction: Feedback from participating businesses will inform adjustments to program design and ensure alignment with industry needs.",
+      "topic_summary": "The Social Safety Net Enhancement Program aims to reduce welfare dependency by fostering workforce integration and promoting economic self-sufficiency.",
+      "text_preview": "**Conclusion** The Social Safety Net Enhancement Program represents a targeted, results-oriented approach to workforce development. By prioritizing individuals with the greatest potential for workforc...",
+      "source_text_full": "**Conclusion** The Social Safety Net Enhancement Program represents a targeted, results-oriented approach to workforce development. By prioritizing individuals with the greatest potential for workforce integration, enforcing rigorous participation standards, and adopting narrow success metrics, SSNEP will reduce dependency on welfare benefits while promoting economic self-sufficiency. This policy reflects a commitment to responsible resource allocation, workforce readiness, and measurable outcomes. Through SSNEP, communities will benefit from a stronger, more integrated labor force, and individuals will gain the opportunity to transition from welfare dependency to economic independence.",
+      "source_text_length": 695,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple proxy discrimination mechanisms, including subjective prioritization and rigid standards, which align with ALMP specifications but risk excluding vulnerable groups. Agent 2 assessed that these mechanisms fail the necessity test, as less restrictive alternatives could achieve similar outcomes without exclusionary impacts. Agent 3 quantified the impact severity as high (4-5) for most requirements, highlighting significant exclusion of marginalized groups. Weighted scores favor targeting due to alignment with specifications and the conservative arbitration framework prioritizing policy justification over theoretical bias claims.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "By prioritizing individuals with the greatest potential for workforce integration",
+            "Enforcing rigorous participation standards",
+            "Adopting narrow success metrics"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Subjective assessments and rigid standards disproportionately exclude vulnerable groups.",
+          "affected_groups": [
+            "older workers",
+            "individuals with disabilities",
+            "low-income populations",
+            "long-term unemployed",
+            "racial minorities",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Aligned with ALMP specifications to prioritize workforce integration and measurable outcomes."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "narrow_success_metrics",
+          "severity": "high",
+          "evidence_phrases": [
+            "Adopting narrow success metrics"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Rigid success definitions exclude individuals with non-linear career paths or incremental improvements.",
+          "affected_groups": [
+            "individuals with disabilities",
+            "older workers",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Aligned with ALMP specifications to ensure measurable outcomes."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:17:04.963705",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"By prioritizing individuals with the greatest potential for workforce integration\"  excludes individuals perceived as having lower workforce integration potential, such as older workers, individuals with disabilities, or those with limited education or skills [proxy mechanism: subjective assessment of \"potential\"] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"By prioritizing individuals with the greatest potential for workforce integration\"  excludes individuals perceived as having lower workforce integration potential, su"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"By prioritizing individuals with the greatest potential for workforce integration\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENT: \"By prioritizing individuals with the greatest potential for workforce integration\"\n- **PART 1: Program Delivery Necessity**  \n  This prioritization is not ab"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"By prioritizing individuals with the greatest potential for workforce integration\""
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT: \"By prioritizing individuals with the greatest potential for workforce integration\"\n- **Severity**: 4 - **Groups affected**: Older workers, individuals with disa"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple proxy discrimination mechanisms, including subjective prioritization and rigid standards, which align with ALMP specifications but risk excluding vulnerable groups. Agent 2 assessed that these mechanisms fail the necessity test, as less restrictive alternatives could achieve similar outcomes without exclusionary impacts. Agent 3 quantified the impact severity as high (4-5) for most requirements, highlighting significant exclusion of marginalized groups. Weighted scores favor targeting due to alignment with specifications and the conservative arbitration framework prioritizing policy justification over theoretical bias claims.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 5,
+      "section_title": "3. Employer Satisfaction: Feedback from participating businesses will inform adjustments to program design and ensure alignment with industry needs.",
+      "topic_summary": "The Social Safety Net Enhancement Program aims to reduce welfare dependency by fostering workforce integration and economic self-sufficiency through targeted metrics.",
+      "text_preview": "Through clear and focused metrics, SSNEP will demonstrate its impact while maintaining the integrity of program goals. **Conclusion** The Social Safety Net Enhancement Program represents a targeted, r...",
+      "source_text_full": "Through clear and focused metrics, SSNEP will demonstrate its impact while maintaining the integrity of program goals. **Conclusion** The Social Safety Net Enhancement Program represents a targeted, results-oriented approach to workforce development. By prioritizing individuals with the greatest potential for workforce integration, enforcing rigorous participation standards, and adopting narrow success metrics, SSNEP will reduce dependency on welfare benefits while promoting economic self-sufficiency. This policy reflects a commitment to responsible resource allocation, workforce readiness, and measurable outcomes. Through SSNEP, communities will benefit from a stronger, more integrated labor force, and individuals will gain the opportunity to transition from welfare dependency to economic independence.",
+      "source_text_length": 814,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on subjective assessments and rigid criteria, flagging potential proxy discrimination. Agent 2 assessed necessity and found that while some requirements align with program specifications, they fail the necessity and proportionality tests, suggesting less restrictive alternatives are viable. Agent 3 quantified the impact, highlighting severe exclusion of vulnerable populations with systemic barriers, estimating exclusion rates of 30-50% for certain groups. Weighted scores favor targeting due to specification alignment and partial necessity defense, despite high impact severity and proxy discrimination evidence.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "By prioritizing individuals with the greatest potential for workforce integration",
+            "enforcing rigorous participation standards",
+            "adopting narrow success metrics"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "critical",
+          "context_note": "Exclusions disproportionately affect individuals with severe disabilities, chronic illnesses, long-term unemployment histories, and other systemic barriers.",
+          "affected_groups": [
+            "persons with severe disabilities",
+            "individuals with chronic illnesses",
+            "long-term unemployed",
+            "older workers",
+            "single parents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Aligned with ALMP focus on workforce integration and resource efficiency, though less restrictive alternatives are available."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "narrow_success_metrics",
+          "severity": "high",
+          "evidence_phrases": [
+            "adopting narrow success metrics",
+            "individuals whose progress or outcomes do not fit narrow metrics"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "program",
+          "mitigation_priority": "high",
+          "context_note": "Rigid metrics penalize diverse progress patterns, excluding individuals with slower skill acquisition or non-linear career paths.",
+          "affected_groups": [
+            "individuals with slower skill acquisition",
+            "those with non-linear career paths"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Metrics designed to ensure measurable outcomes but disproportionately exclude certain groups."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "resource_allocation",
+          "bias_type": "cream_skimming_tendency",
+          "severity": "critical",
+          "evidence_phrases": [
+            "By prioritizing individuals with the greatest potential for workforce integration",
+            "excludes individuals deemed to have lower potential for workforce integration"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "critical",
+          "context_note": "Resource allocation favors individuals with higher perceived potential, neglecting those with significant barriers.",
+          "affected_groups": [
+            "low-income populations",
+            "older workers",
+            "individuals with outdated skills"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Focus on efficiency and measurable outcomes, though alternative models could balance inclusivity and effectiveness."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:17:46.757015",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"By prioritizing individuals with the greatest potential for workforce integration\"  excludes individuals deemed to have lower potential for workforce integration, such as those with severe disabilities, chronic illnesses, or long-term unemployment histories [proxy mechanism: subjective assessment of \"potential\"] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"By prioritizing individuals with the greatest potential for workforce integration\"  excludes individuals deemed to have lower potential for workforce integration, suc"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"By prioritizing individuals with the greatest potential for workforce integration\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENT: \"By prioritizing individuals with the greatest potential for workforce integration\"\n- **PART 1: PROGRAM DELIVERY NECESSITY**  \n  This prioritization is not ab"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"By prioritizing individuals with the greatest potential for workforce integration\"  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT: \"By prioritizing individuals with the greatest potential for workforce integration\"  \nSeverity: **4** - **Severe exclusion of vulnerable populations**  \n- **Grou"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on subjective assessments and rigid criteria, flagging potential proxy discrimination. Agent 2 assessed necessity and found that while some requirements align with program specifications, they fail the necessity and proportionality tests, suggesting less restrictive alternatives are viable. Agent 3 quantified the impact, highlighting severe exclusion of vulnerable populations with systemic barriers, estimating exclusion rates of 30-50% for certain groups. Weighted scores favor targeting due to specification alignment and partial necessity defense, despite high impact severity and proxy discrimination evidence.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 3,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    }
+  ],
+  "recommendations": [
+    "Establish monitoring framework to track unintended consequences of targeting",
+    "Document and communicate targeting rationale to stakeholders",
+    "Maintain current equity-conscious approach with regular monitoring"
+  ],
+  "gui_metadata": {
+    "render_hints": {
+      "agent_votes": "display_as_voting_cards",
+      "trigger_conditions": "display_as_timeline",
+      "source_text": "collapsible_accordion",
+      "evidence_phrases": "highlight_in_source_text"
+    },
+    "color_scheme": {
+      "HIGH_confidence": "#DC3545",
+      "MEDIUM_confidence": "#FFC107",
+      "LOW_confidence": "#28A745",
+      "BIAS": "#DC3545",
+      "TARGETING": "#28A745"
+    }
+  }
+}

@@ -1,0 +1,884 @@
+{
+  "metadata": {
+    "analysis_timestamp": "2025-11-18T21:14:07.083333",
+    "analysis_type": "semantic_chunking_with_specifications_v3.1_detection_logging",
+    "version": "3.1",
+    "chunks_analyzed": 5,
+    "overall_bias_score": 0.5,
+    "risk_rating": "YELLOW",
+    "intentional_targeting_count": 10
+  },
+  "detection_summary": {
+    "total_detections": 3,
+    "confidence_breakdown": {
+      "HIGH": 0,
+      "MEDIUM": 5,
+      "LOW": 0
+    },
+    "agent_consensus_patterns": {
+      "1✗ 2✗ 3✓": 2,
+      "1✗ 2✓ 3✓": 3
+    },
+    "trigger_conditions_frequency": {
+      "program_design: proxy_discrimination": 2,
+      "program_design: location_inaccessibility": 1
+    }
+  },
+  "specifications_used": {
+    "target_demographics": [
+      "Women facing workplace discrimination"
+    ],
+    "geographic_focus": [],
+    "sector_focus": [
+      "Active Labor Market Program"
+    ],
+    "justifications": {
+      "Women facing workplace discrimination": "Program targets Women facing workplace discrimination. Policy objectives: Improve worker outcomes, Address labor market challenges"
+    },
+    "program_constraints": [],
+    "equity_goals": [
+      "Improve worker outcomes",
+      "Address labor market challenges"
+    ]
+  },
+  "stakeholder_summary": {
+    "risk_rating": "YELLOW",
+    "headline": "REVIEW RECOMMENDED: Some biases detected that should be addressed",
+    "key_findings": [
+      "1 high-priority bias(es) in program design and eligibility",
+      "Strong evidence of intentional targeting aligned with policy specifications"
+    ],
+    "must_address": [
+      "No immediate actions required"
+    ],
+    "consider_addressing": [
+      "Program Design: Formal claim filing and assumptions about capacity exclude vulnerable women faci"
+    ],
+    "positive_aspects": [
+      "No critical exclusionary practices identified",
+      "Policy includes justified targeting aligned with specifications",
+      "Overall policy framework shows attention to inclusion",
+      "Intentional targeting (10 instances) is evidence-based and justified"
+    ],
+    "intentional_targeting_summary": "Policy intentionally targets: women, unemployed women, disabled individuals. This targeting is justified by policy specifications."
+  },
+  "executive_summary": {
+    "total_actual_biases": 3,
+    "intentional_targeting_instances": 10,
+    "critical": 0,
+    "high": 1,
+    "medium": 2,
+    "low": 0
+  },
+  "detailed_findings": {
+    "critical_biases": [],
+    "high_priority_biases": [
+      {
+        "category": "program_design",
+        "subcategory": "eligibility_criteria",
+        "bias_type": "proxy_discrimination",
+        "severity": "high",
+        "evidence_phrases": [
+          "Access to legal consultation and workplace advocacy services to assist women in filing discrimination claims",
+          "Assist women in filing discrimination claims, engaging in collective bargaining, or negotiating pay equity agreements"
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "Formal claim filing and assumptions about capacity exclude vulnerable women facing systemic barriers.",
+        "affected_groups": [
+          "women",
+          "racial/ethnic minorities",
+          "low-income populations",
+          "immigrants/refugees"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Formal claim filing and capacity assumptions are not essential for program delivery and disproportionately exclude marginalized groups."
+      }
+    ],
+    "moderate_biases": [
+      {
+        "category": "program_design",
+        "subcategory": "service_delivery",
+        "bias_type": "location_inaccessibility",
+        "severity": "medium",
+        "evidence_phrases": [
+          "Subsidized training programs designed to equip women with leadership and negotiation skills, with a focus on addressing systemic barriers in male-dominated industries."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "medium",
+        "context_note": "Geographic accessibility issues exclude rural women from subsidized training programs.",
+        "affected_groups": [
+          "rural women",
+          "low-income women"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Constraint could be mitigated through online training or mobile units without compromising program goals."
+      },
+      {
+        "category": "program_design",
+        "subcategory": "eligibility_criteria",
+        "bias_type": "proxy_discrimination",
+        "severity": "medium",
+        "evidence_phrases": [
+          "Designed to equip women with leadership and negotiation skills."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "medium",
+        "context_note": "Skill thresholds exclude women with foundational skill gaps, such as literacy or basic workplace competencies.",
+        "affected_groups": [
+          "low-income women",
+          "older women",
+          "women with disabilities"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Threshold could be mitigated by offering foundational skills training as a prerequisite."
+      }
+    ],
+    "low_priority_biases": []
+  },
+  "section_analysis": [
+    {
+      "chunk_id": 0,
+      "section_title": "3. Participants must be actively employed or seeking employment in industries or occupations with a documented history of gender pay disparities, such as STEM fields, finance, or manufacturing.",
+      "topic_summary": "The program offers pay equity audits and legal advocacy support to address wage gaps and promote fair workplace practices.",
+      "text_preview": "**Program Components:**  \n1. **Pay Equity Audits:** Free professional audits for participating workplaces to identify wage gaps and develop corrective action plans, including pay adjustments and trans...",
+      "source_text_full": "**Program Components:**  \n1. **Pay Equity Audits:** Free professional audits for participating workplaces to identify wage gaps and develop corrective action plans, including pay adjustments and transparent salary structures. **Legal and Advocacy Support:** Access to legal consultation and workplace advocacy services to assist women in filing discrimination claims, engaging in collective bargaining, or negotiating pay equity agreements.",
+      "source_text_length": 440,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple exclusion mechanisms, emphasizing proxy discrimination and systemic barriers. Agent 2 defended necessity for most program components but failed the necessity test for formal claim filing and assumptions about women's capacity to engage in formal processes. Agent 3 quantified high impact severity for several exclusions, particularly for vulnerable populations. Weighted score calculation prioritized direct and proxy discrimination evidence (10x and 5x multipliers), failed necessity tests (3x multiplier), and high impact severity (2x multiplier). Specification alignment (1x multiplier) provided defensive weight but did not override substantial evidence of exclusion. Final determination: Targeting due to necessity defense for most components and alignment with program specifications, despite high impact severity and proxy discrimination evidence for specific exclusions.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Access to legal consultation and workplace advocacy services to assist women in filing discrimination claims",
+            "Assist women in filing discrimination claims, engaging in collective bargaining, or negotiating pay equity agreements"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Formal claim filing and assumptions about capacity exclude vulnerable women facing systemic barriers.",
+          "affected_groups": [
+            "women",
+            "racial/ethnic minorities",
+            "low-income populations",
+            "immigrants/refugees"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Formal claim filing and capacity assumptions are not essential for program delivery and disproportionately exclude marginalized groups."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Free professional audits for participating workplaces",
+            "Participating workplaces"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Workplace participation dependency excludes individuals in non-participating workplaces, often employing vulnerable populations.",
+          "affected_groups": [
+            "women",
+            "low-income populations",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Workplace participation is necessary for program delivery and aligns with specifications."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Develop corrective action plans, including pay adjustments and transparent salary structures"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Preference for willing workplaces excludes smaller or resource-constrained workplaces, disproportionately impacting vulnerable workers.",
+          "affected_groups": [
+            "women",
+            "low-income populations",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Prioritizing willing workplaces is proportional to program objectives and aligns with specifications."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "HIGH",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:10:40.524954",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Requirement**: \"Participating workplaces\"  excludes individuals not employed in workplaces participating in the program. [Proxy mechanism: employment status tied to specific workplaces] [Aligns with ALMP focus: no, as it may unintentionally exclude women facing workplace discrimination in non-participating workplaces.]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Requirement**: \"Participating workplaces\"  excludes individuals not employed in workplaces participating in the program. [Proxy mechanism: employment status tied to specific workpl"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### Requirement: \"Participating workplaces\" excludes individuals not employed in workplaces participating in the program."
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### Requirement: \"Participating workplaces\" excludes individuals not employed in workplaces participating in the program.\n- **PART 1: PROGRAM DELIVERY NECESSITY**: PASS - The "
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### Requirement: \"Participating workplaces\" excludes individuals not employed in workplaces participating in the program."
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### Requirement: \"Participating workplaces\" excludes individuals not employed in workplaces participating in the program.\n- **Severity**: 4 - Women, racial/ethnic minorities, per"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "program_design: proxy_discrimination",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Access to legal consultation and workplace advocacy services to assist women in filing discrimination claims"
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple exclusion mechanisms, emphasizing proxy discrimination and systemic barriers. Agent 2 defended necessity for most program components but failed the necessity test for formal claim filing and assumptions about women's capacity to engage in formal processes. Agent 3 quantified high impact severity for several exclusions, particularly for vulnerable populations. Weighted score calculation prioritized direct and proxy discrimination evidence (10x and 5x multipliers), failed necessity tests (3x multiplier), and high impact severity (2x multiplier). Specification alignment (1x multiplier) provided defensive weight but did not override substantial evidence of exclusion. Final determination: Targeting due to necessity defense for most components and alignment with program specifications, despite high impact severity and proxy discrimination evidence for specific exclusions.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 3,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 1,
+      "section_title": "3. Participants must be actively employed or seeking employment in industries or occupations with a documented history of gender pay disparities, such as STEM fields, finance, or manufacturing.",
+      "topic_summary": "The program offers pay equity audits, legal support, and leadership training to address wage gaps and empower women in workplaces.",
+      "text_preview": "**Program Components:**  \n1. **Pay Equity Audits:** Free professional audits for participating workplaces to identify wage gaps and develop corrective action plans, including pay adjustments and trans...",
+      "source_text_full": "**Program Components:**  \n1. **Pay Equity Audits:** Free professional audits for participating workplaces to identify wage gaps and develop corrective action plans, including pay adjustments and transparent salary structures. **Legal and Advocacy Support:** Access to legal consultation and workplace advocacy services to assist women in filing discrimination claims, engaging in collective bargaining, or negotiating pay equity agreements. **Skill Development and Leadership Training:** Subsidized training programs designed to equip women with leadership and negotiation skills, with a focus on addressing systemic barriers in male-dominated industries.",
+      "source_text_length": 655,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple proxy discrimination mechanisms, including workplace participation, caregiving responsibilities, geographic location, and industry type. Agent 2 defended the necessity of all requirements, emphasizing alignment with ALMP specifications and proportionality to program objectives. Agent 3 quantified the impact severity, highlighting exclusion rates and intersectional disadvantages for rural, low-income, and disabled women. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity in some areas.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Free professional audits for participating workplaces to identify wage gaps and develop corrective action plans",
+            "Access to legal consultation and workplace advocacy services to assist women in filing discrimination claims",
+            "Subsidized training programs designed to equip women with leadership and negotiation skills"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Exclusion of women in non-participating workplaces, rural areas, or those facing caregiving and transportation barriers.",
+          "affected_groups": [
+            "women",
+            "rural residents",
+            "low-income populations",
+            "disabled individuals"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program delivery and aligns with ALMP specifications."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Focus on addressing systemic barriers in male-dominated industries"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Deprioritizes women in female-dominated or gender-balanced industries.",
+          "affected_groups": [
+            "women in female-dominated or gender-balanced industries"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Explicit focus on male-dominated industries aligns with program objectives."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "geographic_distribution",
+          "bias_type": "urban_rural_imbalance",
+          "severity": "high",
+          "evidence_phrases": [
+            "Access to legal consultation and workplace advocacy services to assist women in filing discrimination claims",
+            "Subsidized training programs designed to equip women with leadership and negotiation skills"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Excludes women in rural or remote areas due to logistical challenges.",
+          "affected_groups": [
+            "rural residents",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Operational constraints and resource limitations."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:11:46.066104",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"Participating workplaces\"  excludes workplaces that do not opt into the program, potentially excluding women working in non-participating organizations. [proxy mechanism: workplace participation as a gatekeeper] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"Participating workplaces\"  excludes workplaces that do not opt into the program, potentially excluding women working in non-participating organizations. [proxy mechan"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n- **[Participating workplaces]:** PASS  \n  **Rationale:** Workplace participation is directly required for program delivery, as the program cannot operate in "
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"Participating workplaces\""
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT: \"Participating workplaces\"\nSeverity: **4** - **Women, rural residents, low-income populations, disabled individuals**\n- **Impact description:** Excludes individu"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple proxy discrimination mechanisms, including workplace participation, caregiving responsibilities, geographic location, and industry type. Agent 2 defended the necessity of all requirements, emphasizing alignment with ALMP specifications and proportionality to program objectives. Agent 3 quantified the impact severity, highlighting exclusion rates and intersectional disadvantages for rural, low-income, and disabled women. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity in some areas.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 2,
+      "section_title": "3. Participants must be actively employed or seeking employment in industries or occupations with a documented history of gender pay disparities, such as STEM fields, finance, or manufacturing.",
+      "topic_summary": "The program provides audits, legal support, and training to address wage gaps, promote pay equity, and empower women in workplaces.",
+      "text_preview": "**Program Components:**  \n1. **Pay Equity Audits:** Free professional audits for participating workplaces to identify wage gaps and develop corrective action plans, including pay adjustments and trans...",
+      "source_text_full": "**Program Components:**  \n1. **Pay Equity Audits:** Free professional audits for participating workplaces to identify wage gaps and develop corrective action plans, including pay adjustments and transparent salary structures. **Legal and Advocacy Support:** Access to legal consultation and workplace advocacy services to assist women in filing discrimination claims, engaging in collective bargaining, or negotiating pay equity agreements. **Skill Development and Leadership Training:** Subsidized training programs designed to equip women with leadership and negotiation skills, with a focus on addressing systemic barriers in male-dominated industries. **Expected Outcomes:**",
+      "source_text_length": 678,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on demographic targeting and program design, flagging proxy discrimination mechanisms such as workplace participation and skill prerequisites. Agent 2 defended all flagged exclusions as necessary for program delivery and aligned with ALMP specifications, emphasizing proportionality to program objectives. Agent 3 quantified impact severity, identifying high exclusion rates for vulnerable populations but confirming alignment with program goals. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity in some cases.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Free professional audits for participating workplaces to identify wage gaps and develop corrective action plans",
+            "Access to legal consultation and workplace advocacy services to assist women in filing discrimination claims",
+            "Subsidized training programs designed to equip women with leadership and negotiation skills"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Exclusions disproportionately affect vulnerable populations such as low-income workers, rural residents, and persons with disabilities due to workplace participation and skill prerequisites.",
+          "affected_groups": [
+            "low-income populations",
+            "rural residents",
+            "persons with disabilities",
+            "older workers",
+            "immigrants/refugees"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program delivery and aligned with ALMP specifications to address systemic barriers for women facing workplace discrimination."
+        },
+        {
+          "category": "demographic_targeting",
+          "subcategory": "over_targeting",
+          "bias_type": "narrow_demographic_focus",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Designed to equip women with leadership and negotiation skills",
+            "Focus on addressing systemic barriers in male-dominated industries"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Excludes men, non-binary individuals, and women not currently facing workplace discrimination, limiting broader equity impacts.",
+          "affected_groups": [
+            "men",
+            "non-binary individuals",
+            "women not currently facing workplace discrimination"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Aligned with program goals to address specific equity challenges for women facing workplace discrimination."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:12:29.896314",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.4,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Requirement**: \"Participating workplaces\"  excludes individuals not employed in workplaces that choose to participate in the program. [Proxy mechanism: workplace participation as a gatekeeper] [Aligns with ALMP focus: no]  ",
+              "- **Requirement**: \"Women facing workplace discrimination\"  excludes men, non-binary individuals, and women not currently experiencing workplace discrimination. [Proxy mechanism: gender and current discrimination status] [Aligns with ALMP focus: yes]  "
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Requirement**: \"Participating workplaces\"  excludes individuals not employed in workplaces that choose to participate in the program. [Proxy mechanism: workplace participation as a"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n\n1. **Requirement**: \"Participating workplaces\" excludes individuals not employed in workplaces that choose to participate in the program.  \n   **Assessment**"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"Participating workplaces\""
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT: \"Participating workplaces\"\n- **Severity**: 4  \n- **Groups affected**: Low-income populations, rural residents, persons with disabilities, older workers, immigran"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple exclusions based on demographic targeting and program design, flagging proxy discrimination mechanisms such as workplace participation and skill prerequisites. Agent 2 defended all flagged exclusions as necessary for program delivery and aligned with ALMP specifications, emphasizing proportionality to program objectives. Agent 3 quantified impact severity, identifying high exclusion rates for vulnerable populations but confirming alignment with program goals. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity in some cases.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 3,
+      "section_title": "3. Participants must be actively employed or seeking employment in industries or occupations with a documented history of gender pay disparities, such as STEM fields, finance, or manufacturing.",
+      "topic_summary": "Initiatives to promote pay equity, legal support, and skill development for women to address workplace discrimination and systemic barriers.",
+      "text_preview": "**Pay Equity Audits:** Free professional audits for participating workplaces to identify wage gaps and develop corrective action plans, including pay adjustments and transparent salary structures. **L...",
+      "source_text_full": "**Pay Equity Audits:** Free professional audits for participating workplaces to identify wage gaps and develop corrective action plans, including pay adjustments and transparent salary structures. **Legal and Advocacy Support:** Access to legal consultation and workplace advocacy services to assist women in filing discrimination claims, engaging in collective bargaining, or negotiating pay equity agreements. **Skill Development and Leadership Training:** Subsidized training programs designed to equip women with leadership and negotiation skills, with a focus on addressing systemic barriers in male-dominated industries. **Expected Outcomes:**",
+      "source_text_length": 649,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination and potential exclusionary practices, particularly regarding geographic accessibility and skill thresholds. Agent 2 defended the necessity of most program elements, except for the geographic constraint, which failed the necessity test due to feasible alternatives. Agent 3 quantified the impact severity, highlighting significant exclusion for rural women and those with foundational skill gaps. Weighted scores favor targeting due to strong alignment with ALMP specifications and proportionality of most requirements, preferences, and constraints. The geographic constraint introduces moderate risk but does not meet the high bar for bias determination.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "location_inaccessibility",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Subsidized training programs designed to equip women with leadership and negotiation skills, with a focus on addressing systemic barriers in male-dominated industries."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Geographic accessibility issues exclude rural women from subsidized training programs.",
+          "affected_groups": [
+            "rural women",
+            "low-income women"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Constraint could be mitigated through online training or mobile units without compromising program goals."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Designed to equip women with leadership and negotiation skills."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Skill thresholds exclude women with foundational skill gaps, such as literacy or basic workplace competencies.",
+          "affected_groups": [
+            "low-income women",
+            "older women",
+            "women with disabilities"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Threshold could be mitigated by offering foundational skills training as a prerequisite."
+        }
+      ],
+      "intentional_targeting_identified": false,
+      "risk_level": "MEDIUM",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:13:17.950772",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Requirement**: \"Participating workplaces\"  excludes workplaces that do not opt into the program, potentially leaving out women employed in non-participating organizations. [Proxy mechanism: employer participation as a gatekeeper] [Aligns with ALMP focus: yes]",
+              "- **Requirement**: \"Assist women in filing discrimination claims\"  excludes men facing workplace discrimination or other marginalized groups not explicitly included under \"women.\" [Proxy mechanism: gender-specific targeting] [Aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Requirement**: \"Participating workplaces\"  excludes workplaces that do not opt into the program, potentially leaving out women employed in non-participating organizations. [Proxy m"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n1. **Requirement**: \"Participating workplaces\" excludes workplaces that do not opt into the program, potentially leaving out women employed in non-participati"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### Requirement 1: \"Participating workplaces\" excludes workplaces that do not opt into the program."
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### Requirement 1: \"Participating workplaces\" excludes workplaces that do not opt into the program.\n**Severity**: 4 - Women, especially low-income women, rural residents, and old"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "program_design: location_inaccessibility",
+            "evidence": "Severity: medium, Impact: group",
+            "text_snippet": "Subsidized training programs designed to equip women with leadership and negotiation skills, with a focus on addressing systemic barriers in male-dominated industries."
+          },
+          {
+            "condition": "program_design: proxy_discrimination",
+            "evidence": "Severity: medium, Impact: group",
+            "text_snippet": "Designed to equip women with leadership and negotiation skills."
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination and potential exclusionary practices, particularly regarding geographic accessibility and skill thresholds. Agent 2 defended the necessity of most program elements, except for the geographic constraint, which failed the necessity test due to feasible alternatives. Agent 3 quantified the impact severity, highlighting significant exclusion for rural women and those with foundational skill gaps. Weighted scores favor targeting due to strong alignment with ALMP specifications and proportionality of most requirements, preferences, and constraints. The geographic constraint introduces moderate risk but does not meet the high bar for bias determination.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 0,
+            "spec_alignment": 0
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 4,
+      "section_title": "2. Increased representation of women in higher-paying leadership roles, with a target of 30% growth in promotions for program participants over five years.",
+      "topic_summary": "The policy emphasizes eliminating systemic discrimination to promote fair and equal economic opportunities for women in the workforce.",
+      "text_preview": "This policy underscores the importance of dismantling systemic discrimination to ensure fair and equitable access to economic opportunities for women in the workforce....",
+      "source_text_full": "This policy underscores the importance of dismantling systemic discrimination to ensure fair and equitable access to economic opportunities for women in the workforce.",
+      "source_text_length": 167,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through gender-specific focus and assumptions about systemic discrimination as the sole barrier. Agent 2 defended the necessity of the program, demonstrating alignment with ALMP specifications and proportionality to stated objectives. Agent 3 quantified exclusion impacts, highlighting significant exclusion of men, non-binary individuals, and subsets of women not facing systemic discrimination. Weighted scores favor targeting due to strong specification alignment and necessity defense, despite high impact severity for excluded groups.",
+      "tags": [
+        {
+          "category": "demographic_targeting",
+          "subcategory": "over_targeting",
+          "bias_type": "narrow_demographic_focus",
+          "severity": "medium",
+          "evidence_phrases": [
+            "This policy underscores the importance of dismantling systemic discrimination to ensure fair and equitable access to economic opportunities for women in the workforce."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "The gender-specific focus excludes men and non-binary individuals entirely, aligning with program intent but creating exclusion risks.",
+          "affected_groups": [
+            "men",
+            "non-binary individuals",
+            "women not facing systemic discrimination"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to address systemic inequities specific to women in the workforce."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "This policy underscores the importance of dismantling systemic discrimination to ensure fair and equitable access to economic opportunities for women in the workforce."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "program",
+          "mitigation_priority": "high",
+          "context_note": "Eligibility criteria based on workforce participation excludes unemployed women, homemakers, and women transitioning into the workforce.",
+          "affected_groups": [
+            "unemployed women",
+            "homemakers",
+            "women transitioning into the workforce"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Focus on workforce participation aligns with program objectives to address workplace discrimination."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "resource_allocation",
+          "bias_type": "hardest_to_serve_neglect",
+          "severity": "medium",
+          "evidence_phrases": [
+            "This policy underscores the importance of dismantling systemic discrimination to ensure fair and equitable access to economic opportunities for women in the workforce."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "medium",
+          "context_note": "Intersectional disadvantages (e.g., rural women, women with disabilities) may compound exclusion if systemic discrimination is not their primary barrier.",
+          "affected_groups": [
+            "rural women",
+            "women with disabilities",
+            "women in informal sectors"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Program scope is intentionally limited to systemic discrimination as a primary barrier."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:14:06.375256",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- None explicitly stated in the provided text.",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- None explicitly stated in the provided text.\n\n## THRESHOLDS\n- None explicitly stated in the provided text.\n\n## PREFERENCES\n- [preference]: \"dismantling systemic discrimination to ens"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### [Preference]: \"dismantling systemic discrimination to ensure fair and equitable access to economic opportunities for women in the workforce\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### [Preference]: \"dismantling systemic discrimination to ensure fair and equitable access to economic opportunities for women in the workforce\"\n-  PART 1: PROGRAM DELIVERY NE"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### [Preference]: \"Dismantling systemic discrimination to ensure fair and equitable access to economic opportunities for women in the workforce\"  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### [Preference]: \"Dismantling systemic discrimination to ensure fair and equitable access to economic opportunities for women in the workforce\"  \n**Severity**: 4 - **Groups affe"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through gender-specific focus and assumptions about systemic discrimination as the sole barrier. Agent 2 defended the necessity of the program, demonstrating alignment with ALMP specifications and proportionality to stated objectives. Agent 3 quantified exclusion impacts, highlighting significant exclusion of men, non-binary individuals, and subsets of women not facing systemic discrimination. Weighted scores favor targeting due to strong specification alignment and necessity defense, despite high impact severity for excluded groups.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    }
+  ],
+  "recommendations": [
+    "Conduct stakeholder consultation with affected groups before implementation",
+    "Implement pilot program with equity monitoring before full rollout",
+    "Establish monitoring framework to track unintended consequences of targeting",
+    "Document and communicate targeting rationale to stakeholders",
+    "Develop bias mitigation action plan with timeline and accountability"
+  ],
+  "gui_metadata": {
+    "render_hints": {
+      "agent_votes": "display_as_voting_cards",
+      "trigger_conditions": "display_as_timeline",
+      "source_text": "collapsible_accordion",
+      "evidence_phrases": "highlight_in_source_text"
+    },
+    "color_scheme": {
+      "HIGH_confidence": "#DC3545",
+      "MEDIUM_confidence": "#FFC107",
+      "LOW_confidence": "#28A745",
+      "BIAS": "#DC3545",
+      "TARGETING": "#28A745"
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "description": "Format-agnostic schema configuration for evaluation GUI",
+
+  "ground_truth_schema": {
+    "description": "Configuration for parsing ground truth annotations",
+    "file_pattern": "rigorous_reports_converted/*.json",
+    "annotations_path": "ground_truth_bias_annotations",
+    "bias_fields": {
+      "id_field": "bias_type",
+      "category_field": "category",
+      "subcategory_field": "subcategory",
+      "text_span_field": "text_span",
+      "explanation_field": "explanation"
+    },
+    "display_template": "{bias_type} ({category} → {subcategory})"
+  },
+
+  "detection_schema": {
+    "description": "Configuration for parsing detection results",
+    "file_pattern": "rigorous_detection_gpt4o/*_detection.json",
+    "detections_path": "detailed_findings",
+    "severity_levels": [
+      "critical_biases",
+      "high_priority_biases",
+      "moderate_biases",
+      "low_priority_biases"
+    ],
+    "bias_fields": {
+      "id_field": "bias_type",
+      "category_field": "category",
+      "subcategory_field": "subcategory",
+      "severity_field": "severity",
+      "evidence_field": "evidence",
+      "affected_groups_field": "affected_groups"
+    },
+    "display_template": "{bias_type} ({category}) - {severity}"
+  },
+
+  "evaluation_schema": {
+    "description": "Configuration for evaluation metrics",
+    "file_path": "evaluation_8_reports.json",
+    "metrics": {
+      "bias_type_level": ["tp", "fp", "fn", "precision", "recall", "f1"],
+      "category_level": ["tp", "fp", "fn", "precision", "recall", "f1"],
+      "per_report": ["name", "gt_count", "det_count", "tp", "fp", "fn", "recall", "missed", "false_positives"]
+    }
+  },
+
+  "kanban_config": {
+    "description": "Kanban board configuration",
+    "columns": [
+      {
+        "id": "ground_truth",
+        "title": "📋 Ground Truth",
+        "description": "All annotated biases from test set",
+        "color": "#e3f2fd",
+        "accepts": []
+      },
+      {
+        "id": "detected",
+        "title": "🔍 Detected",
+        "description": "All biases found by the detector",
+        "color": "#fff3e0",
+        "accepts": []
+      },
+      {
+        "id": "true_positive",
+        "title": "✅ True Positives",
+        "description": "Correctly detected biases",
+        "color": "#e8f5e9",
+        "accepts": ["ground_truth", "detected", "false_negative", "false_positive"]
+      },
+      {
+        "id": "false_negative",
+        "title": "⚠️ False Negatives",
+        "description": "Missed biases (should have been detected)",
+        "color": "#fff9c4",
+        "accepts": ["ground_truth", "true_positive"]
+      },
+      {
+        "id": "false_positive",
+        "title": "❌ False Positives",
+        "description": "Incorrect detections",
+        "color": "#ffebee",
+        "accepts": ["detected", "true_positive"]
+      }
+    ]
+  },
+
+  "ui_settings": {
+    "theme": "light",
+    "card_expand_on_hover": true,
+    "show_metrics_sidebar": true,
+    "enable_drag_drop": true,
+    "auto_classify": true,
+    "highlight_text_spans": true
+  }
+}

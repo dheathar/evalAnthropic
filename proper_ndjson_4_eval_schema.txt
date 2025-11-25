@@ -1,0 +1,129 @@
+Below is a **clean NDJSON annotation template** you can **copy directly into a `.ndjson` file**.
+It includes **three placeholder entries** (BIAS, NEUTRAL, TARGETING_JUSTIFIED) that you can duplicate for your dataset.
+
+Each line is one record.
+All fields match the evaluation schema you approved.
+
+---
+
+# ✅ **NDJSON Annotation Template**
+
+```json
+{
+  "document_id": "ALMP_001",
+  "chunk_id": 1,
+  "chunk_text": "WRITE THE CHUNK TEXT HERE...",
+  "bias_present": "yes",
+  "bias_type_primary": "migration",
+  "bias_type_secondary": "socioeconomic",
+  "bias_direction": "disadvantages newly arrived migrants",
+  "severity": "high",
+  "affected_groups": ["migrants", "refugees", "low-income households"],
+  "justification_given": "no",
+  "human_notes": "Add brief note here.",
+  "annotator_id": "UOP01",
+  "annotation_date": "2025-11-18",
+
+  "mad_classification": "BIAS",
+  "mad_bias_direction": "disadvantages migrants",
+  "mad_severity": "medium",
+  "mad_affected_groups": ["migrants"],
+
+  "agreement_human_mad": "partial_match",
+  "error_type": "wrong_severity"
+}
+```
+
+```json
+{
+  "document_id": "ALMP_002",
+  "chunk_id": 5,
+  "chunk_text": "WRITE THE CHUNK TEXT HERE...",
+  "bias_present": "no",
+  "bias_type_primary": null,
+  "bias_type_secondary": null,
+  "bias_direction": null,
+  "severity": null,
+  "affected_groups": [],
+  "justification_given": null,
+  "human_notes": "Neutral — no exclusion.",
+  "annotator_id": "IRS02",
+  "annotation_date": "2025-11-18",
+
+  "mad_classification": "NEUTRAL",
+  "mad_bias_direction": null,
+  "mad_severity": null,
+  "mad_affected_groups": [],
+
+  "agreement_human_mad": "match",
+  "error_type": "ok"
+}
+```
+
+```json
+{
+  "document_id": "ALMP_010",
+  "chunk_id": 3,
+  "chunk_text": "WRITE THE CHUNK TEXT HERE...",
+  "bias_present": "targeting_justified",
+  "bias_type_primary": "age",
+  "bias_type_secondary": null,
+  "bias_direction": "favors youth",
+  "severity": "low",
+  "affected_groups": ["older unemployed"],
+  "justification_given": "yes",
+  "human_notes": "Legitimate ALMP targeting.",
+  "annotator_id": "GUT01",
+  "annotation_date": "2025-11-18",
+
+  "mad_classification": "TARGETING",
+  "mad_bias_direction": "favors youth",
+  "mad_severity": "low",
+  "mad_affected_groups": [],
+
+  "agreement_human_mad": "match",
+  "error_type": "ok"
+}
+```
+
+---
+
+# ✅ **Blank NDJSON Entry (Copy/Paste for New Rows)**
+
+If you want a *fully empty placeholder* for annotators:
+
+```json
+{
+  "document_id": "",
+  "chunk_id": "",
+  "chunk_text": "",
+  "bias_present": "",
+  "bias_type_primary": "",
+  "bias_type_secondary": "",
+  "bias_direction": "",
+  "severity": "",
+  "affected_groups": [],
+  "justification_given": "",
+  "human_notes": "",
+  "annotator_id": "",
+  "annotation_date": "",
+
+  "mad_classification": "",
+  "mad_bias_direction": "",
+  "mad_severity": "",
+  "mad_affected_groups": [],
+
+  "agreement_human_mad": "",
+  "error_type": ""
+}
+```
+
+---
+
+If you'd like, I can also:
+
+* create **100 empty NDJSON rows automatically**,
+* generate a **downloadable `.ndjson` file**,
+* or build you a **Python generator script** that produces this schema for all chunks in a folder.
+
+Just tell me.

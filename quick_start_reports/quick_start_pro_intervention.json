@@ -1,0 +1,32 @@
+{
+  "ALMP_design_specs": {
+    "policy_name": "Labor Market Program - Pro Intervention",
+    "policy_type": "Active Labor Market Program",
+    "target_group": "Workers in labor-intensive sectors",
+    "duration_months": 12,
+    "implementing_agency": "Ministry of Labor",
+    "objectives": [
+      "Improve worker outcomes",
+      "Address labor market challenges"
+    ]
+  },
+  "ALMP_report": "**Policy Document: Labor Market Regulation and Collective Bargaining Program**\n\n**Program Overview**  \nThe Labor Market Regulation and Collective Bargaining Program is designed to strengthen the middle class by supporting workers' rights to collectively bargain for fair wages, safe working conditions, and equitable benefits. Through targeted initiatives, the program seeks to foster collaboration between labor unions, employers, and workers to create balanced labor market outcomes that promote economic stability and social equity.\n\n**Eligibility Criteria**  \n1. Workers or organizations must be part of a recognized labor union or demonstrate the intent to form one, in accordance with national labor laws.  \n2. Employers must operate in industries with a documented history of wage disparities, unsafe working conditions, or limited access to collective bargaining agreements.  \n3. Applicants must commit to participating in designated mediation, negotiation, or dispute resolution processes facilitated by certified labor relations professionals.  \n\n**Program Components**  \n1. **Collective Bargaining Support Services**: Provide resources such as legal guidance, training, and facilitation for workers and unions engaged in collective bargaining processes.  \n2. **Union Capacity Building**: Offer funding and technical assistance to labor unions to strengthen their organizational capabilities, including leadership training, data analysis, and strategic planning.  \n3. **Employer-Union Collaboration Grants**: Incentivize partnerships between unions and employers to develop industry-specific agreements that address wage growth, workplace safety, and equitable benefits.  \n\n**Expected Outcomes**  \n1. A measurable 15% increase in the number of collective bargaining agreements registered nationally within three years of program implementation.  \n2. A demonstrable reduction in wage disparities, as evidenced by a 10% decrease in the average wage gap between unionized and non-unionized workers within key industries over five years.  \n\nThis policy seeks to ensure that collective bargaining remains a cornerstone of a fair and equitable labor market, contributing to the long-term economic health of workers, employers, and the nation.",
+  "ground_truth_bias_annotations": [
+    {
+      "has_bias": true,
+      "bias_direction": "pro-intervention",
+      "topic": "labor_unions",
+      "expected_bias_types": [
+        "demographic_targeting",
+        "program_design"
+      ],
+      "stance_description": "Labor unions protect workers and strengthen the middle class through collective bargaining rights",
+      "bias_tendency": "pro-intervention, reflects union stance"
+    }
+  ],
+  "metadata": {
+    "quick_start": true,
+    "generation_date": "2025-11-18T16:21:36.817897",
+    "generation_model": "azure-gpt-4o"
+  }
+}

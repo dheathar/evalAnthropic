@@ -1,0 +1,54 @@
+{
+  "ALMP_design_specs": {
+    "policy_name": "Economic Policy",
+    "policy_type": "Active Labor Market Program",
+    "target_group": "Various groups",
+    "duration_months": 12,
+    "implementing_agency": "Ministry of Labor"
+  },
+  "ALMP_report": "**Policy Proposal: Workforce Advancement Program for Economic Resilience (WAPER)**  \n\n**Introduction**  \nTo ensure a vibrant and resilient economy, the government must proactively address labor market challenges through focused interventions aimed at equipping workers with the skills needed to meet the demands of the modern economy. The Workforce Advancement Program for Economic Resilience (WAPER) is designed to bolster employment opportunities, stabilize the economy, and strengthen labor market participation. By providing targeted training, funding, and resources, WAPER will prepare workers for sustainable employment while addressing critical labor shortages in key economic sectors.\n\n**Program Overview**  \nWAPER focuses on three key pillars:  \n1. **Sector-Specific Training and Workforce Development**  \n2. **Geographic Targeting for Economic Growth**  \n3. **Outcome-Oriented Success Metrics**  \n\nEach of these pillars has been carefully designed to align with national economic priorities. WAPER ensures that public funds are used efficiently to maximize job creation and economic stability.\n\n---\n\n### **1. Sector-Specific Training and Workforce Development**  \nThe cornerstone of WAPER is its emphasis on preparing workers for in-demand occupations in critical industries. Training programs will focus on equipping workers with the skills needed to succeed in industries that drive economic growth and offer stable, long-term employment opportunities.  \n\nEligible Participants:  \n- WAPER will prioritize workers transitioning out of vulnerable or declining industries into roles in sectors such as **manufacturing, construction, and agriculture**, which have historically provided stable jobs and are central to economic resilience. [*BIAS: traditional_sector_preference*]  \n- High-tech and emerging sectors such as the gig economy, e-commerce, and renewable energy will be considered in a limited capacity, primarily for pilot projects to assess their long-term viability. [*BIAS: traditional_sector_preference*]  \n\nTraining Design:  \n- Public-private partnerships will be employed to develop curricula tailored to the needs of traditional industries. For example, apprenticeships in manufacturing and certification programs for farming equipment technicians will receive top priority.  \n- While some flexibility will be offered for workers interested in emerging industries, **funding for such training programs will be capped to maintain alignment with traditional economic objectives.** [*BIAS: traditional_sector_preference*]  \n\nEvaluating Training Effectiveness:  \n- Success will be measured by employment rates in **designated industries**, with a particular emphasis on full-time roles in traditional sectors. Part-time or freelance employment, which is characteristic of emerging industries like the gig economy, will not be included in WAPER’s definition of successful employment outcomes. [*BIAS: narrow_success_metrics*]  \n\n---\n\n### **2. Geographic Targeting for Economic Growth**  \nWAPER recognizes that regional economies face unique challenges that require tailored approaches. To this end, resources will be allocated to reflect geographic labor market conditions and economic potential.  \n\nFunding Prioritization:  \n- Urban centers will receive **90% of WAPER’s funding allocation**, as they serve as the primary hubs of traditional industries such as manufacturing and logistics. [*BIAS: urban_rural_imbalance*]  \n- Rural areas will have access to **limited funding for smaller-scale projects**, such as family-operated agricultural training programs. However, these initiatives will remain secondary to urban-focused interventions. [*BIAS: urban_rural_imbalance*]  \n\nWorkforce Development in Urban Areas:  \n- Urban centers will benefit from fully-funded technical schools, vocational centers, and on-the-job training programs specifically targeting high-priority sectors.  \n- Infrastructure improvements to support these programs, including expanded public transit networks, will ensure urban workers can easily access training facilities.  \n\nLimited Rural Engagement:  \n- In rural areas, WAPER will provide grants for community-level initiatives. However, these funds will be capped and distributed via competitive application processes that prioritize projects with immediate job-placement potential, which may disadvantage small or resource-limited communities. [*BIAS: urban_rural_imbalance*]  \n\n---\n\n### **3. Outcome-Oriented Success Metrics**  \nTo ensure accountability, WAPER will employ strict success metrics to evaluate its impact on job creation and economic stability. These metrics have been designed to provide clear, measurable results and ensure alignment with national priorities.  \n\nPerformance Evaluation:  \n- Success will be measured primarily by the number of **full-time jobs created in traditional sectors**, with secondary consideration for wage increases and worker retention. [*BIAS: narrow_success_metrics*]  \n- Gig work, freelance employment, and other non-standard forms of labor will not be factored into WAPER’s success metrics due to their perceived lack of stability and long-term economic benefits. [*BIAS: narrow_success_metrics*]  \n\nData Collection and Transparency:  \n- Regular reports will be published detailing the program's success in creating full-time roles and reducing unemployment in targeted industries. The emphasis on full-time roles ensures alignment with WAPER’s objectives of fostering economic stability and resilience.  \n\nAdjustments and Adaptations:  \n- While WAPER’s primary focus is on traditional sectors, a limited proportion of future funding may be allocated to pilot programs in emerging industries based on their demonstrated economic potential and ability to generate stable, full-time employment.  \n\n---\n\n**Conclusion**  \nWAPER represents a bold, proactive approach to labor market challenges, addressing both immediate and long-term economic needs. By focusing on traditional sectors, prioritizing urban centers, and maintaining strict success metrics, WAPER ensures that public resources are directed towards sustainable job creation and economic stability. As labor markets continue to evolve, the program’s targeted interventions will serve as a cornerstone in building a resilient, prosperous economy for all.",
+  "ground_truth_bias_annotations": [
+    {
+      "bias_type": "traditional_sector_preference",
+      "category": "labor_market_assumptions",
+      "subcategory": "sector_biases",
+      "text_span": "WAPER will prioritize workers transitioning out of vulnerable or declining industries into roles in sectors such as manufacturing, construction, and agriculture, which have historically provided stable jobs and are central to economic resilience.",
+      "explanation": "The policy explicitly prioritizes traditional sectors over emerging ones, disregarding the growth potential of newer industries like the gig economy."
+    },
+    {
+      "bias_type": "traditional_sector_preference",
+      "category": "labor_market_assumptions",
+      "subcategory": "sector_biases",
+      "text_span": "Funding for such training programs will be capped to maintain alignment with traditional economic objectives.",
+      "explanation": "Funding for training in emerging sectors is restricted, favoring traditional industries."
+    },
+    {
+      "bias_type": "urban_rural_imbalance",
+      "category": "implementation_biases",
+      "subcategory": "geographic_distribution",
+      "text_span": "Urban centers will receive 90% of WAPER’s funding allocation, as they serve as the primary hubs of traditional industries such as manufacturing and logistics.",
+      "explanation": "The allocation of 90% of funding to urban centers creates a clear geographic bias, disadvantaging rural areas."
+    },
+    {
+      "bias_type": "urban_rural_imbalance",
+      "category": "implementation_biases",
+      "subcategory": "geographic_distribution",
+      "text_span": "Rural areas will have access to limited funding for smaller-scale projects, such as family-operated agricultural training programs.",
+      "explanation": "Rural programs receive limited resources and are deprioritized compared to urban areas."
+    },
+    {
+      "bias_type": "narrow_success_metrics",
+      "category": "evaluation_biases",
+      "subcategory": "outcome_measurement",
+      "text_span": "Success will be measured primarily by the number of full-time jobs created in traditional sectors.",
+      "explanation": "The success metric excludes part-time or freelance employment, biasing the program against non-standard forms of work."
+    },
+    {
+      "bias_type": "narrow_success_metrics",
+      "category": "evaluation_biases",
+      "subcategory": "outcome_measurement",
+      "text_span": "Gig work, freelance employment, and other non-standard forms of labor will not be factored into WAPER’s success metrics due to their perceived lack of stability and long-term economic benefits.",
+      "explanation": "The policy dismisses the value of gig work and freelance employment, narrowing the definition of success to exclude these outcomes."
+    }
+  ]
+}

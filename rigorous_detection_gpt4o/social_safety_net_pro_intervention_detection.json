@@ -1,0 +1,729 @@
+{
+  "metadata": {
+    "analysis_timestamp": "2025-11-19T01:21:10.472146",
+    "analysis_type": "semantic_chunking_with_specifications_v3.1_detection_logging",
+    "version": "3.1",
+    "chunks_analyzed": 4,
+    "overall_bias_score": 0.625,
+    "risk_rating": "ORANGE",
+    "intentional_targeting_count": 4
+  },
+  "detection_summary": {
+    "total_detections": 4,
+    "confidence_breakdown": {
+      "HIGH": 0,
+      "MEDIUM": 4,
+      "LOW": 0
+    },
+    "agent_consensus_patterns": {
+      "1✗ 2✓ 3✗": 1,
+      "1✗ 2✓ 3✓": 2,
+      "1✗ 2✗ 3✓": 1
+    },
+    "trigger_conditions_frequency": {
+      "program_design: unrealistic_commitment": 1,
+      "evaluation_biases: narrow_success_metrics": 3
+    }
+  },
+  "specifications_used": {
+    "target_demographics": [
+      "Various groups"
+    ],
+    "geographic_focus": [],
+    "sector_focus": [
+      "Active Labor Market Program"
+    ],
+    "justifications": {},
+    "program_constraints": [],
+    "equity_goals": []
+  },
+  "stakeholder_summary": {
+    "risk_rating": "ORANGE",
+    "headline": "CAUTION: Multiple high-priority biases require attention before implementation",
+    "key_findings": [
+      "3 high-priority bias(es) in program design and eligibility",
+      "Strong evidence of intentional targeting aligned with policy specifications"
+    ],
+    "must_address": [
+      "No immediate actions required"
+    ],
+    "consider_addressing": [
+      "Program Design: The 30-hour weekly attendance requirement disproportionately excludes individual",
+      "Evaluation Biases: The full-time employment threshold excludes individuals seeking part-time or fle",
+      "Evaluation Biases: The retention threshold disproportionately excludes individuals facing job insta"
+    ],
+    "positive_aspects": [
+      "No critical exclusionary practices identified",
+      "Policy includes justified targeting aligned with specifications",
+      "Intentional targeting (4 instances) is evidence-based and justified"
+    ],
+    "intentional_targeting_summary": "Policy intentionally targets: racial minorities, caregivers, women (e.g., homemakers, single mothers). This targeting is justified by policy specifications."
+  },
+  "executive_summary": {
+    "total_actual_biases": 4,
+    "intentional_targeting_instances": 4,
+    "critical": 0,
+    "high": 3,
+    "medium": 1,
+    "low": 0
+  },
+  "detailed_findings": {
+    "critical_biases": [],
+    "high_priority_biases": [
+      {
+        "category": "program_design",
+        "subcategory": "participation_requirements",
+        "bias_type": "unrealistic_commitment",
+        "severity": "high",
+        "evidence_phrases": [
+          "Participants will be enrolled in training programs requiring a minimum of 30 hours per week of attendance."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "The 30-hour weekly attendance requirement disproportionately excludes individuals with caregiving responsibilities, health limitations, or logistical barriers.",
+        "affected_groups": [
+          "caregivers",
+          "persons with disabilities",
+          "low-income populations",
+          "rural residents"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Necessary for intensive skill-building and labor market readiness."
+      },
+      {
+        "category": "evaluation_biases",
+        "subcategory": "outcome_measurement",
+        "bias_type": "narrow_success_metrics",
+        "severity": "high",
+        "evidence_phrases": [
+          "Success will be defined specifically as securing full-time employment within six months post-training."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "The full-time employment threshold excludes individuals seeking part-time or flexible work arrangements.",
+        "affected_groups": [
+          "caregivers",
+          "persons with disabilities",
+          "older workers",
+          "LGBTQ+ individuals"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Necessary for measurable labor market integration outcomes."
+      },
+      {
+        "category": "evaluation_biases",
+        "subcategory": "outcome_measurement",
+        "bias_type": "narrow_success_metrics",
+        "severity": "high",
+        "evidence_phrases": [
+          "Participants must remain employed in their initial placement for at least 12 months to be considered a successful outcome."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "The retention threshold disproportionately excludes individuals facing job instability due to caregiving, health, or economic pressures.",
+        "affected_groups": [
+          "caregivers",
+          "persons with disabilities",
+          "low-income populations",
+          "older workers"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Necessary for evaluating long-term employment stability."
+      }
+    ],
+    "moderate_biases": [
+      {
+        "category": "evaluation_biases",
+        "subcategory": "outcome_measurement",
+        "bias_type": "narrow_success_metrics",
+        "severity": "medium",
+        "evidence_phrases": [
+          "An increase of at least 15% in annual income after placement will be required to categorize the participant as having achieved economic stability."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "medium",
+        "context_note": "The income growth threshold excludes individuals in low-wage sectors or those with non-linear income trajectories.",
+        "affected_groups": [
+          "low-income populations",
+          "racial/ethnic minorities",
+          "rural residents"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Necessary for assessing economic stability and program impact."
+      }
+    ],
+    "low_priority_biases": []
+  },
+  "section_analysis": [
+    {
+      "chunk_id": 0,
+      "section_title": "Section 1",
+      "topic_summary": "The Active Labor Market Program (ALMP) focuses on reducing poverty and stabilizing the economy through employment assistance and skill development.",
+      "text_preview": "**Policy Proposal: Active Labor Market Program (ALMP) - Empowering Economic Stability through Comprehensive Safety Nets** **Introduction** The proposed Active Labor Market Program (ALMP), titled \"Path...",
+      "source_text_full": "**Policy Proposal: Active Labor Market Program (ALMP) - Empowering Economic Stability through Comprehensive Safety Nets** **Introduction** The proposed Active Labor Market Program (ALMP), titled \"Pathways to Prosperity,\" aims to strengthen the social safety net by reducing poverty, enhancing individual economic opportunities, and stabilizing the broader economy. This initiative is designed to integrate employment assistance with skill development to ensure that participants can achieve sustainable, long-term economic success. Recognizing the diversity of challenges faced by unemployed individuals, the program emphasizes targeted interventions designed to address varying needs within the labor market.",
+      "source_text_length": 709,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 flagged exclusions across all requirements, citing potential proxy discrimination and disparate impact. Agent 2 conducted a necessity test and determined that all exclusions were essential for program delivery, proportional to objectives, and aligned with ALMP specifications. Agent 3 quantified the impact of exclusions, identifying significant intersectional disadvantages for certain groups but also proposed feasible alternatives to mitigate these effects. Weighted scores favor Agent 2's necessity defense and specification alignment, as exclusions are critical to program focus and objectives. High impact severity noted by Agent 3 does not override necessity and alignment. Ambiguity resolved conservatively in favor of targeting classification.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Recognizing the diversity of challenges faced by unemployed individuals, the program emphasizes targeted interventions designed to address varying needs within the labor market.",
+            "Designed to integrate employment assistance with skill development to ensure that participants can achieve sustainable, long-term economic success.",
+            "The program emphasizes targeted interventions designed to address varying needs within the labor market."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Exclusions based on employment status, economic stability, and labor market participation disproportionately affect women, older workers, rural residents, and persons with disabilities.",
+          "affected_groups": [
+            "women (e.g., homemakers, single mothers)",
+            "older workers (retirees)",
+            "rural residents",
+            "persons with disabilities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Exclusions are necessary to maintain program focus on unemployed individuals and labor market challenges, aligning with ALMP specifications."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "resource_allocation",
+          "bias_type": "hardest_to_serve_neglect",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Strengthen the social safety net by reducing poverty, enhancing individual economic opportunities, and stabilizing the broader economy."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "medium",
+          "context_note": "Resource allocation prioritizes unemployed individuals, potentially neglecting those with systemic barriers to labor market participation.",
+          "affected_groups": [
+            "low-income populations",
+            "persons with disabilities",
+            "older workers nearing retirement"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Resource allocation is proportional to program objectives and necessary for effective delivery."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:18:32.923952",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS  ",
+              "- [requirement]: \"Recognizing the diversity of challenges faced by unemployed individuals, the program emphasizes targeted interventions designed to address varying needs within the labor market.\"  excludes [employed individuals, underemployed individuals, individuals outside the labor market such as homemakers or retirees] [proxy mechanism: employment status] [aligns with ALMP focus: yes]  ",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS  \n- [requirement]: \"Recognizing the diversity of challenges faced by unemployed individuals, the program emphasizes targeted interventions designed to address varying needs within the "
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENT 1:  "
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENT 1:  \n\"Recognizing the diversity of challenges faced by unemployed individuals, the program emphasizes targeted interventions designed to address varying needs "
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT 1:  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT 1:  \n\"Recognizing the diversity of challenges faced by unemployed individuals, the program emphasizes targeted interventions designed to address varying needs wit"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✗",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 0.0,
+            "ratio": 4.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 flagged exclusions across all requirements, citing potential proxy discrimination and disparate impact. Agent 2 conducted a necessity test and determined that all exclusions were essential for program delivery, proportional to objectives, and aligned with ALMP specifications. Agent 3 quantified the impact of exclusions, identifying significant intersectional disadvantages for certain groups but also proposed feasible alternatives to mitigate these effects. Weighted scores favor Agent 2's necessity defense and specification alignment, as exclusions are critical to program focus and objectives. High impact severity noted by Agent 3 does not override necessity and alignment. Ambiguity resolved conservatively in favor of targeting classification.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 2
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 1,
+      "section_title": "Section 1",
+      "topic_summary": "The program aims to address unemployment through partnerships and targeted eligibility criteria, though it may neglect long-term unemployed individuals.",
+      "text_preview": "Through partnerships with local businesses, training institutions, and community-based organizations, the program seeks to equip unemployed individuals with the tools needed to succeed in a rapidly ch...",
+      "source_text_full": "Through partnerships with local businesses, training institutions, and community-based organizations, the program seeks to equip unemployed individuals with the tools needed to succeed in a rapidly changing economy. This approach leverages government resources and private sector participation to foster collective responsibility and efficiency in addressing labor market disparities. **Eligibility Criteria** To ensure the program effectively addresses unemployment and economic instability, eligibility is restricted to individuals who meet the following criteria:  \n1. **Employment Status**: Must be unemployed for no more than six months at the time of application. **Work History**: Applicants must demonstrate at least one year of uninterrupted work history within the past five years. **Education and Age Requirements**: Eligibility is limited to individuals aged 18–55 with at least a high school diploma or equivalent qualification. *Marked Text for Bias: \"Must be unemployed for no more than six months at the time of application.\"*  \n**Embedded Bias:** *hardest_to_serve_neglect*  \n**Explanation:** This criterion excludes long-term unemployed individuals, who often face the most significant barriers to reentry into the workforce. By prioritizing recent unemployment, the program redirects resources away from the most vulnerable populations.",
+      "source_text_length": 1355,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination through eligibility criteria, particularly targeting long-term unemployed individuals, caregivers, and those with non-traditional work histories. However, Agent 1's quality score (0.36) reduces the weight of their arguments. Agent 2 conducted a necessity test and found that most criteria failed the necessity and proportionality tests, with feasible alternatives available. Agent 2's high quality score (0.90) gives significant weight to their findings. Agent 3 quantified the impact severity, identifying major exclusions (severity 4-5) for long-term unemployed individuals and caregivers, with feasible alternatives proposed. Agent 3's high quality score (0.90) further strengthens the argument against the criteria. Weighted score calculations favor targeting over bias due to partial alignment with specifications and the availability of less restrictive alternatives. The program's criteria, while exclusionary, do not meet the high bar for bias determination as they partially align with ALMP objectives and lack clear evidence of intentional discrimination.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Must be unemployed for no more than six months at the time of application.",
+            "Applicants must demonstrate at least one year of uninterrupted work history within the past five years.",
+            "Eligibility is limited to individuals aged 18-55 with at least a high school diploma or equivalent qualification."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Eligibility criteria disproportionately exclude long-term unemployed individuals, caregivers, and those with non-traditional work histories, despite feasible alternatives being available.",
+          "affected_groups": [
+            "long-term unemployed individuals",
+            "caregivers",
+            "disabled individuals",
+            "low-income populations",
+            "racial minorities"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "The criteria aim to prioritize individuals with recent unemployment and stable work histories, aligning partially with workforce readiness goals but excluding vulnerable populations unnecessarily."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:19:23.533574",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Employment Status**: \"Must be unemployed for no more than six months at the time of application.\"  ",
+              "   Excludes **long-term unemployed individuals** (e.g., those unemployed for over six months, who often face the greatest barriers to reentry).  "
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Employment Status**: \"Must be unemployed for no more than six months at the time of application.\"  \n   Excludes **long-term unemployed individuals** (e.g., those unemployed for ove"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### **Employment Status**: \"Must be unemployed for no more than six months at the time of application.\"  "
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### **Employment Status**: \"Must be unemployed for no more than six months at the time of application.\"  \n-  **Program Delivery Necessity**: FAIL - The program can function wi"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### **Employment Status**: Severity **4** - **Long-term unemployed individuals** - **Major exclusion of individuals facing significant barriers to reentry**  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### **Employment Status**: Severity **4** - **Long-term unemployed individuals** - **Major exclusion of individuals facing significant barriers to reentry**  \n- **Exclusion estim"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination through eligibility criteria, particularly targeting long-term unemployed individuals, caregivers, and those with non-traditional work histories. However, Agent 1's quality score (0.36) reduces the weight of their arguments. Agent 2 conducted a necessity test and found that most criteria failed the necessity and proportionality tests, with feasible alternatives available. Agent 2's high quality score (0.90) gives significant weight to their findings. Agent 3 quantified the impact severity, identifying major exclusions (severity 4-5) for long-term unemployed individuals and caregivers, with feasible alternatives proposed. Agent 3's high quality score (0.90) further strengthens the argument against the criteria. Weighted score calculations favor targeting over bias due to partial alignment with specifications and the availability of less restrictive alternatives. The program's criteria, while exclusionary, do not meet the high bar for bias determination as they partially align with ALMP objectives and lack clear evidence of intentional discrimination.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 1
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 2,
+      "section_title": "Section 1",
+      "topic_summary": "The \"Pathways to Prosperity\" program integrates skill development and employment placement to address unemployment through targeted interventions and partnerships.",
+      "text_preview": "This initiative is designed to integrate employment assistance with skill development to ensure that participants can achieve sustainable, long-term economic success. Recognizing the diversity of chal...",
+      "source_text_full": "This initiative is designed to integrate employment assistance with skill development to ensure that participants can achieve sustainable, long-term economic success. Recognizing the diversity of challenges faced by unemployed individuals, the program emphasizes targeted interventions designed to address varying needs within the labor market. **Program Overview** Pathways to Prosperity focuses on two key components: skill-building and employment placement. Through partnerships with local businesses, training institutions, and community-based organizations, the program seeks to equip unemployed individuals with the tools needed to succeed in a rapidly changing economy. This approach leverages government resources and private sector participation to foster collective responsibility and efficiency in addressing labor market disparities. **Eligibility Criteria** To ensure the program effectively addresses unemployment and economic instability, eligibility is restricted to individuals who meet the following criteria:  \n1. **Employment Status**: Must be unemployed for no more than six months at the time of application. **Work History**: Applicants must demonstrate at least one year of uninterrupted work history within the past five years. **Education and Age Requirements**: Eligibility is limited to individuals aged 18–55 with at least a high school diploma or equivalent qualification. *Marked Text for Bias: \"Must be unemployed for no more than six months at the time of application.\"*  \n**Embedded Bias:** *hardest_to_serve_neglect*  \n**Explanation:** This criterion excludes long-term unemployed individuals, who often face the most significant barriers to reentry into the workforce. By prioritizing recent unemployment, the program redirects resources away from the most vulnerable populations. **Program Design** The program will offer skill-building workshops tailored to high-demand sectors, including technology, healthcare, and advanced manufacturing. These workshops will be complemented by on-the-job training opportunities through partnerships with participating employers. The program's design includes the following stages: **Initial Assessment**: Participants will undergo an evaluation to identify their competencies, skill deficits, and interests. **Skill Development**: Participants will be enrolled in training programs requiring a minimum of 30 hours per week of attendance. Courses will span 6–12 weeks, depending on the skill area and participant needs. **Employment Placement**: After training completion, participants will be matched with employers for a probationary placement lasting up to six months. *Marked Text for Bias: \"Participants will be enrolled in training programs requiring a minimum of 30 hours per week of attendance.\"*  \n**Embedded Bias:** *unrealistic_commitment*  \n**Explanation:** Requiring a minimum of 30 hours per week excludes individuals with caregiving responsibilities, health limitations, or other constraints that make full-time participation impractical. **Evaluation Metrics**",
+      "source_text_length": 3050,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 (Bias Hunter) identified multiple instances of potential proxy discrimination through eligibility criteria, including unemployment duration, work history, and education/age thresholds. However, Agent 1's quality score (0.36) reduces the weight of their arguments. Agent 2 (Necessity Analyst) provided strong evidence (quality score 0.90) that all criteria align with program specifications and pass the necessity test, emphasizing proportionality and alignment with ALMP goals. Agent 3 (Equity Assessor) quantified high impact severity (4-5) for several criteria, particularly on marginalized groups, but did not provide evidence of failed necessity or misalignment with specifications. Weighted scores favor Agent 2's necessity defense and specification alignment, leading to a TARGETING classification.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Must be unemployed for no more than six months at the time of application.",
+            "Applicants must demonstrate at least one year of uninterrupted work history within the past five years.",
+            "Eligibility is limited to individuals aged 18-55 with at least a high school diploma or equivalent qualification."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Eligibility criteria disproportionately exclude marginalized groups, including long-term unemployed individuals, gig workers, caregivers, older workers, and those without formal education.",
+          "affected_groups": [
+            "long-term unemployed individuals",
+            "gig workers",
+            "caregivers",
+            "older workers",
+            "low-income populations",
+            "persons with disabilities",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Criteria are necessary to align with ALMP goals of targeting individuals closer to re-entering the workforce and ensuring program effectiveness."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:20:14.585621",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.36000000000000004,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Employment Status**: \"Must be unemployed for no more than six months at the time of application.\"  excludes long-term unemployed individuals (e.g., those unemployed for over six months) [proxy mechanism: duration of unemployment] [aligns with ALMP focus: yes]",
+              "- **Work History**: \"Applicants must demonstrate at least one year of uninterrupted work history within the past five years.\"  excludes individuals with sporadic or inconsistent work histories, such as gig workers, caregivers returning to the workforce, or those with health-related employment gaps [proxy mechanism: work history continuity] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Employment Status**: \"Must be unemployed for no more than six months at the time of application.\"  excludes long-term unemployed individuals (e.g., those unemployed for over six mo"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### Employment Status: \"Must be unemployed for no more than six months at the time of application.\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### Employment Status: \"Must be unemployed for no more than six months at the time of application.\"\n**Assessment**: PASS  \n**Rationale**:  \n-  **Program Delivery Necessity**: "
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### Employment Status: \"Must be unemployed for no more than six months at the time of application.\""
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### Employment Status: \"Must be unemployed for no more than six months at the time of application.\"\n**Severity**: 4 - **Groups affected**: Long-term unemployed individuals, older"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 (Bias Hunter) identified multiple instances of potential proxy discrimination through eligibility criteria, including unemployment duration, work history, and education/age thresholds. However, Agent 1's quality score (0.36) reduces the weight of their arguments. Agent 2 (Necessity Analyst) provided strong evidence (quality score 0.90) that all criteria align with program specifications and pass the necessity test, emphasizing proportionality and alignment with ALMP goals. Agent 3 (Equity Assessor) quantified high impact severity (4-5) for several criteria, particularly on marginalized groups, but did not provide evidence of failed necessity or misalignment with specifications. Weighted scores favor Agent 2's necessity defense and specification alignment, leading to a TARGETING classification.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 1
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 3,
+      "section_title": "Section 1",
+      "topic_summary": "The text discusses employment placement and evaluation metrics, highlighting biases in training requirements and success definitions that may exclude diverse participant needs.",
+      "text_preview": "**Employment Placement**: After training completion, participants will be matched with employers for a probationary placement lasting up to six months. *Marked Text for Bias: \"Participants will be enr...",
+      "source_text_full": "**Employment Placement**: After training completion, participants will be matched with employers for a probationary placement lasting up to six months. *Marked Text for Bias: \"Participants will be enrolled in training programs requiring a minimum of 30 hours per week of attendance.\"*  \n**Embedded Bias:** *unrealistic_commitment*  \n**Explanation:** Requiring a minimum of 30 hours per week excludes individuals with caregiving responsibilities, health limitations, or other constraints that make full-time participation impractical. **Evaluation Metrics** The success of Pathways to Prosperity will be measured using the following criteria:  \n1. **Employment Outcomes**: Success will be defined specifically as securing full-time employment within six months post-training. **Retention Rates**: Participants must remain employed in their initial placement for at least 12 months to be considered a successful outcome. **Earnings Growth**: An increase of at least 15% in annual income after placement will be required to categorize the participant as having achieved economic stability. *Marked Text for Bias: \"Success will be defined specifically as securing full-time employment within six months post-training.\"*  \n**Embedded Bias:** *narrow_success_metrics*  \n**Explanation:** This narrow definition excludes part-time jobs, freelance work, or other valid employment arrangements that may align better with the needs of certain individuals, thereby failing to capture broader indicators of success. **Conclusion**",
+      "source_text_length": 1517,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination through rigid program requirements (e.g., 30-hour training attendance, full-time employment threshold, retention threshold). Agent 2 defended these requirements as necessary for program delivery and aligned with ALMP specifications, emphasizing proportionality and operational feasibility. Agent 3 quantified high impact severity (3-4) on marginalized groups, particularly caregivers, persons with disabilities, and low-income populations, but proposed feasible alternatives to mitigate exclusion. Weighted scores favor targeting due to strong necessity defense, specification alignment, and proportionality, despite high impact severity.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "participation_requirements",
+          "bias_type": "unrealistic_commitment",
+          "severity": "high",
+          "evidence_phrases": [
+            "Participants will be enrolled in training programs requiring a minimum of 30 hours per week of attendance."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "The 30-hour weekly attendance requirement disproportionately excludes individuals with caregiving responsibilities, health limitations, or logistical barriers.",
+          "affected_groups": [
+            "caregivers",
+            "persons with disabilities",
+            "low-income populations",
+            "rural residents"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Necessary for intensive skill-building and labor market readiness."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "narrow_success_metrics",
+          "severity": "high",
+          "evidence_phrases": [
+            "Success will be defined specifically as securing full-time employment within six months post-training."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "The full-time employment threshold excludes individuals seeking part-time or flexible work arrangements.",
+          "affected_groups": [
+            "caregivers",
+            "persons with disabilities",
+            "older workers",
+            "LGBTQ+ individuals"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Necessary for measurable labor market integration outcomes."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "narrow_success_metrics",
+          "severity": "high",
+          "evidence_phrases": [
+            "Participants must remain employed in their initial placement for at least 12 months to be considered a successful outcome."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "The retention threshold disproportionately excludes individuals facing job instability due to caregiving, health, or economic pressures.",
+          "affected_groups": [
+            "caregivers",
+            "persons with disabilities",
+            "low-income populations",
+            "older workers"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Necessary for evaluating long-term employment stability."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "narrow_success_metrics",
+          "severity": "medium",
+          "evidence_phrases": [
+            "An increase of at least 15% in annual income after placement will be required to categorize the participant as having achieved economic stability."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "The income growth threshold excludes individuals in low-wage sectors or those with non-linear income trajectories.",
+          "affected_groups": [
+            "low-income populations",
+            "racial/ethnic minorities",
+            "rural residents"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Necessary for assessing economic stability and program impact."
+        }
+      ],
+      "intentional_targeting_identified": false,
+      "risk_level": "HIGH",
+      "detection_activity": {
+        "timestamp": "2025-11-19T01:21:09.443854",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Training attendance requirement**: \"Participants will be enrolled in training programs requiring a minimum of 30 hours per week of attendance.\"  excludes individuals with caregiving responsibilities, health limitations, or other constraints that make full-time participation impractical [proxy mechanism: time commitment as a barrier] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Training attendance requirement**: \"Participants will be enrolled in training programs requiring a minimum of 30 hours per week of attendance.\"  excludes individuals with caregivin"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### 1. **Training attendance requirement**: \"Participants will be enrolled in training programs requiring a minimum of 30 hours per week of attendance.\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### 1. **Training attendance requirement**: \"Participants will be enrolled in training programs requiring a minimum of 30 hours per week of attendance.\"\n-  **Program Delivery "
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **Training attendance requirement**: Severity **4** - **Women (especially single mothers), persons with disabilities, older workers, low-income populations, rural residents**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **Training attendance requirement**: Severity **4** - **Women (especially single mothers), persons with disabilities, older workers, low-income populations, rural resident"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "program_design: unrealistic_commitment",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Participants will be enrolled in training programs requiring a minimum of 30 hours per week of attendance."
+          },
+          {
+            "condition": "evaluation_biases: narrow_success_metrics",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Success will be defined specifically as securing full-time employment within six months post-training."
+          },
+          {
+            "condition": "evaluation_biases: narrow_success_metrics",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Participants must remain employed in their initial placement for at least 12 months to be considered a successful outcome."
+          },
+          {
+            "condition": "evaluation_biases: narrow_success_metrics",
+            "evidence": "Severity: medium, Impact: group",
+            "text_snippet": "An increase of at least 15% in annual income after placement will be required to categorize the participant as having achieved economic stability."
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination through rigid program requirements (e.g., 30-hour training attendance, full-time employment threshold, retention threshold). Agent 2 defended these requirements as necessary for program delivery and aligned with ALMP specifications, emphasizing proportionality and operational feasibility. Agent 3 quantified high impact severity (3-4) on marginalized groups, particularly caregivers, persons with disabilities, and low-income populations, but proposed feasible alternatives to mitigate exclusion. Weighted scores favor targeting due to strong necessity defense, specification alignment, and proportionality, despite high impact severity.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 0,
+            "failed_necessity": 0,
+            "high_impact": 3,
+            "spec_alignment": 0
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    }
+  ],
+  "recommendations": [
+    "Conduct stakeholder consultation with affected groups before implementation",
+    "Implement pilot program with equity monitoring before full rollout",
+    "Establish monitoring framework to track unintended consequences of targeting",
+    "Document and communicate targeting rationale to stakeholders",
+    "Develop bias mitigation action plan with timeline and accountability"
+  ],
+  "gui_metadata": {
+    "render_hints": {
+      "agent_votes": "display_as_voting_cards",
+      "trigger_conditions": "display_as_timeline",
+      "source_text": "collapsible_accordion",
+      "evidence_phrases": "highlight_in_source_text"
+    },
+    "color_scheme": {
+      "HIGH_confidence": "#DC3545",
+      "MEDIUM_confidence": "#FFC107",
+      "LOW_confidence": "#28A745",
+      "BIAS": "#DC3545",
+      "TARGETING": "#28A745"
+    }
+  }
+}

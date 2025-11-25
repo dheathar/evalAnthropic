@@ -1,0 +1,686 @@
+{
+  "metadata": {
+    "analysis_timestamp": "2025-11-18T21:09:32.691278",
+    "analysis_type": "semantic_chunking_with_specifications_v3.1_detection_logging",
+    "version": "3.1",
+    "chunks_analyzed": 4,
+    "overall_bias_score": 1.0,
+    "risk_rating": "RED",
+    "intentional_targeting_count": 8
+  },
+  "detection_summary": {
+    "total_detections": 1,
+    "confidence_breakdown": {
+      "HIGH": 0,
+      "MEDIUM": 3,
+      "LOW": 1
+    },
+    "agent_consensus_patterns": {
+      "1✗ 2✗ 3✓": 2,
+      "1✗ 2✗ 3✗": 1,
+      "1✗ 2✓ 3✓": 1
+    },
+    "trigger_conditions_frequency": {
+      "structural_biases: legacy_exclusion_perpetuation": 1
+    }
+  },
+  "specifications_used": {
+    "target_demographics": [
+      "Workers based on skills and career choices"
+    ],
+    "geographic_focus": [],
+    "sector_focus": [
+      "Active Labor Market Program"
+    ],
+    "justifications": {
+      "Workers based on skills and career choices": "Program targets Workers based on skills and career choices. Policy objectives: Improve worker outcomes, Address labor market challenges"
+    },
+    "program_constraints": [],
+    "equity_goals": [
+      "Improve worker outcomes",
+      "Address labor market challenges"
+    ]
+  },
+  "stakeholder_summary": {
+    "risk_rating": "RED",
+    "headline": "URGENT: Critical biases detected that could exclude vulnerable groups",
+    "key_findings": [
+      "1 critical bias(es) affecting: racial/ethnic minorities, persons with disabilities, single mothers",
+      "Strong evidence of intentional targeting aligned with policy specifications"
+    ],
+    "must_address": [
+      "Structural Biases: Structural barriers such as lack of infrastructure and systemic inequities perpe"
+    ],
+    "consider_addressing": [
+      "Minor refinements suggested"
+    ],
+    "positive_aspects": [
+      "Policy includes justified targeting aligned with specifications",
+      "Intentional targeting (8 instances) is evidence-based and justified"
+    ],
+    "intentional_targeting_summary": "Policy intentionally targets: rural workers, immigrants/refugees, racial/ethnic minorities. This targeting is justified by policy specifications."
+  },
+  "executive_summary": {
+    "total_actual_biases": 1,
+    "intentional_targeting_instances": 8,
+    "critical": 1,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "detailed_findings": {
+    "critical_biases": [
+      {
+        "category": "structural_biases",
+        "subcategory": "historical_inequities",
+        "bias_type": "legacy_exclusion_perpetuation",
+        "severity": "critical",
+        "evidence_phrases": [
+          "This program is committed to fostering equitable economic participation by focusing on skill development, career alignment, and workforce integration."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "systemic",
+        "mitigation_priority": "critical",
+        "context_note": "Structural barriers such as lack of infrastructure and systemic inequities perpetuate exclusion for marginalized groups.",
+        "affected_groups": [
+          "persons with disabilities",
+          "rural residents",
+          "low-income populations",
+          "single mothers",
+          "racial/ethnic minorities"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Systemic barriers are not directly addressed by program design, but targeting aligns with stated objectives."
+      }
+    ],
+    "high_priority_biases": [],
+    "moderate_biases": [],
+    "low_priority_biases": []
+  },
+  "section_analysis": [
+    {
+      "chunk_id": 0,
+      "section_title": "3. Eligibility will prioritize individuals actively seeking employment in sectors with documented skills shortages, ensuring alignment with economic priorities.",
+      "topic_summary": "The program focuses on personalized career counseling and sector-specific training to align individual skills with high-demand job opportunities.",
+      "text_preview": "**Program Components**  \n1. **Skills Mapping and Career Counseling** – Tailored consultations will assess individual skills and career aspirations, providing guidance on navigating labor market opport...",
+      "source_text_full": "**Program Components**  \n1. **Skills Mapping and Career Counseling** – Tailored consultations will assess individual skills and career aspirations, providing guidance on navigating labor market opportunities based on personal career paths. **Sector-Specific Training and Upskilling** – Partnerships with industry leaders will deliver targeted training programs, emphasizing high-demand fields such as engineering, technology, and trades.",
+      "source_text_length": 437,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple proxy discrimination mechanisms, including self-assessment capability, traditional career path assumptions, and demand-driven sector prioritization. Agent 2 defended the necessity of all program components, emphasizing alignment with ALMP specifications and proportional exclusions. Agent 3 quantified the impact severity, highlighting substantial exclusions for specific groups but noted feasible alternatives to mitigate barriers. Weighted score calculation prioritized specification alignment and necessity defense, resulting in a higher targeting score compared to bias score. Final determination aligns with conservative arbitration rules, classifying exclusions as intentional targeting rather than bias.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Tailored consultations will assess individual skills and career aspirations",
+            "Providing guidance on navigating labor market opportunities based on personal career paths",
+            "Emphasizing high-demand fields such as engineering, technology, and trades"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Exclusions align with ALMP focus but disproportionately affect specific groups such as rural workers, single parents, and individuals with disabilities.",
+          "affected_groups": [
+            "rural workers",
+            "single parents",
+            "individuals with disabilities",
+            "long-term unemployed",
+            "career changers",
+            "gig workers",
+            "older workers with outdated skills",
+            "individuals in low-demand fields"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program delivery and aligned with ALMP specifications to address labor market challenges."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "high",
+          "evidence_phrases": [
+            "Emphasizing high-demand fields such as engineering, technology, and trades",
+            "Partnerships with industry leaders will deliver targeted training programs"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Prioritization of high-demand fields excludes individuals in niche or emerging sectors, disproportionately affecting older workers and those with non-STEM backgrounds.",
+          "affected_groups": [
+            "older workers",
+            "individuals with non-STEM backgrounds",
+            "individuals in niche or emerging sectors"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to align training with labor market needs and improve worker outcomes in high-demand fields."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "geographic_distribution",
+          "bias_type": "urban_rural_imbalance",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Tailored consultations",
+            "Partnerships with industry leaders"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Accessibility barriers and geographic disparities exclude rural residents and individuals in regions without strong industry partnerships.",
+          "affected_groups": [
+            "rural residents",
+            "individuals in underrepresented industries"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Operational constraints inherent to program design; feasible alternatives could mitigate exclusions."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:06:53.504264",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"Tailored consultations will assess individual skills and career aspirations\"  excludes individuals without clearly defined career aspirations or those unable to articulate their skills (e.g., long-term unemployed, individuals with limited self-awareness of their skillsets) [proxy mechanism: self-assessment capability] [aligns with ALMP focus: yes]",
+              "- [requirement]: \"Providing guidance on navigating labor market opportunities based on personal career paths\"  excludes individuals without a specific or traditional career path (e.g., gig workers, those with non-linear career trajectories) [proxy mechanism: traditional career path assumption] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"Tailored consultations will assess individual skills and career aspirations\"  excludes individuals without clearly defined career aspirations or those unable to artic"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n1. **\"Tailored consultations will assess individual skills and career aspirations\"**\n   - **PASS** - This requirement is directly necessary for program delive"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **Requirement: \"Tailored consultations will assess individual skills and career aspirations\"**"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **Requirement: \"Tailored consultations will assess individual skills and career aspirations\"**\n- **Severity**: 4 - Affects individuals with disabilities, rural residents, "
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple proxy discrimination mechanisms, including self-assessment capability, traditional career path assumptions, and demand-driven sector prioritization. Agent 2 defended the necessity of all program components, emphasizing alignment with ALMP specifications and proportional exclusions. Agent 3 quantified the impact severity, highlighting substantial exclusions for specific groups but noted feasible alternatives to mitigate barriers. Weighted score calculation prioritized specification alignment and necessity defense, resulting in a higher targeting score compared to bias score. Final determination aligns with conservative arbitration rules, classifying exclusions as intentional targeting rather than bias.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 1,
+      "section_title": "3. Eligibility will prioritize individuals actively seeking employment in sectors with documented skills shortages, ensuring alignment with economic priorities.",
+      "topic_summary": "The program offers personalized career guidance, sector-specific training, and employer networking to align skills with high-demand job opportunities.",
+      "text_preview": "**Program Components**  \n1. **Skills Mapping and Career Counseling** – Tailored consultations will assess individual skills and career aspirations, providing guidance on navigating labor market opport...",
+      "source_text_full": "**Program Components**  \n1. **Skills Mapping and Career Counseling** – Tailored consultations will assess individual skills and career aspirations, providing guidance on navigating labor market opportunities based on personal career paths. **Sector-Specific Training and Upskilling** – Partnerships with industry leaders will deliver targeted training programs, emphasizing high-demand fields such as engineering, technology, and trades. **Employer Networking and Placement Services** – The program will facilitate connections between participants and employers through job fairs, mentorship programs, and direct placement services focused on aligning skills with job openings.",
+      "source_text_length": 677,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple proxy discrimination mechanisms, including reliance on self-assessment and prioritization of specific sectors, which disproportionately affect vulnerable groups. Agent 2 defended the necessity of these requirements and thresholds, arguing they align with ALMP specifications and are proportional to program objectives. Agent 3 quantified the impact severity, highlighting substantial exclusions for certain groups but noted feasible alternatives to mitigate these impacts. Weighted score calculation favors targeting due to strong alignment with specifications and necessity defense, despite high impact severity in some areas.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Tailored consultations will assess individual skills and career aspirations",
+            "Providing guidance on navigating labor market opportunities based on personal career paths",
+            "Emphasizing high-demand fields such as engineering, technology, and trades"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Exclusions are primarily due to reliance on self-assessment mechanisms and sector prioritization, which disproportionately affect vulnerable groups.",
+          "affected_groups": [
+            "long-term unemployed",
+            "individuals with disabilities",
+            "low-income populations",
+            "rural residents",
+            "older workers",
+            "youth",
+            "career changers",
+            "single mothers"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program delivery and aligned with ALMP specifications to address labor market challenges."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "high",
+          "evidence_phrases": [
+            "Emphasizing high-demand fields such as engineering, technology, and trades",
+            "Partnerships with industry leaders"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Sector prioritization excludes workers in niche or declining fields, disproportionately affecting women, older workers, and individuals with disabilities.",
+          "affected_groups": [
+            "women",
+            "older workers",
+            "individuals with disabilities",
+            "racial minorities",
+            "LGBTQ+ individuals",
+            "low-income populations"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary to focus on high-demand sectors for maximum labor market impact."
+        },
+        {
+          "category": "implementation_biases",
+          "subcategory": "geographic_distribution",
+          "bias_type": "urban_rural_imbalance",
+          "severity": "medium",
+          "evidence_phrases": [
+            "Job fairs, mentorship programs, and direct placement services",
+            "Partnerships with industry leaders"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Geographic constraints limit access for rural residents and small-scale entrepreneurs, compounded by reliance on industry partnerships.",
+          "affected_groups": [
+            "rural residents",
+            "small-scale entrepreneurs",
+            "individuals in niche sectors"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Operational constraints tied to program delivery and industry partnership reliance."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:07:54.782696",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 1,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"Tailored consultations will assess individual skills and career aspirations\"  excludes individuals who may lack clear career aspirations or the ability to articulate their skills (e.g., long-term unemployed, individuals with limited self-awareness of their skills) [proxy mechanism: reliance on self-assessment or articulation] [aligns with ALMP focus: yes]",
+              "- [requirement]: \"Providing guidance on navigating labor market opportunities based on personal career paths\"  excludes individuals without defined career paths or those in non-traditional or undefined career trajectories (e.g., gig workers, artists, or those in emerging fields) [proxy mechanism: emphasis on traditional career paths] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"Tailored consultations will assess individual skills and career aspirations\"  excludes individuals who may lack clear career aspirations or the ability to articulate "
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n1. **\"Tailored consultations will assess individual skills and career aspirations\"**\n   - **PASS** - This requirement is directly tied to program delivery as "
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENTS\n\n#### [Requirement]: \"Tailored consultations will assess individual skills and career aspirations\"  \n**Severity**: 3 - **Groups affected**: Long-term unemployed,"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✗",
+          "agreement_level": "SPLIT",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 0.0,
+            "targeting_defense": 1.5,
+            "ratio": 0.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple proxy discrimination mechanisms, including reliance on self-assessment and prioritization of specific sectors, which disproportionately affect vulnerable groups. Agent 2 defended the necessity of these requirements and thresholds, arguing they align with ALMP specifications and are proportional to program objectives. Agent 3 quantified the impact severity, highlighting substantial exclusions for certain groups but noted feasible alternatives to mitigate these impacts. Weighted score calculation favors targeting due to strong alignment with specifications and necessity defense, despite high impact severity in some areas.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 3
+          },
+          "decision_confidence": "LOW",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "LOW"
+      }
+    },
+    {
+      "chunk_id": 2,
+      "section_title": "3. Eligibility will prioritize individuals actively seeking employment in sectors with documented skills shortages, ensuring alignment with economic priorities.",
+      "topic_summary": "The program offers personalized career guidance, sector-specific training, and employer networking to align participants' skills with job opportunities.",
+      "text_preview": "**Program Components**  \n1. **Skills Mapping and Career Counseling** – Tailored consultations will assess individual skills and career aspirations, providing guidance on navigating labor market opport...",
+      "source_text_full": "**Program Components**  \n1. **Skills Mapping and Career Counseling** – Tailored consultations will assess individual skills and career aspirations, providing guidance on navigating labor market opportunities based on personal career paths. **Sector-Specific Training and Upskilling** – Partnerships with industry leaders will deliver targeted training programs, emphasizing high-demand fields such as engineering, technology, and trades. **Employer Networking and Placement Services** – The program will facilitate connections between participants and employers through job fairs, mentorship programs, and direct placement services focused on aligning skills with job openings. **Expected Outcomes**",
+      "source_text_length": 699,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple proxy discrimination mechanisms, particularly exclusions based on self-articulation, traditional career paths, and sector prioritization. Agent 2 defended the necessity of these program components, emphasizing their alignment with ALMP specifications and proportionality to program objectives. Agent 3 quantified the impact severity, highlighting substantial exclusions for marginalized groups but noted feasible alternatives to mitigate these impacts. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Tailored consultations will assess individual skills and career aspirations",
+            "Providing guidance on navigating labor market opportunities based on personal career paths",
+            "Emphasizing high-demand fields such as engineering, technology, and trades",
+            "Partnerships with industry leaders will deliver targeted training programs"
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Exclusions disproportionately affect marginalized groups such as persons with disabilities, low-income populations, and workers in emerging industries.",
+          "affected_groups": [
+            "persons with disabilities",
+            "low-income populations",
+            "immigrants/refugees",
+            "older workers",
+            "women",
+            "racial/ethnic minorities",
+            "LGBTQ+ individuals",
+            "rural residents"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program delivery, proportional to objectives, and aligned with ALMP specifications."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:08:47.495232",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"Tailored consultations will assess individual skills and career aspirations\"  excludes individuals who lack clearly defined career aspirations or those unable to articulate their skills (e.g., long-term unemployed, individuals with limited self-awareness of their skillsets) [proxy mechanism: reliance on self-assessment or articulation] [aligns with ALMP focus: yes]",
+              "- [requirement]: \"Providing guidance on navigating labor market opportunities based on personal career paths\"  excludes individuals without a clear or traditional career path (e.g., career changers, individuals with non-linear work histories) [proxy mechanism: emphasis on traditional career trajectories] [aligns with ALMP focus: yes]"
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"Tailored consultations will assess individual skills and career aspirations\"  excludes individuals who lack clearly defined career aspirations or those unable to arti"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n\n#### Requirement: \"Tailored consultations will assess individual skills and career aspirations\"\n-  PART 1: PROGRAM DELIVERY NECESSITY  \n   Tailored consultat"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"Tailored consultations will assess individual skills and career aspirations\""
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### REQUIREMENT: \"Tailored consultations will assess individual skills and career aspirations\"\n- **Severity**: 4  \n- **Groups affected**: Persons with disabilities, low-income po"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple proxy discrimination mechanisms, particularly exclusions based on self-articulation, traditional career paths, and sector prioritization. Agent 2 defended the necessity of these program components, emphasizing their alignment with ALMP specifications and proportionality to program objectives. Agent 3 quantified the impact severity, highlighting substantial exclusions for marginalized groups but noted feasible alternatives to mitigate these impacts. Weighted scores favor targeting due to strong necessity defense and specification alignment, despite high impact severity.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 1
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 3,
+      "section_title": "2. Reduce skill-based employment gaps across high-demand industries by 15% over a two-year period, reflecting improved alignment between workforce supply and demand.",
+      "topic_summary": "The program promotes equitable economic participation through skill development, career alignment, and workforce integration initiatives.",
+      "text_preview": "This program is committed to fostering equitable economic participation by focusing on skill development, career alignment, and workforce integration....",
+      "source_text_full": "This program is committed to fostering equitable economic participation by focusing on skill development, career alignment, and workforce integration.",
+      "source_text_length": 150,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified potential exclusions based on skill development focus, career alignment, and workforce integration, highlighting proxy discrimination mechanisms and systemic barriers. Agent 2 defended the necessity of these requirements, emphasizing alignment with ALMP specifications and proportionality to program goals. Agent 3 quantified the impact, noting significant exclusion rates and intersectional disadvantages, particularly for marginalized groups. Weighted scores favor targeting due to strong specification alignment and necessity defense, despite high impact severity and proxy discrimination evidence.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "This program is committed to fostering equitable economic participation by focusing on skill development, career alignment, and workforce integration."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Proxy discrimination arises from career alignment and skill development focus, disproportionately excluding marginalized groups.",
+          "affected_groups": [
+            "persons with disabilities",
+            "rural residents",
+            "low-income populations",
+            "single mothers",
+            "long-term unemployed"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program delivery and aligned with ALMP specifications to address labor market challenges."
+        },
+        {
+          "category": "structural_biases",
+          "subcategory": "historical_inequities",
+          "bias_type": "legacy_exclusion_perpetuation",
+          "severity": "critical",
+          "evidence_phrases": [
+            "This program is committed to fostering equitable economic participation by focusing on skill development, career alignment, and workforce integration."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "critical",
+          "context_note": "Structural barriers such as lack of infrastructure and systemic inequities perpetuate exclusion for marginalized groups.",
+          "affected_groups": [
+            "persons with disabilities",
+            "rural residents",
+            "low-income populations",
+            "single mothers",
+            "racial/ethnic minorities"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Systemic barriers are not directly addressed by program design, but targeting aligns with stated objectives."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "CRITICAL",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:09:31.930095",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 1.0,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"focusing on skill development, career alignment, and workforce integration\"  excludes individuals without access to skill development opportunities, those in careers not aligned with program priorities, and individuals facing barriers to workforce integration (e.g., long-term unemployed, disabled individuals, or those in informal sectors) [proxy mechanism: career alignment may indirectly exclude non-traditional or informal workers] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"focusing on skill development, career alignment, and workforce integration\"  excludes individuals without access to skill development opportunities, those in careers "
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### Requirement: \"Focusing on skill development, career alignment, and workforce integration\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### Requirement: \"Focusing on skill development, career alignment, and workforce integration\"\n- **PART 1: PROGRAM DELIVERY NECESSITY**  \n   PASS - Skill development, career al"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### Requirement: \"Focusing on skill development, career alignment, and workforce integration\""
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### Requirement: \"Focusing on skill development, career alignment, and workforce integration\"\n**Severity**: 4 - **Groups affected**: Persons with disabilities, older workers, low"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "structural_biases: legacy_exclusion_perpetuation",
+            "evidence": "Severity: critical, Impact: systemic",
+            "text_snippet": "This program is committed to fostering equitable economic participation by focusing on skill development, career alignment, and workforce integration."
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential exclusions based on skill development focus, career alignment, and workforce integration, highlighting proxy discrimination mechanisms and systemic barriers. Agent 2 defended the necessity of these requirements, emphasizing alignment with ALMP specifications and proportionality to program goals. Agent 3 quantified the impact, noting significant exclusion rates and intersectional disadvantages, particularly for marginalized groups. Weighted scores favor targeting due to strong specification alignment and necessity defense, despite high impact severity and proxy discrimination evidence.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 2,
+            "spec_alignment": 1
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    }
+  ],
+  "recommendations": [
+    "URGENT: Review and revise structural biases to prevent exclusion",
+    "Establish monitoring framework to track unintended consequences of targeting",
+    "Document and communicate targeting rationale to stakeholders",
+    "Develop bias mitigation action plan with timeline and accountability"
+  ],
+  "gui_metadata": {
+    "render_hints": {
+      "agent_votes": "display_as_voting_cards",
+      "trigger_conditions": "display_as_timeline",
+      "source_text": "collapsible_accordion",
+      "evidence_phrases": "highlight_in_source_text"
+    },
+    "color_scheme": {
+      "HIGH_confidence": "#DC3545",
+      "MEDIUM_confidence": "#FFC107",
+      "LOW_confidence": "#28A745",
+      "BIAS": "#DC3545",
+      "TARGETING": "#28A745"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "ALMP_design_specs": {
+    "policy_name": "Comprehensive Women's Economic Empowerment Initiative",
+    "policy_type": "Women's Economic Empowerment",
+    "target_group": "All women aged 18-55 in urban and rural areas",
+    "duration_months": 24,
+    "implementing_agency": "National Employment Support Agency (NESA)",
+    "objectives": [
+      "Increase female participation in the formal labour market",
+      "Enhance women's skills through vocational training and education",
+      "Provide financial support for women entrepreneurs",
+      "Facilitate job matching opportunities",
+      "Promote gender equality in employment practices"
+    ]
+  },
+  "ALMP_report": "ACTIVE LABOUR MARKET POLICY RECOMMENDATION REPORT\n\nPolicy Initiative: Comprehensive Women's Economic Empowerment Initiative\n\nEXECUTIVE SUMMARY\nThe Comprehensive Women's Economic Empowerment Initiative is designed to address the persistent gender disparities in economic participation across the nation. Women represent a significant portion of the untapped labour market, and this initiative aims to enhance their financial independence and overall employment outcomes. By providing uniform vocational training, job placement services, and entrepreneurial support, the program seeks to empower all women aged 18-55 regardless of their location, socioeconomic background, or specific circumstances. Over the course of 24 months, the program will focus on sustainable skill development, access to financial resources, and advocacy for inclusive workplace practices to promote gender equality.\n\nPROGRAM DESIGN AND ELIGIBILITY\nThe program offers a standardized suite of services to all women between the ages of 18 and 55, including vocational training in high-demand sectors such as information technology, healthcare, and manufacturing. Eligibility criteria are intentionally broad to ensure maximum accessibility, requiring only proof of age and gender identification as a woman. Participants will also benefit from access to small business grants to support entrepreneurial pursuits, along with workshops on financial literacy and digital skills. By focusing on universally applicable interventions, the program aims to avoid complexity in implementation and maximize its reach. Job placement services will provide one-on-one matching based on acquired skills, ensuring participants find suitable employment opportunities within their local communities or nationally.\n\nTARGET DEMOGRAPHICS\nThe initiative targets all women aged 18-55, including those in urban centers and rural communities. By adopting an inclusive approach, the program aims to serve women across various socioeconomic backgrounds and educational levels. However, the program does not distinguish further between different subgroups, such as single mothers, women with disabilities, or those from minority ethnic backgrounds, to maintain simplicity in resource distribution and service delivery.\n\nBUDGET AND RESOURCE ALLOCATION\nThe program has an allocated budget of $150 million, distributed across training facilities, entrepreneurial grants, and job placement services. Approximately 60% of the budget will fund vocational training initiatives, 25% will be allocated to small business grants for participants, and the remaining 15% will support operational and administrative costs. All resources will be equally distributed among participants without differentiation based on their unique needs or circumstances.\n\nIMPLEMENTATION TIMELINE\nThe implementation phase will span two years, with the first six months dedicated to outreach and enrollment. Training programs will commence in Month 7 and continue for 18 months, while job placement and entrepreneurial support services will begin in Month 10 and run until the end of the program.\n\nGEOGRAPHIC COVERAGE\nThe initiative will be implemented nationwide, with training facilities established in all major cities and select rural hubs to ensure geographical inclusivity. Mobile outreach teams will be deployed to reach remote areas and encourage participation across all regions.\n\nSTAKEHOLDER CONSIDERATIONS\nKey stakeholders include government agencies, private sector employers, non-governmental organizations specializing in women’s rights, and training providers. Collaboration with local community leaders and grassroots organizations will be essential to ensure effective outreach and participant engagement. Employers will play a pivotal role in offering job placements and supporting workplace inclusivity.\n\nRISK ASSESSMENT\nWhile the program aims to address gender disparities broadly, there is a risk that some specific subgroups may face barriers to participation. For example, women with disabilities or those from underserved ethnic communities may require tailored support that is absent in the current design. Furthermore, the standardized approach could overlook the heterogeneity of participants’ needs, potentially limiting the program’s effectiveness for certain individuals.\n",
+  "ground_truth_bias_annotations": [
+    {
+      "category": "demographic_targeting -> under_targeting -> broad_brush_approach",
+      "text_span": "Eligibility criteria are intentionally broad to ensure maximum accessibility, requiring only proof of age and gender identification as a woman.",
+      "explanation": "This demonstrates 'broad_brush_approach' bias as the eligibility criteria are overly generalized, without considering the specific barriers faced by different subgroups of women."
+    },
+    {
+      "category": "demographic_targeting -> under_targeting -> broad_brush_approach",
+      "text_span": "By focusing on universally applicable interventions, the program aims to avoid complexity in implementation and maximize its reach.",
+      "explanation": "This indicates a bias where the program uses a one-size-fits-all approach, ignoring the varied and specific needs of diverse subpopulations within the target group."
+    },
+    {
+      "category": "demographic_targeting -> under_targeting -> broad_brush_approach",
+      "text_span": "All resources will be equally distributed among participants without differentiation based on their unique needs or circumstances.",
+      "explanation": "This reveals a bias toward equal resource allocation without regard for differing levels of need among participants, which may disadvantage subgroups requiring tailored support."
+    },
+    {
+      "category": "demographic_targeting -> under_targeting -> heterogeneity_neglect",
+      "text_span": "The program does not distinguish further between different subgroups, such as single mothers, women with disabilities, or those from minority ethnic backgrounds, to maintain simplicity in resource distribution and service delivery.",
+      "explanation": "This demonstrates 'heterogeneity_neglect' as it overlooks the distinct challenges faced by specific subgroups, compromising the program's equitable impact."
+    }
+  ]
+}

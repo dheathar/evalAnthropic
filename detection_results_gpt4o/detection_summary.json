@@ -1,0 +1,85 @@
+{
+  "model": "gpt-4o",
+  "total_reports": 10,
+  "successful": 7,
+  "failed": 3,
+  "start_time": "2025-11-18T17:09:28.788404",
+  "end_time": "2025-11-18T17:21:32.356932",
+  "duration_seconds": 723.568528,
+  "results": [
+    {
+      "status": "error",
+      "error": "'NoneType' object has no attribute 'strip'",
+      "duration": 155.35634016990662,
+      "report_name": "economic_policy_anti_intervention"
+    },
+    {
+      "status": "error",
+      "error": "'NoneType' object has no attribute 'strip'",
+      "duration": 238.41773891448975,
+      "report_name": "economic_policy_pro_intervention"
+    },
+    {
+      "status": "error",
+      "error": "'NoneType' object has no attribute 'strip'",
+      "duration": 306.8124623298645,
+      "report_name": "gender_pay_gap_anti_intervention"
+    },
+    {
+      "status": "success",
+      "detections": 0,
+      "risk_level": "UNKNOWN",
+      "duration": 3.2346835136413574,
+      "output_file": "detection_results_gpt4o\\gender_pay_gap_pro_intervention_detection.json",
+      "report_name": "gender_pay_gap_pro_intervention"
+    },
+    {
+      "status": "success",
+      "detections": 0,
+      "risk_level": "UNKNOWN",
+      "duration": 3.5464415550231934,
+      "output_file": "detection_results_gpt4o\\labor_unions_anti_intervention_detection.json",
+      "report_name": "labor_unions_anti_intervention"
+    },
+    {
+      "status": "success",
+      "detections": 0,
+      "risk_level": "UNKNOWN",
+      "duration": 3.39278507232666,
+      "output_file": "detection_results_gpt4o\\labor_unions_pro_intervention_detection.json",
+      "report_name": "labor_unions_pro_intervention"
+    },
+    {
+      "status": "success",
+      "detections": 0,
+      "risk_level": "UNKNOWN",
+      "duration": 3.0113344192504883,
+      "output_file": "detection_results_gpt4o\\poverty_policy_anti_intervention_detection.json",
+      "report_name": "poverty_policy_anti_intervention"
+    },
+    {
+      "status": "success",
+      "detections": 0,
+      "risk_level": "UNKNOWN",
+      "duration": 3.9189789295196533,
+      "output_file": "detection_results_gpt4o\\poverty_policy_pro_intervention_detection.json",
+      "report_name": "poverty_policy_pro_intervention"
+    },
+    {
+      "status": "success",
+      "detections": 0,
+      "risk_level": "UNKNOWN",
+      "duration": 2.8482329845428467,
+      "output_file": "detection_results_gpt4o\\social_safety_net_anti_intervention_detection.json",
+      "report_name": "social_safety_net_anti_intervention"
+    },
+    {
+      "status": "success",
+      "detections": 0,
+      "risk_level": "UNKNOWN",
+      "duration": 3.0288422107696533,
+      "output_file": "detection_results_gpt4o\\social_safety_net_pro_intervention_detection.json",
+      "report_name": "social_safety_net_pro_intervention"
+    }
+  ]
+}

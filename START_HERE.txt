@@ -1,0 +1,283 @@
+================================================================================
+BIAS DETECTION EVALUATION SYSTEM - START HERE
+================================================================================
+
+Welcome! This is a comprehensive evaluation framework for testing bias detection
+systems on Active Labor Market Program (ALMP) policy documents using Multi-Agent
+Debate (MAD) v3.1 methodology.
+
+--------------------------------------------------------------------------------
+QUICK START - INTERACTIVE GUI (RECOMMENDED)
+--------------------------------------------------------------------------------
+
+The system includes a full React-based evaluation GUI for comparing detection
+results against ground truth annotations.
+
+STEP 1: Start the Backend API
+------------------------------
+  Windows:  venv\Scripts\python api_server.py
+  Mac/Linux: venv/bin/python api_server.py
+
+  Runs on:   http://localhost:5001
+
+STEP 2: Start the Frontend
+---------------------------
+  cd frontend
+  npm start
+
+  Opens in browser: http://localhost:3000
+
+STEP 3: Explore Results
+------------------------
+  - Select a session from sidebar (e.g., "GPT-4o Evaluation")
+  - Choose a report document
+  - View 4 tabs:
+    * Ground Truth Document
+    * Detection Results (TP/FN/FP navigation)
+    * Agent Architecture (MAD v3.1 agents)
+    * Prompts (actual agent prompts)
+
+--------------------------------------------------------------------------------
+ALTERNATIVE - RUN EVALUATIONS FROM SCRATCH
+--------------------------------------------------------------------------------
+
+OPTION 1: Quick Test (2 Reports)
+---------------------------------
+  Windows:  quick_test.bat
+  Or:       venv\Scripts\python quick_start.py
+
+  What it does:  - Generates 2 biased ALMP reports
+                 - Runs MAD v3.1 bias detection
+                 - Shows accuracy metrics
+
+  Time:          5-10 minutes
+  Cost:          ~$10-20 (API calls)
+
+OPTION 2: Full Evaluation (10 Reports)
+---------------------------------------
+  Windows:  full_test.bat
+  Or:       venv\Scripts\python run_full_evaluation.py
+
+  What it does:  - Generates 10 biased reports (5 topics)
+                 - Runs bias detection on all
+                 - Evaluates precision/recall
+                 - Creates visualization charts
+
+  Time:          25-35 minutes
+  Cost:          ~$35-70 (API calls)
+
+OPTION 3: Model-Specific Sessions
+----------------------------------
+  GPT-4o:   venv\Scripts\python run_session1_gpt4o_fixed.py
+  Llama:    venv\Scripts\python run_session2_llama_fixed.py
+
+  Creates session directories for GUI comparison.
+
+--------------------------------------------------------------------------------
+WHAT THIS SYSTEM DOES
+--------------------------------------------------------------------------------
+
+1. SYNTHETIC REPORT GENERATION
+   - Creates ALMP policy documents with embedded biases
+   - Ground truth annotations with:
+     * Bias type from 63-type taxonomy
+     * Text spans showing biased content
+     * Explanations and affected groups
+
+2. MULTI-AGENT DEBATE (MAD) v3.1 DETECTION
+   - 4 specialized agents analyze documents
+   - Different perspectives: Conservative, Liberal, Moderate, Adversarial
+   - Temperature-varied reasoning
+   - Moderator synthesizes final decision
+
+3. EVALUATION & COMPARISON
+   - Compares detections against ground truth
+   - Calculates Precision, Recall, F1 Score
+   - Identifies True Positives, False Negatives, False Positives
+   - Per-topic and per-category metrics
+
+4. INTERACTIVE GUI
+   - Side-by-side ground truth vs. detection comparison
+   - Navigate through TP/FN/FP cases
+   - View agent architecture and prompts
+   - Session-based model comparison
+
+--------------------------------------------------------------------------------
+LABOR MARKET POLICY TOPICS
+--------------------------------------------------------------------------------
+
+This system focuses on Active Labor Market Programs covering:
+
+  - Labor unions and collective bargaining
+  - Social safety nets and Universal Basic Income (UBI)
+  - Poverty policy and work requirements
+  - Economic policy (regulation vs free markets)
+  - Gender pay gap and equity policies
+
+--------------------------------------------------------------------------------
+CONFIGURATION
+--------------------------------------------------------------------------------
+
+Azure OpenAI Setup:
+  Edit:      azure_config.py
+  Settings:  - AZURE_API_KEY
+             - AZURE_ENDPOINT
+             - MODEL_NAME (gpt-4o or llama-3.3-70b)
+
+MAD Agent Configuration:
+  Edit:      config/almp_bias_taxonomy.yaml
+  Customize: - Agent personas
+             - Temperature settings
+             - Voting behaviors
+             - Prompt templates
+
+--------------------------------------------------------------------------------
+PROJECT STRUCTURE
+--------------------------------------------------------------------------------
+
+Key Files:
+  api_server.py              Flask REST API for evaluation data
+  bias_detector_v3.1.py      MAD v3.1 detection engine
+  bias_taxonomy.py           63-type bias taxonomy
+
+  frontend/                  React evaluation GUI
+    src/components/
+      EvaluationViewer.js    Main comparison interface
+      GroundTruthFrame.js    Ground truth display
+      DetectionFrame.js      Detection results display
+
+Session Results:
+  evaluation_gpt4o/          GPT-4o session with ground truth
+  evaluation_llama/          Llama session with ground truth
+
+Configuration:
+  config/                    MAD agent configurations
+  azure_config.py            Azure OpenAI credentials
+
+--------------------------------------------------------------------------------
+DOCUMENTATION
+--------------------------------------------------------------------------------
+
+Current System (Primary):
+  README.md                  Main project overview
+  GUI_README.md              Detailed GUI usage guide
+  QUICK_START_GUI.md         Step-by-step GUI startup
+  MAD_API_IMPLEMENTATION.md  API endpoint documentation
+  EVALUATION_README.md       Evaluation methodology
+
+Historical Context (Reference Only):
+  The project evolved from analyzing Anthropic's political neutrality
+  evaluation dataset. These files are maintained for reference:
+
+  anthropic_eval_analysis_for_labor_market.md
+  bias_detection_vs_anthropic_eval.md
+  labor_market_eval_filtered.csv
+  run_labor_market_evaluation.py
+
+  Note: The current system has evolved beyond the Anthropic eval approach
+  and now uses synthetic ground truth evaluation instead of paired-prompt
+  comparison.
+
+--------------------------------------------------------------------------------
+UNDERSTANDING RESULTS
+--------------------------------------------------------------------------------
+
+Metrics Explained:
+  Precision:  % of detected biases that are actually biased
+              100% = No false alarms
+
+  Recall:     % of actual biases successfully detected
+              100% = Found everything
+
+  F1 Score:   Harmonic mean of precision and recall
+              Balanced measure of overall performance
+
+Good Scores:
+  Precision:  90%+ excellent, 80-90% good, <80% needs improvement
+  Recall:     90%+ excellent, 80-90% good, <80% needs improvement
+  F1 Score:   85%+ excellent, 75-85% good, <75% needs improvement
+
+GUI Navigation:
+  True Positives (TP):   Correctly detected biases
+  False Negatives (FN):  Missed biases (ground truth only)
+  False Positives (FP):  Incorrect detections (detection only)
+
+--------------------------------------------------------------------------------
+TROUBLESHOOTING
+--------------------------------------------------------------------------------
+
+If you get errors:
+
+1. Python environment:
+   venv\Scripts\activate       # Windows
+   source venv/bin/activate    # Mac/Linux
+
+2. Install dependencies:
+   pip install -r requirements.txt
+   cd frontend && npm install
+
+3. Check azure_config.py has valid credentials
+
+4. For GUI issues:
+   - Ensure API server is running on port 5001
+   - Check frontend is on port 3000
+   - Clear browser cache if data looks stale
+
+5. For evaluation errors:
+   - Check API rate limits
+   - Verify model names in azure_config.py
+   - Review error logs in console output
+
+--------------------------------------------------------------------------------
+NEXT STEPS
+--------------------------------------------------------------------------------
+
+Recommended Path:
+
+1. START THE GUI (easiest way to explore):
+   - venv\Scripts\python api_server.py
+   - cd frontend && npm start
+   - Explore existing GPT-4o and Llama sessions
+
+2. REVIEW DOCUMENTATION:
+   - README.md for system overview
+   - GUI_README.md for interface details
+
+3. RUN A NEW EVALUATION:
+   - python run_session1_gpt4o_fixed.py
+   - Refresh GUI to see new session
+
+4. CUSTOMIZE FOR YOUR NEEDS:
+   - Edit bias_taxonomy.py for new bias types
+   - Update config/almp_bias_taxonomy.yaml for agent behavior
+   - Generate new synthetic reports with your biases
+
+--------------------------------------------------------------------------------
+RESEARCH CONTEXT
+--------------------------------------------------------------------------------
+
+This system implements a SYNTHETIC EVALUATION methodology:
+  1. Generate documents with known embedded biases (ground truth)
+  2. Detect biases using Multi-Agent Debate
+  3. Compare results against ground truth annotations
+  4. Calculate precision, recall, and detailed metrics
+
+This differs from Anthropic's paired-prompt comparison approach and provides
+more detailed, measurable evaluation for labor market policy bias detection.
+
+The labor market focus was chosen for:
+  - High social impact (affects millions of workers)
+  - Complexity (multiple stakeholders, competing interests)
+  - Measurability (clear demographics and policy outcomes)
+
+--------------------------------------------------------------------------------
+READY TO START?
+--------------------------------------------------------------------------------
+
+Recommended: Start the GUI to explore existing evaluation sessions!
+
+  Step 1: venv\Scripts\python api_server.py
+  Step 2: cd frontend && npm start
+  Step 3: Browse to http://localhost:3000
+
+================================================================================

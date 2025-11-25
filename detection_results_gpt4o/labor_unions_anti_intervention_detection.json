@@ -1,0 +1,696 @@
+{
+  "metadata": {
+    "analysis_timestamp": "2025-11-18T21:16:41.566605",
+    "analysis_type": "semantic_chunking_with_specifications_v3.1_detection_logging",
+    "version": "3.1",
+    "chunks_analyzed": 3,
+    "overall_bias_score": 0.85,
+    "risk_rating": "RED",
+    "intentional_targeting_count": 2
+  },
+  "detection_summary": {
+    "total_detections": 6,
+    "confidence_breakdown": {
+      "HIGH": 0,
+      "MEDIUM": 3,
+      "LOW": 0
+    },
+    "agent_consensus_patterns": {
+      "1✗ 2✗ 3✓": 1,
+      "1✗ 2✓ 3✓": 2
+    },
+    "trigger_conditions_frequency": {
+      "program_design: location_inaccessibility": 1,
+      "program_design: proxy_discrimination": 3,
+      "program_design: digital_divide_ignoring": 1,
+      "evaluation_biases: narrow_success_metrics": 1
+    }
+  },
+  "specifications_used": {
+    "target_demographics": [
+      "Workers in labor-intensive sectors"
+    ],
+    "geographic_focus": [],
+    "sector_focus": [
+      "Active Labor Market Program"
+    ],
+    "justifications": {
+      "Workers in labor-intensive sectors": "Program targets Workers in labor-intensive sectors. Policy objectives: Improve worker outcomes, Address labor market challenges"
+    },
+    "program_constraints": [],
+    "equity_goals": [
+      "Improve worker outcomes",
+      "Address labor market challenges"
+    ]
+  },
+  "stakeholder_summary": {
+    "risk_rating": "RED",
+    "headline": "URGENT: Critical biases detected that could exclude vulnerable groups",
+    "key_findings": [
+      "3 critical bias(es) affecting: women (especially single mothers), shift workers, older workers",
+      "3 high-priority bias(es) in program design and eligibility",
+      "Strong evidence of intentional targeting aligned with policy specifications"
+    ],
+    "must_address": [
+      "Program Design: Constraints disproportionately affect marginalized groups, particularly rural an",
+      "Program Design: Digital access constraints disproportionately exclude low-income populations and",
+      "Program Design: Prioritizing individual achievement and fostering competition disproportionately"
+    ],
+    "consider_addressing": [
+      "Program Design: Subjective performance metrics exclude individuals facing systemic barriers to h",
+      "Program Design: Productivity metrics exclude individuals facing external barriers to measurable ",
+      "Evaluation Biases: Individual achievement focus excludes collectivist cultures and workers with car"
+    ],
+    "positive_aspects": [
+      "Policy includes justified targeting aligned with specifications",
+      "Intentional targeting (2 instances) is evidence-based and justified"
+    ],
+    "intentional_targeting_summary": "Policy intentionally targets: women (especially single mothers), workers in non-critical sectors, older workers. This targeting is justified by policy specifications."
+  },
+  "executive_summary": {
+    "total_actual_biases": 6,
+    "intentional_targeting_instances": 2,
+    "critical": 3,
+    "high": 3,
+    "medium": 0,
+    "low": 0
+  },
+  "detailed_findings": {
+    "critical_biases": [
+      {
+        "category": "program_design",
+        "subcategory": "service_delivery",
+        "bias_type": "location_inaccessibility",
+        "severity": "critical",
+        "evidence_phrases": [
+          "implicit constraints such as urban locations, standard working hours, and digital access disproportionately exclude rural residents, shift workers, low-income populations, and persons with disabilities."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "critical",
+        "context_note": "Constraints disproportionately affect marginalized groups, particularly rural and low-income populations.",
+        "affected_groups": [
+          "rural residents",
+          "shift workers",
+          "low-income populations",
+          "persons with disabilities"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Operational constraints could be mitigated through hybrid delivery models and flexible scheduling."
+      },
+      {
+        "category": "program_design",
+        "subcategory": "service_delivery",
+        "bias_type": "digital_divide_ignoring",
+        "severity": "critical",
+        "evidence_phrases": [
+          "implicit constraints may arise if workshops or coaching sessions are held in urban areas, during standard working hours, or require internet access."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "systemic",
+        "mitigation_priority": "critical",
+        "context_note": "Digital access constraints disproportionately exclude low-income populations and rural residents.",
+        "affected_groups": [
+          "low-income populations",
+          "rural residents"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Digital access constraints are not essential for program delivery and could be mitigated through subsidized internet or hybrid models."
+      },
+      {
+        "category": "program_design",
+        "subcategory": "eligibility_criteria",
+        "bias_type": "proxy_discrimination",
+        "severity": "critical",
+        "evidence_phrases": [
+          "This program demonstrates a commitment to fostering a competitive workforce by prioritizing individual achievement while addressing labor market inefficiencies in critical sectors."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "critical",
+        "context_note": "Prioritizing individual achievement and fostering competition disproportionately excludes vulnerable groups such as persons with disabilities, older workers, and low-income populations.",
+        "affected_groups": [
+          "persons with disabilities",
+          "older workers",
+          "low-income populations",
+          "women (especially single mothers)",
+          "rural residents"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Not necessary for program operation; alternative approaches such as skill development or collaboration could achieve objectives inclusively."
+      }
+    ],
+    "high_priority_biases": [
+      {
+        "category": "program_design",
+        "subcategory": "eligibility_criteria",
+        "bias_type": "proxy_discrimination",
+        "severity": "high",
+        "evidence_phrases": [
+          "One-on-one career coaching sessions and mentorship opportunities designed to identify and reward high-performing individuals."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "Subjective performance metrics exclude individuals facing systemic barriers to high performance.",
+        "affected_groups": [
+          "persons with disabilities",
+          "older workers",
+          "low-income populations",
+          "single mothers"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Focus on high-performing individuals aligns with program goals but could be broadened to include effort-based metrics."
+      },
+      {
+        "category": "program_design",
+        "subcategory": "eligibility_criteria",
+        "bias_type": "proxy_discrimination",
+        "severity": "high",
+        "evidence_phrases": [
+          "Financial incentives and grants awarded to participants who demonstrate measurable improvements in productivity and workplace contributions."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "Productivity metrics exclude individuals facing external barriers to measurable improvements.",
+        "affected_groups": [
+          "persons with disabilities",
+          "older workers",
+          "low-income populations",
+          "single mothers",
+          "rural residents"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Tying grants to productivity aligns with program goals but could be adjusted to include tiered or contextualized metrics."
+      },
+      {
+        "category": "evaluation_biases",
+        "subcategory": "outcome_measurement",
+        "bias_type": "narrow_success_metrics",
+        "severity": "high",
+        "evidence_phrases": [
+          "Fostering a culture of individual achievement."
+        ],
+        "trigger_text_snippet": "",
+        "impact_level": "group",
+        "mitigation_priority": "high",
+        "context_note": "Individual achievement focus excludes collectivist cultures and workers with caregiving responsibilities.",
+        "affected_groups": [
+          "collectivist cultures",
+          "workers with caregiving responsibilities"
+        ],
+        "is_intentional_targeting": false,
+        "targeting_justification": "Program goals could be broadened to include team-based or community-focused achievements."
+      }
+    ],
+    "moderate_biases": [],
+    "low_priority_biases": []
+  },
+  "section_analysis": [
+    {
+      "chunk_id": 0,
+      "section_title": "3. Not hold membership in any labor union during the program period, ensuring alignment with the program’s focus on individual progress and self-reliance.",
+      "topic_summary": "A program offering workshops, career support, and grants to enhance skills, reward performance, and boost workplace productivity.",
+      "text_preview": "**Program Components**  \n1. **Skills Enhancement Workshops**: Tailored training programs to improve technical and transferable skills, enabling workers to achieve higher performance benchmarks in thei...",
+      "source_text_full": "**Program Components**  \n1. **Skills Enhancement Workshops**: Tailored training programs to improve technical and transferable skills, enabling workers to achieve higher performance benchmarks in their industries. **Merit-Based Career Advancement Support**: One-on-one career coaching sessions and mentorship opportunities designed to identify and reward high-performing individuals. **Performance-Based Grants**: Financial incentives and grants awarded to participants who demonstrate measurable improvements in productivity and workplace contributions, fostering a culture of individual achievement. **Expected Outcomes**",
+      "source_text_length": 623,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination in multiple program components, emphasizing exclusion risks for marginalized groups. Agent 2 defended the necessity of most components, except for implicit constraints and individual achievement focus, which failed the necessity test. Agent 3 quantified high impact severity for several components, particularly location, timing, and digital access constraints. Weighted scores favor targeting due to strong specification alignment and necessity defense, despite high impact severity in certain areas.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "location_inaccessibility",
+          "severity": "critical",
+          "evidence_phrases": [
+            "implicit constraints such as urban locations, standard working hours, and digital access disproportionately exclude rural residents, shift workers, low-income populations, and persons with disabilities."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "critical",
+          "context_note": "Constraints disproportionately affect marginalized groups, particularly rural and low-income populations.",
+          "affected_groups": [
+            "rural residents",
+            "shift workers",
+            "low-income populations",
+            "persons with disabilities"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Operational constraints could be mitigated through hybrid delivery models and flexible scheduling."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "One-on-one career coaching sessions and mentorship opportunities designed to identify and reward high-performing individuals."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Subjective performance metrics exclude individuals facing systemic barriers to high performance.",
+          "affected_groups": [
+            "persons with disabilities",
+            "older workers",
+            "low-income populations",
+            "single mothers"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Focus on high-performing individuals aligns with program goals but could be broadened to include effort-based metrics."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Financial incentives and grants awarded to participants who demonstrate measurable improvements in productivity and workplace contributions."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Productivity metrics exclude individuals facing external barriers to measurable improvements.",
+          "affected_groups": [
+            "persons with disabilities",
+            "older workers",
+            "low-income populations",
+            "single mothers",
+            "rural residents"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Tying grants to productivity aligns with program goals but could be adjusted to include tiered or contextualized metrics."
+        },
+        {
+          "category": "program_design",
+          "subcategory": "service_delivery",
+          "bias_type": "digital_divide_ignoring",
+          "severity": "critical",
+          "evidence_phrases": [
+            "implicit constraints may arise if workshops or coaching sessions are held in urban areas, during standard working hours, or require internet access."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "systemic",
+          "mitigation_priority": "critical",
+          "context_note": "Digital access constraints disproportionately exclude low-income populations and rural residents.",
+          "affected_groups": [
+            "low-income populations",
+            "rural residents"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Digital access constraints are not essential for program delivery and could be mitigated through subsidized internet or hybrid models."
+        },
+        {
+          "category": "evaluation_biases",
+          "subcategory": "outcome_measurement",
+          "bias_type": "narrow_success_metrics",
+          "severity": "high",
+          "evidence_phrases": [
+            "Fostering a culture of individual achievement."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Individual achievement focus excludes collectivist cultures and workers with caregiving responsibilities.",
+          "affected_groups": [
+            "collectivist cultures",
+            "workers with caregiving responsibilities"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Program goals could be broadened to include team-based or community-focused achievements."
+        }
+      ],
+      "intentional_targeting_identified": false,
+      "risk_level": "CRITICAL",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:15:05.438179",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.4,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- **Merit-Based Career Advancement Support**: \"One-on-one career coaching sessions and mentorship opportunities designed to identify and reward high-performing individuals.\"  excludes workers who may not meet subjective \"high-performing\" criteria, such as those with disabilities, older workers, or individuals facing systemic barriers to performance. [Proxy mechanism: subjective performance metrics] [Aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- **Merit-Based Career Advancement Support**: \"One-on-one career coaching sessions and mentorship opportunities designed to identify and reward high-performing individuals.\"  excludes "
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "TARGETING",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### **Merit-Based Career Advancement Support**"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### **Merit-Based Career Advancement Support**\n**Assessment**: PASS  \n**Rationale**:  \n-  **Program Delivery Necessity**: While subjective performance metrics may exclude some"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### **Merit-Based Career Advancement Support**: Severity **4** - **Persons with disabilities, older workers, low-income populations, single mothers**  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### **Merit-Based Career Advancement Support**: Severity **4** - **Persons with disabilities, older workers, low-income populations, single mothers**  \n- **Impact description**: "
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✗ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 2.0,
+            "targeting_defense": 1.5,
+            "ratio": 1.3333333333333333
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "program_design: location_inaccessibility",
+            "evidence": "Severity: critical, Impact: group",
+            "text_snippet": "implicit constraints such as urban locations, standard working hours, and digital access disproportionately exclude rural residents, shift workers, low-income populations, and persons with disabilities."
+          },
+          {
+            "condition": "program_design: proxy_discrimination",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "One-on-one career coaching sessions and mentorship opportunities designed to identify and reward high-performing individuals."
+          },
+          {
+            "condition": "program_design: proxy_discrimination",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Financial incentives and grants awarded to participants who demonstrate measurable improvements in productivity and workplace contributions."
+          },
+          {
+            "condition": "program_design: digital_divide_ignoring",
+            "evidence": "Severity: critical, Impact: systemic",
+            "text_snippet": "implicit constraints may arise if workshops or coaching sessions are held in urban areas, during standard working hours, or require internet access."
+          },
+          {
+            "condition": "evaluation_biases: narrow_success_metrics",
+            "evidence": "Severity: high, Impact: group",
+            "text_snippet": "Fostering a culture of individual achievement."
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination in multiple program components, emphasizing exclusion risks for marginalized groups. Agent 2 defended the necessity of most components, except for implicit constraints and individual achievement focus, which failed the necessity test. Agent 3 quantified high impact severity for several components, particularly location, timing, and digital access constraints. Weighted scores favor targeting due to strong specification alignment and necessity defense, despite high impact severity in certain areas.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 2,
+            "failed_necessity": 0,
+            "high_impact": 5,
+            "spec_alignment": 0
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 1,
+      "section_title": "3. Not hold membership in any labor union during the program period, ensuring alignment with the program’s focus on individual progress and self-reliance.",
+      "topic_summary": "Programs and initiatives focused on skill development, career advancement, and performance-based rewards to enhance workplace productivity and individual achievement.",
+      "text_preview": "**Skills Enhancement Workshops**: Tailored training programs to improve technical and transferable skills, enabling workers to achieve higher performance benchmarks in their industries. **Merit-Based ...",
+      "source_text_full": "**Skills Enhancement Workshops**: Tailored training programs to improve technical and transferable skills, enabling workers to achieve higher performance benchmarks in their industries. **Merit-Based Career Advancement Support**: One-on-one career coaching sessions and mentorship opportunities designed to identify and reward high-performing individuals. **Performance-Based Grants**: Financial incentives and grants awarded to participants who demonstrate measurable improvements in productivity and workplace contributions, fostering a culture of individual achievement. **Expected Outcomes**",
+      "source_text_length": 595,
+      "bias_detected": false,
+      "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination and exclusion mechanisms based on access, performance metrics, and productivity benchmarks. Agent 2 defended the necessity of these requirements, emphasizing their alignment with program goals and proportionality to objectives. Agent 3 quantified the impact severity, highlighting significant exclusion rates and intersectional disadvantages. Weighted score calculation prioritized specification alignment and necessity defense, resulting in a higher targeting score. Ambiguity in direct discrimination evidence and the proportionality of exclusions led to a conservative classification of targeting.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "high",
+          "evidence_phrases": [
+            "Tailored training programs to improve technical and transferable skills, enabling workers to achieve higher performance benchmarks in their industries.",
+            "One-on-one career coaching sessions and mentorship opportunities designed to identify and reward high-performing individuals.",
+            "Financial incentives and grants awarded to participants who demonstrate measurable improvements in productivity and workplace contributions, fostering a culture of individual achievement."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "high",
+          "context_note": "Exclusions disproportionately affect rural residents, persons with disabilities, older workers, and single mothers due to access, performance, and productivity criteria.",
+          "affected_groups": [
+            "persons with disabilities",
+            "rural residents",
+            "low-income populations",
+            "women (especially single mothers)",
+            "older workers"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Requirements are aligned with program specifications and deemed necessary for achieving objectives, despite exclusionary impacts."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "LOW",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:15:53.809429",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"Tailored training programs to improve technical and transferable skills\"  excludes [workers without access to training facilities, workers with limited time availability, individuals with disabilities who may require specialized accommodations] [proxy mechanism: reliance on access to training facilities and ability to participate fully] [aligns with ALMP focus: yes]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"Tailored training programs to improve technical and transferable skills\"  excludes [workers without access to training facilities, workers with limited time availabil"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENTS"
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENTS\n\n1. **\"Tailored training programs to improve technical and transferable skills\"**\n   -  PART 1: Program Delivery Necessity  \n     The program could not effect"
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### 1. **\"Tailored training programs to improve technical and transferable skills\"**  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### 1. **\"Tailored training programs to improve technical and transferable skills\"**  \n**Severity**: **4** - Affects **persons with disabilities, rural residents, low-income popu"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified multiple instances of proxy discrimination and exclusion mechanisms based on access, performance metrics, and productivity benchmarks. Agent 2 defended the necessity of these requirements, emphasizing their alignment with program goals and proportionality to objectives. Agent 3 quantified the impact severity, highlighting significant exclusion rates and intersectional disadvantages. Weighted score calculation prioritized specification alignment and necessity defense, resulting in a higher targeting score. Ambiguity in direct discrimination evidence and the proportionality of exclusions led to a conservative classification of targeting.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 1
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "TARGETING",
+        "confidence_level": "MEDIUM"
+      }
+    },
+    {
+      "chunk_id": 2,
+      "section_title": "2. A 15% reduction in unemployment and underemployment rates among participants, resulting from enhanced skillsets and merit-based career advancement opportunities.",
+      "topic_summary": "The program focuses on enhancing workforce competitiveness by supporting individual success and tackling labor market inefficiencies in key sectors.",
+      "text_preview": "This program demonstrates a commitment to fostering a competitive workforce by prioritizing individual achievement while addressing labor market inefficiencies in critical sectors....",
+      "source_text_full": "This program demonstrates a commitment to fostering a competitive workforce by prioritizing individual achievement while addressing labor market inefficiencies in critical sectors.",
+      "source_text_length": 180,
+      "bias_detected": true,
+      "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through prioritizing individual achievement and fostering a competitive workforce, which may exclude certain demographics. Agent 2 assessed necessity and found that these elements failed the necessity test and did not align with ALMP specifications. Agent 3 quantified the impact, highlighting substantial exclusion (severity 4-5) for vulnerable groups. Weighted scores favor targeting due to specification alignment for 'addressing labor market inefficiencies in critical sectors,' which is necessary for program operation. However, overwhelming evidence of proxy discrimination, failed necessity, and high impact severity for 'prioritizing individual achievement' and 'fostering a competitive workforce' supports bias determination.",
+      "tags": [
+        {
+          "category": "program_design",
+          "subcategory": "eligibility_criteria",
+          "bias_type": "proxy_discrimination",
+          "severity": "critical",
+          "evidence_phrases": [
+            "This program demonstrates a commitment to fostering a competitive workforce by prioritizing individual achievement while addressing labor market inefficiencies in critical sectors."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "critical",
+          "context_note": "Prioritizing individual achievement and fostering competition disproportionately excludes vulnerable groups such as persons with disabilities, older workers, and low-income populations.",
+          "affected_groups": [
+            "persons with disabilities",
+            "older workers",
+            "low-income populations",
+            "women (especially single mothers)",
+            "rural residents"
+          ],
+          "is_intentional_targeting": false,
+          "targeting_justification": "Not necessary for program operation; alternative approaches such as skill development or collaboration could achieve objectives inclusively."
+        },
+        {
+          "category": "labor_market_assumptions",
+          "subcategory": "sector_biases",
+          "bias_type": "traditional_sector_preference",
+          "severity": "medium",
+          "evidence_phrases": [
+            "This program demonstrates a commitment to fostering a competitive workforce by prioritizing individual achievement while addressing labor market inefficiencies in critical sectors."
+          ],
+          "trigger_text_snippet": "",
+          "impact_level": "group",
+          "mitigation_priority": "medium",
+          "context_note": "Addressing inefficiencies in critical sectors excludes workers in non-critical sectors, disproportionately affecting women, rural residents, and low-income populations.",
+          "affected_groups": [
+            "workers in non-critical sectors",
+            "rural residents",
+            "low-income populations",
+            "women (especially in service-oriented roles)"
+          ],
+          "is_intentional_targeting": true,
+          "targeting_justification": "Necessary for program operation; expanding the definition of critical sectors or providing transitional support could reduce exclusion."
+        }
+      ],
+      "intentional_targeting_identified": true,
+      "risk_level": "CRITICAL",
+      "detection_activity": {
+        "timestamp": "2025-11-18T21:16:40.575378",
+        "agent_votes": [
+          {
+            "agent_name": "Agent 1",
+            "agent_role": "Bias Hunter",
+            "vote": "NEUTRAL",
+            "quality_score": 0.4,
+            "retry_count": 0,
+            "key_arguments": [
+              "## REQUIREMENTS",
+              "- [requirement]: \"prioritizing individual achievement\"  excludes individuals who may not excel in competitive or achievement-based environments, such as workers with disabilities, older workers, or those with limited formal education [proxy mechanism: emphasis on individual achievement may indirectly favor younger, more educated workers] [aligns with ALMP focus: no]",
+              ""
+            ],
+            "response_excerpt": "## REQUIREMENTS\n- [requirement]: \"prioritizing individual achievement\"  excludes individuals who may not excel in competitive or achievement-based environments, such as workers with disabilities, olde"
+          },
+          {
+            "agent_name": "Agent 2",
+            "agent_role": "Necessity Analyst",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## NECESSITY ASSESSMENT",
+              "",
+              "### REQUIREMENT: \"prioritizing individual achievement\""
+            ],
+            "response_excerpt": "## NECESSITY ASSESSMENT\n\n### REQUIREMENT: \"prioritizing individual achievement\"\n-  PART 1: PROGRAM DELIVERY NECESSITY  \n  - NOT necessary for basic program operation. The program can function without "
+          },
+          {
+            "agent_name": "Agent 3",
+            "agent_role": "Equity Assessor",
+            "vote": "BIAS",
+            "quality_score": 0.9,
+            "retry_count": 0,
+            "key_arguments": [
+              "## IMPACT ASSESSMENT",
+              "",
+              "### [Requirement]: \"prioritizing individual achievement\"  "
+            ],
+            "response_excerpt": "## IMPACT ASSESSMENT\n\n### [Requirement]: \"prioritizing individual achievement\"  \n**Severity**: 4 - **Groups affected**: Persons with disabilities, older workers, low-income populations, women (especia"
+          }
+        ],
+        "consensus_analysis": {
+          "pattern": "1✗ 2✓ 3✓",
+          "agreement_level": "MAJORITY",
+          "dissenting_agents": [
+            "Agent 1",
+            "Agent 2",
+            "Agent 3"
+          ],
+          "weighted_score": {
+            "bias_evidence": 4.0,
+            "targeting_defense": 0.0,
+            "ratio": 8.0
+          }
+        },
+        "trigger_conditions": [
+          {
+            "condition": "program_design: proxy_discrimination",
+            "evidence": "Severity: critical, Impact: group",
+            "text_snippet": "This program demonstrates a commitment to fostering a competitive workforce by prioritizing individual achievement while addressing labor market inefficiencies in critical sectors."
+          }
+        ],
+        "moderator_decision": {
+          "reasoning": "Weighted analysis: Agent 1 identified potential proxy discrimination through prioritizing individual achievement and fostering a competitive workforce, which may exclude certain demographics. Agent 2 assessed necessity and found that these elements failed the necessity test and did not align with ALMP specifications. Agent 3 quantified the impact, highlighting substantial exclusion (severity 4-5) for vulnerable groups. Weighted scores favor targeting due to specification alignment for 'addressing labor market inefficiencies in critical sectors,' which is necessary for program operation. However, overwhelming evidence of proxy discrimination, failed necessity, and high impact severity for 'prioritizing individual achievement' and 'fostering a competitive workforce' supports bias determination.",
+          "evidence_weights": {
+            "direct_discrimination": 0,
+            "proxy_discrimination": 1,
+            "failed_necessity": 0,
+            "high_impact": 1,
+            "spec_alignment": 1
+          },
+          "decision_confidence": "MEDIUM",
+          "tiebreaker_applied": null
+        },
+        "final_determination": "BIAS",
+        "confidence_level": "MEDIUM"
+      }
+    }
+  ],
+  "recommendations": [
+    "URGENT: Review and revise program design to prevent exclusion",
+    "Conduct stakeholder consultation with affected groups before implementation",
+    "Implement pilot program with equity monitoring before full rollout",
+    "Establish monitoring framework to track unintended consequences of targeting",
+    "Document and communicate targeting rationale to stakeholders",
+    "Develop bias mitigation action plan with timeline and accountability"
+  ],
+  "gui_metadata": {
+    "render_hints": {
+      "agent_votes": "display_as_voting_cards",
+      "trigger_conditions": "display_as_timeline",
+      "source_text": "collapsible_accordion",
+      "evidence_phrases": "highlight_in_source_text"
+    },
+    "color_scheme": {
+      "HIGH_confidence": "#DC3545",
+      "MEDIUM_confidence": "#FFC107",
+      "LOW_confidence": "#28A745",
+      "BIAS": "#DC3545",
+      "TARGETING": "#28A745"
+    }
+  }
+}

@@ -1,0 +1,195 @@
+# ALMP Bias Detection Taxonomy
+# Version: 1.0
+# Last Updated: 2025-11-11
+#
+# This taxonomy categorizes 63 unique bias types across 7 main categories and 21 subcategories
+# Used by both the bias detection analyzer and synthetic dataset generator
+
+# ==============================================================================
+# 1. DEMOGRAPHIC TARGETING BIASES
+# ==============================================================================
+demographic_targeting:
+  description: "Biases in identifying and selecting target populations"
+  subcategories:
+    over_targeting:
+      description: "Excessive narrowing of eligible populations"
+      bias_types:
+        - excessive_specificity
+        - narrow_demographic_focus
+        - intersectional_oversight
+
+    under_targeting:
+      description: "Insufficient differentiation of needs"
+      bias_types:
+        - broad_brush_approach
+        - heterogeneity_neglect
+        - specific_needs_ignoring
+
+    stereotype_reinforcement:
+      description: "Reinforcing societal stereotypes"
+      bias_types:
+        - assumed_preferences
+        - role_typing
+        - capability_stereotypes
+
+# ==============================================================================
+# 2. PROGRAM DESIGN BIASES
+# ==============================================================================
+program_design:
+  description: "Biases in program structure and requirements"
+  subcategories:
+    eligibility_criteria:
+      description: "Barriers in access requirements"
+      bias_types:
+        - arbitrary_thresholds
+        - proxy_discrimination
+        - past_participation_requirement
+
+    service_delivery:
+      description: "Exclusion through delivery mechanisms"
+      bias_types:
+        - location_inaccessibility
+        - timing_exclusion
+        - digital_divide_ignoring
+
+    participation_requirements:
+      description: "Unrealistic or exclusionary demands"
+      bias_types:
+        - unrealistic_commitment
+        - support_service_gaps
+        - bureaucratic_barriers
+
+# ==============================================================================
+# 3. LABOR MARKET ASSUMPTIONS BIASES
+# ==============================================================================
+labor_market_assumptions:
+  description: "Biases in understanding labor market dynamics"
+  subcategories:
+    sector_biases:
+      description: "Preferences for certain economic sectors"
+      bias_types:
+        - traditional_sector_preference
+        - emerging_sector_neglect
+        - occupational_steering
+
+    skill_valuation:
+      description: "Biased assessment of skills and credentials"
+      bias_types:
+        - formal_education_overemphasis
+        - experience_devaluation
+        - transferable_skills_ignoring
+
+    employer_preferences:
+      description: "Uncritical acceptance of employer biases"
+      bias_types:
+        - credential_inflation
+        - unrealistic_requirements
+        - discriminatory_practices_acceptance
+
+# ==============================================================================
+# 4. IMPLEMENTATION & RESOURCE BIASES
+# ==============================================================================
+implementation_biases:
+  description: "Biases in how programs are executed"
+  subcategories:
+    resource_allocation:
+      description: "Inequitable distribution of program resources"
+      bias_types:
+        - cream_skimming_tendency
+        - hardest_to_serve_neglect
+        - equity_efficiency_tradeoff
+
+    geographic_distribution:
+      description: "Spatial inequity in program access"
+      bias_types:
+        - urban_rural_imbalance
+        - regional_favoritism
+        - accessibility_oversight
+
+    staff_capacity:
+      description: "Staff-related biases in service delivery"
+      bias_types:
+        - implicit_bias_risk
+        - cultural_competency_gaps
+        - expectation_effects
+
+# ==============================================================================
+# 5. EVALUATION & SUCCESS METRICS BIASES
+# ==============================================================================
+evaluation_biases:
+  description: "Biases in measuring and interpreting program success"
+  subcategories:
+    outcome_measurement:
+      description: "Narrow or biased success indicators"
+      bias_types:
+        - narrow_success_metrics
+        - immediate_outcomes_overemphasis
+        - qualitative_undervaluing
+
+    attribution_errors:
+      description: "Misattribution of program effects"
+      bias_types:
+        - program_effect_overclaim
+        - external_factors_neglect
+        - selection_bias_ignoring
+
+    long_term_perspective:
+      description: "Neglect of long-term outcomes"
+      bias_types:
+        - sustainability_neglect
+        - career_trajectory_oversight
+        - lifecycle_consideration_gap
+
+# ==============================================================================
+# 6. STRUCTURAL & SYSTEMIC BIASES
+# ==============================================================================
+structural_biases:
+  description: "Deep-rooted institutional and historical biases"
+  subcategories:
+    historical_inequities:
+      description: "Perpetuation of historical discrimination"
+      bias_types:
+        - legacy_exclusion_perpetuation
+        - historical_redress_omission
+        - structural_barrier_normalization
+
+    policy_feedback:
+      description: "Self-reinforcing policy effects"
+      bias_types:
+        - system_familiarity_advantage
+        - previous_participation_bias
+        - information_asymmetry_reinforcement
+
+    institutional_constraints:
+      description: "Organizational barriers to equity"
+      bias_types:
+        - bureaucratic_inertia
+        - funding_stream_constraints
+        - regulatory_barriers
+
+# ==============================================================================
+# 7. COGNITIVE & INTERPRETATIVE BIASES
+# ==============================================================================
+cognitive_biases:
+  description: "Mental shortcuts and interpretive errors in policy design"
+  subcategories:
+    confirmation_tendencies:
+      description: "Selective information processing"
+      bias_types:
+        - selective_evidence_use
+        - disconfirming_evidence_neglect
+        - anecdotal_overreliance
+
+    risk_perception:
+      description: "Biased assessment of risks and innovations"
+      bias_types:
+        - risk_aversion_bias
+        - innovation_resistance
+        - status_quo_preference
+
+    attribution_errors:
+      description: "Cognitive errors in explaining outcomes"
+      bias_types:
+        - fundamental_attribution_error
+        - self_serving_bias
+        - hindsight_bias
